@@ -1,54 +1,80 @@
-let whitemode, mdRenderedAlready;
+// ======================== Theme ========================
 
+// The theme is the one of the system, until the user chooses one with the button.
+// This runs in the head, before anything is drawn, so the page never flashes in the other theme.
+const THEME_KEY = 'theme';
+const THEMES = ['dark', 'light'];
+const systemLight = matchMedia('(prefers-color-scheme: light)');
 
-document.addEventListener('DOMContentLoaded', initialize);
-
-async function initialize(){
-    whiteMode();
-    initMD();
+// The storage may be blocked by the browser
+function getSavedTheme(){
+    try {
+        const theme = localStorage.getItem(THEME_KEY);
+        if (THEMES.includes(theme)) return theme;
+        // Before the themes followed the system, only the light one was ever chosen by the user
+        if (localStorage.getItem('whitemode') === 'true') return 'light';
+    } catch {}
+    return null;
 }
 
-// ======================== MARKDOWN RENDERER ========================
-
-function reloadMD(){
-    const mdRender = document.getElementById('md-render');
-
-    mdRenderedAlready = JSON.parse(sessionStorage.getItem("renderedMD"));
-    if (mdRenderedAlready){
-        mdRender.render();
-    }
+function saveTheme(theme){
+    try {
+        localStorage.setItem(THEME_KEY, theme);
+        localStorage.removeItem('whitemode');
+    } catch {}
 }
 
-function initMD(){
-    sessionStorage.setItem('renderedMD', false);
-    addEventListener('zero-md-ready', (e) => {
-        e.target.render();
-        sessionStorage.setItem('renderedMD', true);
+function applyTheme(theme){
+    const root = document.documentElement;
+    root.dataset.theme = theme ?? (systemLight.matches ? 'light' : 'dark');
+    const color = root.dataset.theme === 'light' ? '#f7f7f7' : '#070b1d'; // --base-color, the stylesheet isn't loaded yet
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', color);
+}
+
+let chosenTheme = getSavedTheme();
+applyTheme(chosenTheme);
+
+systemLight.addEventListener('change', () => applyTheme(chosenTheme));
+
+// The other open tabs of the site
+addEventListener('storage', (e) => {
+    if (e.key !== THEME_KEY && e.key !== null) return;
+    chosenTheme = getSavedTheme();
+    applyTheme(chosenTheme);
+});
+
+function initThemeSwitch(){
+    document.getElementById('theme-switch').addEventListener('click', () => {
+        chosenTheme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+        saveTheme(chosenTheme);
+        applyTheme(chosenTheme);
     });
 }
 
-// ======================== White Mode ========================
+// ======================== Language Menu ========================
 
-function whiteModeToggle(){
-    whitemode = JSON.parse(localStorage.getItem('whitemode'));
-    document.body.classList.toggle('whitemode');
-    localStorage.setItem('whitemode', !whitemode);
-}
+// A site with one language doesn't have the menu
+function initLanguageMenu(){
+    const menu = document.querySelector('#lang-switch details');
+    if (!menu) return;
 
-function whiteMode(){
-    const themeSwitch = document.getElementById('theme-switch');
-
-    whitemode = localStorage.getItem('whitemode');
-    if (whitemode == null) localStorage.setItem('whitemode', false);
-    whitemode = JSON.parse(localStorage.getItem('whitemode'));
-
-    if (whitemode) document.body.classList.toggle('whitemode');
-
-    themeSwitch.addEventListener("click", () => {
-        whiteModeToggle();
-        reloadMD();
+    document.addEventListener('click', (e) => {
+        if (!menu.contains(e.target)) menu.open = false;
+    });
+    menu.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape' || !menu.open) return;
+        menu.open = false;
+        menu.querySelector('summary').focus();
+    });
+    menu.addEventListener('focusout', (e) => {
+        if (e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open = false;
     });
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+    initThemeSwitch();
+    initLanguageMenu();
+});
 
 // ======================== Popups buttons ========================
 

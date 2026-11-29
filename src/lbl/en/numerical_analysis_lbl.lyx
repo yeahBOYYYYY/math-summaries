@@ -1,0 +1,8612 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{centernot}
+\usepackage{enumitem}
+\usepackage{chngcntr}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usepackage{wrapfig}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usepackage{xcolor}
+% \usepackage[cm]{fullpage}
+\usepackage{polynom}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+
+% it's here?
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+
+% tikz
+\usetikzlibrary{math}
+\usetikzlibrary{shadows,trees}
+\tikzset{edge from parent fork down, level distance=2cm, every node/.style= {rectangle,rounded corners, minimum height=8mm, very thick, align=center}}
+
+% enumarte
+\counterwithin*{section}{part}
+\setlist{nosep, noitemsep}
+\setlist[enumerate,1]{label = \arabic*., ref = \arabic*}
+\setlist[enumerate,2]{label = \alph*), ref = \theenumi.\emph{\alph*}}
+\setlist[enumerate,3]{label = .\roman*, ref = \theenumii.\roman*}
+\setlist[itemize,1]{label={\textbullet}}
+
+% colors
+\definecolor{blue}{RGB}{14,107,217}
+\definecolor{green}{RGB}{0,158,40}
+\definecolor{red}{RGB}{235,16,16}
+\definecolor{brown}{RGB}{164,66,0}
+\definecolor{orange}{RGB}{231,135,26}
+\definecolor{purple}{RGB}{94,53,177}
+\definecolor{keywordcolor}{RGB}{255,117,0}
+\definecolor{commentcolor}{RGB}{128,128,128}
+\definecolor{stringcolor}{RGB}{0,168,0}
+\definecolor{remarkcolor}{RGB}{150,145,91} % 255,225,88
+
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{gray}{#1}}
+\SetCommentSty{mycommfont}
+
+% hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+\newcommand\colorAutoref[1]{{\hypersetup{linkcolor=blue}\autoref{#1}}}  %% allows for calls to \autoref{} that have a different color from other links.
+
+% math font and implies arrow
+% \setmathfont{NewCMMath-Regular.otf}
+\let\RonMikhelmanLol\implies
+\renewcommand{\implies}{\negthickspace\RonMikhelmanLol\negthickspace}
+\let\RonMikhelmanLoll\iff
+\renewcommand{\iff}{\negthickspace\RonMikhelmanLoll\negthickspace}
+\let\RonMikhelmanLolll\impliedby
+\renewcommand{\impliedby}{\negthickspace\RonMikhelmanLolll\negthickspace}
+
+%for defnos
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{1pt}
+\def\columnseprulecolor{\color{black}}
+\AtBeginDocument{\newfontfamily\hebrewfont{David CLM}}
+\end_preamble
+\options no-math
+\use_default_options true
+\begin_modules
+algorithm2e
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 66
+PackageOptions algorithm2e vlined
+\end_local_layout
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "Times New Roman"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Numerical Analysis lbl"
+\pdf_author "Ron Mikhelman"
+\pdf_subject "Math Summeries"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 2
+\use_package mathdots 2
+\use_package mathtools 2
+\use_package mhchem 2
+\use_package stackrel 2
+\use_package stmaryrd 2
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle empty
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand include
+filename "../../macros.lyx"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Floating point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $a_{1}\ldots a_{t}\in\bbz$
+\end_inset
+
+ where 
+\begin_inset Formula $a_{1}\ne0$
+\end_inset
+
+ and 
+\begin_inset Formula $p\in\bbz$
+\end_inset
+
+ and 
+\begin_inset Formula $\sigma\in\left\{ \pm1\right\} $
+\end_inset
+
+ such that 
+\begin_inset Formula $x=\sigma\cdot\left(\sum_{i=1}^{t}\frac{a_{i}}{\b^{i}}\right)\cdot\b^{p}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Sign)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $x=\sigma\cdot\left(\sum_{i=1}^{t}\frac{a_{i}}{\b^{i}}\right)\cdot\b^{p}$
+\end_inset
+
+ is a floating-point representation, then 
+\begin_inset Formula $\sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Mantissa/significant digits)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $x=\sigma\cdot\left(\sum_{i=1}^{t}\frac{a_{i}}{\b^{i}}\right)\cdot\b^{p}$
+\end_inset
+
+ is a floating-point representation, then 
+\begin_inset Formula $\left(a_{1}\ldots a_{t}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Exponent range in floating point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $L,U\in\bbz$
+\end_inset
+
+, then 
+\begin_inset Formula $L,U$
+\end_inset
+
+ such that in the floating-point representation we have 
+\begin_inset Formula $L<p<U$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+, let 
+\begin_inset Formula $L,U\in\bbz$
+\end_inset
+
+ be an exponent range and let 
+\begin_inset Formula $x\in\bbr\backslash\left\{ 0\right\} $
+\end_inset
+
+ be a number with a floating-point representation, then 
+\begin_inset Formula $\b^{L-1}<\left|x\right|<\b^{U}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Overflow and underflow)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $L,U\in\bbz$
+\end_inset
+
+ be an exponent range and let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\text{overflow}$
+\end_inset
+
+:
+ 
+\begin_inset Formula $\left|x\right|\ge\b^{U}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\text{underflow}$
+\end_inset
+
+:
+ 
+\begin_inset Formula $\left|x\right|\le\b^{L-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Floating-point truncation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+ with representation 
+\begin_inset Formula $x=\sigma\cdot\left(\sum_{i=1}^{\infty}\frac{a_{i}}{\b^{i}}\right)\cdot\b^{p}$
+\end_inset
+
+ in base 
+\begin_inset Formula $\b$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{fl}\left(x\right)=\sigma\cdot\left(\sum_{i=1}^{t}\frac{a_{i}}{\b^{i}}\right)\cdot\b^{p}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Floating-point rounding)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+ with representation 
+\begin_inset Formula $x=\sigma\cdot\left(\sum_{i=1}^{\infty}\frac{a_{i}}{\b^{i}}\right)\cdot\b^{p}$
+\end_inset
+
+ in base 
+\begin_inset Formula $\b$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{fl}\left(x\right)=\left\{ \begin{smallmatrix}\sigma\cdot\left(\sum_{i=1}^{t}\frac{a_{i}}{\b^{i}}\right)\cdot\b^{p} &  & 0\le a_{t+1}<\frac{\b}{2}\\
+\sigma\cdot\left(\left(\sum_{i=1}^{t}\frac{a_{i}}{\b^{i}}\right)+\frac{1}{\b^{t}}\right)\cdot\b^{p} &  & \frac{\b}{2}\le a_{t+1}<\b
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\tilde{x}=\text{fl}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Error)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $e\left(x\right)=x-\text{fl}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Absolute error)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|e\left(x\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Relative error)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\d\left(x\right)=\frac{e\left(x\right)}{x}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{fl}\left(x\right)=x\left(1-\d\left(x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+ with a floating-point truncation representation, then 
+\begin_inset Formula $\left|\d\left(x\right)\right|\le\b^{-t+1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\b\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+ be a base, let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+ with a floating-point rounding representation, then 
+\begin_inset Formula $\left|\d\left(x\right)\right|\le\frac{1}{2}\b^{-t+1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x,y\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|e\left(x+y\right)\right|\le\left|e\left(x\right)\right|+\left|e\left(y\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x,y\in\bbr$
+\end_inset
+
+ with the same sign, then 
+\begin_inset Formula $\left|\d\left(x+y\right)\right|\le\left|\d\left(x\right)\right|+\left|\d\left(y\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x,y\in\bbr$
+\end_inset
+
+ with the same sign, then 
+\begin_inset Formula $\left|\d\left(x+y\right)\right|\le\max\left\{ \left|\d\left(x\right)\right|,\left|\d\left(y\right)\right|\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x,y\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\d\left(x-y\right)\right|\le\left|\frac{e\left(x\right)}{x-y}\right|+\left|\frac{e\left(y\right)}{x-y}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x,y\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\d\left(xy\right)\right|\le\left|\d\left(x\right)\right|+\left|\d\left(y\right)\right|+\left|\d\left(x\right)\d\left(y\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x,y\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|e\left(\frac{x}{y}\right)\right|\le\frac{\left|x\right|\left|e\left(y\right)\right|+\left|y\right|\left|e\left(x\right)\right|}{\left|y\cdot\text{fl}\left(y\right)\right|}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x,y\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\d\left(\frac{x}{y}\right)\right|\le\left|\frac{y}{\text{fl}\left(y\right)}\right|\left(\left|\d\left(x\right)\right|+\left|\d\left(y\right)\right|\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Algorithm (Bisection method)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\e$
+\end_inset
+
+, let 
+\begin_inset Formula $f:\left[a,b\right]\to\bbr$
+\end_inset
+
+ be continuous and let 
+\begin_inset Formula $a_{0}<b_{0}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(a_{0}\right)f\left(b_{0}\right)<0$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{algorithm} 
+\backslash
+SetAlgoLined 
+\backslash
+SetKwFunction{name}{BisectionMethod}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetKwProg{Fn}{function}{:}{} 
+\backslash
+Fn{
+\backslash
+name{$a_0,
+ b_0,
+ 
+\backslash
+varepsilon$}}{     $n
+\backslash
+gets 0$
+\backslash
+
+\backslash
+     
+\backslash
+While{$
+\backslash
+frac{b_{0}-a_{0}}{2^{n+1}}
+\backslash
+ge
+\backslash
+varepsilon$}{         $m_{n}
+\backslash
+gets
+\backslash
+frac{a_{n}+b_{n}}{2}$
+\backslash
+
+\backslash
+         
+\backslash
+uIf{$f
+\backslash
+left(m_{n}
+\backslash
+right)=0$}{             
+\backslash
+Return $m_n$
+\backslash
+
+\backslash
+         } 
+\backslash
+uElseIf{$f
+\backslash
+left(a_{n}
+\backslash
+right)f
+\backslash
+left(m_{n}
+\backslash
+right)<0$}{             $
+\backslash
+left(a_{n+1},b_{n+1}
+\backslash
+right)
+\backslash
+gets
+\backslash
+left(a_{n},m_{n}
+\backslash
+right)$
+\backslash
+
+\backslash
+             $n
+\backslash
+gets n+1$
+\backslash
+
+\backslash
+         } 
+\backslash
+uElseIf{$f
+\backslash
+left(m_{n}
+\backslash
+right)f
+\backslash
+left(b_{n}
+\backslash
+right)<0$}{             $
+\backslash
+left(a_{n+1},b_{n+1}
+\backslash
+right)
+\backslash
+gets
+\backslash
+left(m_{n},b_{n}
+\backslash
+right)$
+\backslash
+
+\backslash
+             $n
+\backslash
+gets n+1$
+\backslash
+
+\backslash
+         }     } } 
+\backslash
+end{algorithm}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\e>0$
+\end_inset
+
+, let 
+\begin_inset Formula $f:\left[a,b\right]\to\bbr$
+\end_inset
+
+ be continuous and let 
+\begin_inset Formula $a<b$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(a\right)f\left(b\right)<0$
+\end_inset
+
+, then there exists a root 
+\begin_inset Formula $\a\in\left[a,b\right]$
+\end_inset
+
+ of 
+\begin_inset Formula $f$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|\text{BisectionMethod}\left(a,b,\e\right)-\a\right|<\e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ x_{n}\right\} \subseteq\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $x_{n}\to\a$
+\end_inset
+
+, then 
+\begin_inset Formula $e_{n}=\a-x_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\left[a,b\right]\to\bbr$
+\end_inset
+
+ be continuous with a unique root 
+\begin_inset Formula $\a$
+\end_inset
+
+, then in the bisection algorithm 
+\begin_inset Formula $m_{n}\to\a$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|\a-m_{n}\right|\le\frac{b-a}{2^{n+1}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Order of convergence)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ x_{n}\right\} \subseteq\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $x_{n}\to\a$
+\end_inset
+
+, then 
+\begin_inset Formula $p\in\bbr_{+}$
+\end_inset
+
+ such that 
+\begin_inset Formula $0<\liminf_{n\to\infty}\frac{\left|e_{n+1}\right|}{\left|e_{n}\right|^{p}}\le\limsup_{n\to\infty}\frac{\left|e_{n+1}\right|}{\left|e_{n}\right|^{p}}<\infty$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: The order of convergence of the bisection method is linear.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f$
+\end_inset
+
+ be continuously differentiable with a simple root 
+\begin_inset Formula $\a$
+\end_inset
+
+ and with Taylor series 
+\begin_inset Formula $f\left(x_{n}\right)=f\left(\a\right)+f^{\prime}\left(\zeta_{n}\right)e_{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $e_{n}=\frac{f\left(x_{n}\right)}{f^{\prime}\left(\zeta_{n}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\e_{M}$
+\end_inset
+
+ be the machine precision and let 
+\begin_inset Formula $f$
+\end_inset
+
+ be continuously differentiable with a simple root 
+\begin_inset Formula $\a$
+\end_inset
+
+, with Taylor series 
+\begin_inset Formula $f\left(x_{n}\right)=f\left(\a\right)+f^{\prime}\left(\zeta_{n}\right)e_{n}$
+\end_inset
+
+ and where 
+\begin_inset Formula $\left|f\left(x_{n}\right)\right|\le\e_{M}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|e_{n}\right|\le\left|\frac{2\e_{M}}{f^{\prime}\left(\zeta_{n}\right)}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Condition number)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f$
+\end_inset
+
+ be continuously differentiable with a root 
+\begin_inset Formula $\a$
+\end_inset
+
+ of second order, then 
+\begin_inset Formula $\lim_{x\to\a}\left|\frac{f\left(x\right)}{xf^{\prime}\left(x\right)}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Newton's method)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\left[a,b\right],\bbr\backslash\left\{ 0\right\} \right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $x_{n+1}=x_{n}-\frac{f\left(x_{n}\right)}{f^{\prime}\left(x_{n}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\left[a,b\right],\bbr\backslash\left\{ 0\right\} \right)$
+\end_inset
+
+ with a unique simple root 
+\begin_inset Formula $\a$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\in\bbr$
+\end_inset
+
+, then Newton's method has a quadratic order of convergence.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Secant method)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right],\bbr\backslash\left\{ 0\right\} \right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0},x_{1}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $x_{n+1}=x_{n}-f\left(x_{n}\right)\cdot\frac{x_{n}-x_{n-1}}{f\left(x_{n}\right)-f\left(x_{n-1}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Algorithm (
+\begin_inset Formula $\text{regula falsi}$
+\end_inset
+
+ method)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\e$
+\end_inset
+
+, let 
+\begin_inset Formula $f:\left[a,b\right]\to\bbr$
+\end_inset
+
+ be continuous and let 
+\begin_inset Formula $a_{0}<b_{0}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(a_{0}\right)f\left(b_{0}\right)<0$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{algorithm} 
+\backslash
+SetAlgoLined 
+\backslash
+SetKwFunction{name}{RegulaFalsi}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetKwProg{Fn}{function}{:}{} 
+\backslash
+Fn{
+\backslash
+name{$a_0,
+ b_0,
+ 
+\backslash
+varepsilon$}}{     $n
+\backslash
+gets 0$
+\backslash
+
+\backslash
+     
+\backslash
+While{$
+\backslash
+frac{b_{0}-a_{0}}{2^{n+1}}
+\backslash
+ge
+\backslash
+varepsilon$}{         $m_{n}=a_{n}-f
+\backslash
+left(a_{n}
+\backslash
+right)
+\backslash
+cdot
+\backslash
+frac{a_{n}-b_{n}}{f
+\backslash
+left(a_{n}
+\backslash
+right)-f
+\backslash
+left(b_{n}
+\backslash
+right)}$
+\backslash
+
+\backslash
+         
+\backslash
+uIf{$f
+\backslash
+left(m_{n}
+\backslash
+right)=0$}{             
+\backslash
+Return $m_n$
+\backslash
+
+\backslash
+         } 
+\backslash
+uElseIf{$f
+\backslash
+left(a_{n}
+\backslash
+right)f
+\backslash
+left(m_{n}
+\backslash
+right)<0$}{             $
+\backslash
+left(a_{n+1},b_{n+1}
+\backslash
+right)
+\backslash
+gets
+\backslash
+left(a_{n},m_{n}
+\backslash
+right)$
+\backslash
+
+\backslash
+             $n
+\backslash
+gets n+1$
+\backslash
+
+\backslash
+         } 
+\backslash
+uElseIf{$f
+\backslash
+left(m_{n}
+\backslash
+right)f
+\backslash
+left(b_{n}
+\backslash
+right)<0$}{             $
+\backslash
+left(a_{n+1},b_{n+1}
+\backslash
+right)
+\backslash
+gets
+\backslash
+left(m_{n},b_{n}
+\backslash
+right)$
+\backslash
+
+\backslash
+             $n
+\backslash
+gets n+1$
+\backslash
+
+\backslash
+         }     } } 
+\backslash
+end{algorithm}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right],\bbr\backslash\left\{ 0\right\} \right)$
+\end_inset
+
+ with a unique simple root 
+\begin_inset Formula $\a$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0},x_{1}\in\bbr$
+\end_inset
+
+, then the secant method has order of convergence 
+\begin_inset Formula $\phi=\frac{1+\sqrt{5}}{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Iteration method)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g:I\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $x_{n}=g\left(x_{n-1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Iteration)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g:I\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $x_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Convergence of an iteration method)
+\series default
+\color inherit
+: An iteration method 
+\begin_inset Formula $g:I\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $x_{n}\to\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Fixed point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g:I\to\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $g\left(a\right)=a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C\left(I,\bbr\right)$
+\end_inset
+
+ be a convergent iteration method such that 
+\begin_inset Formula $x_{n}\to\a$
+\end_inset
+
+, then 
+\begin_inset Formula $g\left(\a\right)=\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Consistency)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:I\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in C\left(I,\bbr\right)$
+\end_inset
+
+ be a convergent iteration method, then 
+\begin_inset Formula $\left(f\left(\a\right)=0\right)\impliedby\left(g\left(\a\right)=\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C\left(\left[a,b\right],\left[a,b\right]\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\a\in\left[a,b\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $g\left(\a\right)=\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C^{1}\left(\left[a,b\right],\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $K<1$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|g^{\prime}\right|\le K$
+\end_inset
+
+, then there exists a unique 
+\begin_inset Formula $\a\in\left[a,b\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $g\left(\a\right)=\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C^{1}\left(\left[a,b\right],\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $K<1$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|g^{\prime}\right|\le K$
+\end_inset
+
+, then the iteration method 
+\begin_inset Formula $g$
+\end_inset
+
+ converges to the fixed point.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C^{1}\left(\left[a,b\right],\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $K<1$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|g^{\prime}\right|\le K$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|e_{n}\right|\le K\left|e_{n-1}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Lipschitz condition)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $g:\bbr\to\bbr$
+\end_inset
+
+ and 
+\begin_inset Formula $K>0$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|g\left(x\right)-g\left(y\right)\right|\le K\left|x-y\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Contraction condition)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $g:\bbr\to\bbr$
+\end_inset
+
+ and 
+\begin_inset Formula $1>K>0$
+\end_inset
+
+ such that 
+\begin_inset Formula $g$
+\end_inset
+
+ is 
+\begin_inset Formula $K$
+\end_inset
+
+-Lipschitz.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Expansion condition)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $g\in C^{1}\left(\bbr\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|g^{\prime}\right|\ge K>1$
+\end_inset
+
+ such that 
+\begin_inset Formula $g$
+\end_inset
+
+ is 
+\begin_inset Formula $K$
+\end_inset
+
+-Lipschitz.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X\subseteq\bbr$
+\end_inset
+
+ be closed, let 
+\begin_inset Formula $g\in C\left(X\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $K<1$
+\end_inset
+
+ such that 
+\begin_inset Formula $g$
+\end_inset
+
+ is 
+\begin_inset Formula $K$
+\end_inset
+
+-Lipschitz, then there exists a unique 
+\begin_inset Formula $\a\in X$
+\end_inset
+
+ such that 
+\begin_inset Formula $g\left(\a\right)=\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be closed, let 
+\begin_inset Formula $g\in C\left(X\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $K<1$
+\end_inset
+
+ such that 
+\begin_inset Formula $g$
+\end_inset
+
+ is 
+\begin_inset Formula $K$
+\end_inset
+
+-Lipschitz, then the iteration method 
+\begin_inset Formula $g$
+\end_inset
+
+ converges to the fixed point.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be closed, let 
+\begin_inset Formula $g\in C\left(X\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $K<1$
+\end_inset
+
+ such that 
+\begin_inset Formula $g$
+\end_inset
+
+ is 
+\begin_inset Formula $K$
+\end_inset
+
+-Lipschitz, then 
+\begin_inset Formula $\left|e_{n}\right|\le\frac{K^{n}}{1-K}\left|x_{1}-x_{0}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C^{1}\left(I,\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a fixed point such that 
+\begin_inset Formula $\left|g^{\prime}\left(\a\right)\right|<1$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in\left(\a-\e,\a+\e\right)$
+\end_inset
+
+ we have that 
+\begin_inset Formula $g$
+\end_inset
+
+ converges to 
+\begin_inset Formula $\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Attracting fixed point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C^{1}\left(I,\bbr\right)$
+\end_inset
+
+, then a fixed point 
+\begin_inset Formula $\a$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|g^{\prime}\left(\a\right)\right|<1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Repelling fixed point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C^{1}\left(I,\bbr\right)$
+\end_inset
+
+, then a fixed point 
+\begin_inset Formula $\a$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|g^{\prime}\left(\a\right)\right|>1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\u}{\mathcal{U}}
+{\mathcal{U}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\v}{\mathcal{V}}
+{\mathcal{V}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Semistable fixed point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C^{1}\left(I,\bbr\right)$
+\end_inset
+
+, then a fixed point 
+\begin_inset Formula $\a$
+\end_inset
+
+ such that there exist domains 
+\begin_inset Formula $\u,\v\subseteq\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $\a\in\partial\u,\partial\v$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|g^{\prime}\left(\u\right)\right|<1$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|g^{\prime}\left(\v\right)\right|>1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\left[a,b\right],\bbr\backslash\left\{ 0\right\} \right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\zeta\in\left[a,b\right]$
+\end_inset
+
+ be a simple root, then there exists 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ such that Newton's method converges on the interval 
+\begin_inset Formula $\left(\zeta-\e,\zeta+\e\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C^{1}\left(I,\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a fixed point such that 
+\begin_inset Formula $0<\left|g^{\prime}\left(\a\right)\right|<1$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in\left(\a-\e,\a+\e\right)$
+\end_inset
+
+ we have that 
+\begin_inset Formula $g$
+\end_inset
+
+ converges to 
+\begin_inset Formula $\a$
+\end_inset
+
+ at a linear rate of convergence.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p>1$
+\end_inset
+
+, let 
+\begin_inset Formula $g\in C^{p}\left(I,\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a fixed point such that 
+\begin_inset Formula $g^{\left(p\right)}\left(\a\right)\ne0$
+\end_inset
+
+ and 
+\begin_inset Formula $g^{\left(n\right)}\left(\a\right)=0$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\left[p-1\right]$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in\left(\a-\e,\a+\e\right)$
+\end_inset
+
+ we have that 
+\begin_inset Formula $g$
+\end_inset
+
+ converges to 
+\begin_inset Formula $\a$
+\end_inset
+
+ at rate of convergence 
+\begin_inset Formula $p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\zeta\in\left[a,b\right]$
+\end_inset
+
+ be a simple root such that 
+\begin_inset Formula $f^{\prime\prime}\left(\zeta\right)\ne0$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ such that Newton's method converges at a quadratic rate on the interval 
+\begin_inset Formula $\left(\zeta-\e,\zeta+\e\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\zeta\in\left[a,b\right]$
+\end_inset
+
+ be a root such that 
+\begin_inset Formula $f^{\prime}\left(\zeta\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $f^{\prime\prime}\left(\zeta\right)\ne0$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ such that Newton's method converges at a linear rate on the interval 
+\begin_inset Formula $\left(\zeta-\e,\zeta+\e\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Modified Newton's method)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $m\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $g\left(x\right)=x-m\cdot\frac{f\left(x\right)}{f^{\prime}\left(x\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n+1}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\zeta\in\left[a,b\right]$
+\end_inset
+
+ be a root of multiplicity 
+\begin_inset Formula $n$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ such that the modified Newton's method of order 
+\begin_inset Formula $n$
+\end_inset
+
+ converges at a quadratic rate on the interval 
+\begin_inset Formula $\left(\zeta-\e,\zeta+\e\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Steffensen's method)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $g\left(x\right)=x-\frac{f\left(x\right)^{2}}{f\left(x+f\left(x\right)\right)-f\left(x\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Domain of convergence)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g:I\to\bbr$
+\end_inset
+
+ be an iterative method and let 
+\begin_inset Formula $\a\in I$
+\end_inset
+
+ be a fixed point, then a maximal interval 
+\begin_inset Formula $J\subseteq I$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a\in J$
+\end_inset
+
+ and for all 
+\begin_inset Formula $x\in J$
+\end_inset
+
+ the iteration method 
+\begin_inset Formula $g$
+\end_inset
+
+ starting at 
+\begin_inset Formula $x$
+\end_inset
+
+ converges to 
+\begin_inset Formula $\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Contraction domain)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g\in C^{1}\left(I,\bbr\right)$
+\end_inset
+
+ be an iterative method and let 
+\begin_inset Formula $\a\in I$
+\end_inset
+
+ be a fixed point with domain of convergence 
+\begin_inset Formula $J$
+\end_inset
+
+, then a maximal interval 
+\begin_inset Formula $K\subseteq J$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a\in K$
+\end_inset
+
+ and for all 
+\begin_inset Formula $x\in K$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|g^{\prime}\left(x\right)\right|\le1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Newton-Raphson method)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr^{n},\bbr^{n}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $g\left(x\right)=x-D_{f}\left(x\right)^{-1}\cdot f\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr^{n},\bbr^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\zeta\in\bbr^{n}$
+\end_inset
+
+ be a simple root, then there exists a neighborhood 
+\begin_inset Formula $\u\subseteq\bbr^{n}$
+\end_inset
+
+ of 
+\begin_inset Formula $\zeta$
+\end_inset
+
+ in which the Newton-Raphson method converges at a quadratic rate.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right],\bbr\right)$
+\end_inset
+
+ be convex and monotone where 
+\begin_inset Formula $f\left(a\right)f\left(b\right)<0$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{regula falsi}$
+\end_inset
+
+ has linear order.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\Pi_{n}=\left\{ f\in\bbr\left[x\right]\mid\deg\left(f\right)\le n\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Trigonometric polynomial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $a_{0}\ldots a_{n},b_{0}\ldots b_{n}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(x\right)=\sum_{k=0}^{n}\left(a_{k}\cos\left(kx\right)+b_{k}\sin\left(kx\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Exponential polynomial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $a_{0}\ldots a_{n},b_{0}\ldots b_{n}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(x\right)=\sum_{k=0}^{n}a_{k}e^{b_{k}x}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Interpolation polynomial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $p\left(x_{i}\right)=f\left(x_{i}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left\{ 0\ldots n\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ be distinct points, then there exists a unique interpolation polynomial 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Lagrange basis polynomial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ be distinct points, then 
+\begin_inset Formula $\ell_{i}\left(x\right)=\frac{\prod_{k\in\left\{ 0\ldots n\right\} \backslash\left\{ i\right\} }\left(x-x_{k}\right)}{\prod_{k\in\left\{ 0\ldots n\right\} \backslash\left\{ i\right\} }\left(x_{i}-x_{k}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ be distinct points, then 
+\begin_inset Formula $\ell_{i}\left(x_{j}\right)=\d_{i,j}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim (Lagrange basis)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ be distinct points, then 
+\begin_inset Formula $\left\{ \ell_{0}\ldots\ell_{n}\right\} $
+\end_inset
+
+ is a basis of 
+\begin_inset Formula $\Pi_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary (Lagrange form)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ be distinct points, then 
+\begin_inset Formula $\sum_{i=0}^{n}f\left(x_{i}\right)\ell_{i}\left(x\right)$
+\end_inset
+
+ is an interpolation polynomial.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim (Newton basis)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x_{0}\ldots x_{n-1}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ \prod_{i=0}^{j}\left(x-x_{i}\right)\right\} _{j=-1}^{n-1}$
+\end_inset
+
+ is a basis of 
+\begin_inset Formula $\Pi_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n+1}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sum_{j=-1}^{n}A_{j+1}\prod_{i=0}^{j}\left(x-x_{i}\right)$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+ at the points 
+\begin_inset Formula $x_{0}\ldots x_{n+1}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{j=-1}^{n-1}A_{j+1}\prod_{i=0}^{j}\left(x-x_{i}\right)$
+\end_inset
+
+ is an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+ at 
+\begin_inset Formula $\left\{ x_{0},\ldots,x_{n}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n+1}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sum_{j=-1}^{n}A_{j+1}\prod_{i=0}^{j}\left(x-x_{i}\right)$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+ at the points 
+\begin_inset Formula $x_{0}\ldots x_{n+1}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{j=-1}^{k-1}A_{j+1}\prod_{i=0}^{j}\left(x-x_{i}\right)$
+\end_inset
+
+ is an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+ at 
+\begin_inset Formula $\left\{ x_{0},\ldots,x_{k}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n+1}\in\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $\sum_{j=-1}^{n}A_{j+1}\prod_{i=0}^{j}\left(x-x_{i}\right)$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+ at the points 
+\begin_inset Formula $x_{0}\ldots x_{n+1}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sum_{j=-1}^{n-1}B_{j+1}\prod_{i=0}^{j}\left(x-x_{i}\right)$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+ at 
+\begin_inset Formula $\left\{ x_{0},\ldots,x_{n}\right\} $
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\sum_{j=-1}^{n}A_{j+1}\prod_{i=0}^{j}\left(x-x_{i}\right)=\left(\sum_{j=-1}^{n-1}B_{j+1}\prod_{i=0}^{j}\left(x-x_{i}\right)\right)+A_{n+1}\prod_{i=0}^{n}\left(x-x_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Divided difference)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{k}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sum_{j=-1}^{k-1}A_{j+1}\prod_{i=0}^{j}\left(x-x_{i}\right)$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+ at 
+\begin_inset Formula $\left\{ x_{0}\ldots x_{k}\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $f\left[x_{0}\ldots x_{k}\right]=A_{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{k}\in\bbr$
+\end_inset
+
+ be distinct and let 
+\begin_inset Formula $\sigma\in S_{k+1}$
+\end_inset
+
+ be a permutation, then 
+\begin_inset Formula $f\left[x_{0}\ldots x_{k}\right]=f\left[x_{\sigma\left(0\right)}\ldots x_{\sigma\left(k\right)}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{j=-1}^{n-1}f\left[x_{0}\ldots x_{j+1}\right]\prod_{i=0}^{j}\left(x-x_{i}\right)$
+\end_inset
+
+ is an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+ at 
+\begin_inset Formula $\left\{ x_{0}\ldots x_{n}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim (Recursive formula for divided differences)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{k}\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $x_{0}\ne x_{k}$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f\left[x_{0}\ldots x_{k}\right]=\frac{f\left[x_{1}\ldots x_{k}\right]-f\left[x_{0}\ldots x_{k-1}\right]}{x_{k}-x_{0}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Interpolation error)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ be an interpolation polynomial, then 
+\begin_inset Formula $e\left(x\right)=f\left(x\right)-p\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem (Expression for the interpolation error)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n},x\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ be an interpolation polynomial, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $e\left(x\right)=f\left[x_{0}\ldots x_{n},x\right]\prod_{i=0}^{n}\left(x-x_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $f\in C^{k}\left(\left(a,b\right)\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{k}\in\left[a,b\right]$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $c\in\left(a,b\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left[x_{0}\ldots x_{k}\right]=\frac{f^{\left(k\right)}\left(c\right)}{k!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary (Error formula for the interpolation polynomial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $f\in C^{n+1}\left(\left(a,b\right)\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n},x\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ be an interpolation polynomial, then there exists 
+\begin_inset Formula $c\in\left(a,b\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $e\left(x\right)=\frac{f^{\left(n+1\right)}\left(c\right)}{\left(n+1\right)!}\prod_{i=0}^{n}\left(x-x_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $f\in C^{n+1}\left(\left(a,b\right)\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n},x\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ be an interpolation polynomial, then there exists 
+\begin_inset Formula $c\in\left(a,b\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|e\left(x\right)\right|=\left|\frac{f^{\left(n+1\right)}\left(c\right)}{\left(n+1\right)!}\right|\left(b-a\right)^{n+1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $f\in C^{n+1}\left(\left(a,b\right)\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $M\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\sup\left|f^{\left(n+1\right)}\right|\le M$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n},x\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ be an interpolation polynomial, then 
+\begin_inset Formula $\left|e\left(x\right)\right|\le\frac{M\left(b-a\right)^{n+1}}{\left(n+1\right)!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Spline function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $\left\{ x_{0}\ldots x_{n}\right\} $
+\end_inset
+
+ be a partition of 
+\begin_inset Formula $\left[a,b\right]$
+\end_inset
+
+ and let 
+\begin_inset Formula $k,m\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $f\in C^{m}\left(\left[a,b\right]\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $f_{\upharpoonright_{\left[x_{i-1},x_{i}\right]}}\in\Pi_{k}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left\{ 1\ldots n\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $\left\{ x_{0}\ldots x_{n}\right\} $
+\end_inset
+
+ be a partition of 
+\begin_inset Formula $\left[a,b\right]$
+\end_inset
+
+, then a spline function of degree 
+\begin_inset Formula $k$
+\end_inset
+
+ without a smoothness order is a spline function of degree 
+\begin_inset Formula $k$
+\end_inset
+
+ and smoothness order 
+\begin_inset Formula $k-1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Piecewise linear interpolant)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $\left\{ x_{0}\ldots x_{n}\right\} $
+\end_inset
+
+ be a partition of 
+\begin_inset Formula $\left[a,b\right]$
+\end_inset
+
+, then a spline function of degree 
+\begin_inset Formula $1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\left[a,b\right]\to\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left[\left\{ a+\frac{b-a}{n}\cdot i\right\} _{i=0}^{n}\right]=\frac{1}{n!\left(\frac{b-a}{n}\right)^{n}}\left(\sum_{k=0}^{n}\left(-1\right)^{k}{n \choose k}f\left(a+\frac{b-a}{n}\cdot k\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Divided difference with repetition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left[x,x\right]=f^{\prime}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left[x,x\right]=\lim_{h\to0}f\left[x,x+h\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Divided difference with repetitions)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ be in increasing order, then 
+\begin_inset Formula $f\left[x_{0}\ldots x_{n}\right]=\left\{ \begin{smallmatrix}\frac{f\left[x_{1}\ldots x_{n}\right]-f\left[x_{0}\ldots x_{n-1}\right]}{x_{n}-x_{0}} &  & x_{0}<x_{n}\\
+\frac{f^{\left(n\right)}\left(x_{0}\right)}{n!} &  & x_{0}=x_{n}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Hermite interpolation polynomial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{m}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $g:\left\{ x_{0}\ldots x_{m}\right\} \to\bbn_{+}$
+\end_inset
+
+ where 
+\begin_inset Formula $\sum_{i=0}^{m}g\left(x_{i}\right)=n+1$
+\end_inset
+
+, then 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $p^{\left(j\right)}\left(x_{i}\right)=f^{\left(j\right)}\left(x_{i}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left\{ 0\ldots m\right\} $
+\end_inset
+
+ and for all 
+\begin_inset Formula $j\in\left\{ 0\ldots g\left(x_{i}\right)-1\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{m}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $g:\left\{ x_{0}\ldots x_{m}\right\} \to\bbn_{+}$
+\end_inset
+
+ where 
+\begin_inset Formula $\sum_{i=0}^{m}g\left(x_{i}\right)=n+1$
+\end_inset
+
+, then there exists a unique Hermite interpolation polynomial 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Hermite spline function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}$
+\end_inset
+
+ be a partition of 
+\begin_inset Formula $\left[a,b\right]$
+\end_inset
+
+ and let 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+, then a spline function of degree 
+\begin_inset Formula $k$
+\end_inset
+
+ and smoothness order 1.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{j=-1}^{n-1}f\left[x_{0}\ldots x_{j+1}\right]\prod_{i=0}^{j}\left(x-x_{i}\right)$
+\end_inset
+
+ is a Hermite interpolation polynomial.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Bernstein basis polynomial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $k\in\left\{ 0\ldots n\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $B_{n}^{k}:\left[0,1\right]\to\bbr$
+\end_inset
+
+ defined by 
+\begin_inset Formula $B_{n}^{k}\left(x\right)={n \choose k}x^{k}\left(1-x\right)^{n-k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ B_{n}^{k}\right\} _{k=0}^{n}$
+\end_inset
+
+ is a basis of 
+\begin_inset Formula $\Pi_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $P_{n}^{B}:\left(\left[0,1\right]\to\bbr\right)\times\left[0,1\right]\to\bbr$
+\end_inset
+
+ defined by 
+\begin_inset Formula $P_{n}^{B}\left(f,x\right)=\sum_{k=0}^{n}B_{n}^{k}\left(x\right)\cdot f\left(\frac{k}{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $f,g:\left[0,1\right]\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $\lambda,\mu\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $P_{n}^{B}\left(\lambda f+\mu g,x\right)=\lambda P_{n}^{B}\left(f,x\right)+\mu P_{n}^{B}\left(g,x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $k\in\left\{ 0\ldots n\right\} $
+\end_inset
+
+ we have 
+\begin_inset Formula $B_{n}^{k}\ge0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $f:\left[0,1\right]\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $c\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $P_{n}^{B}\left(c,x\right)=c$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $P_{n}^{B}\left(x,x\right)=x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $P_{n}^{B}\left(x^{2},x\right)=x^{2}+\frac{1}{n}\left(x-x^{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\sum_{k=0}^{n}B_{n}^{k}\left(x\right)\left(\frac{k}{n}-x\right)^{2}=\frac{x\left(1-x\right)}{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $B_{n}^{k}\left(x\right)=xB_{n-1}^{k-1}\left(x\right)+\left(1-x\right)B_{n-1}^{k}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\left[0,1\right]\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\left[0,1\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(x\right)=\lim_{n\to\infty}P_{n}^{B}\left(f,x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\left[0,1\right]\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\left[0,1\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\sup\left|f\left(x\right)-P_{n}^{B}\left(x\right)\right|=\O\left(\frac{1}{\sqrt{n}}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Semi-inner product)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a finitely generated vector space, then 
+\begin_inset Formula $H:V^{2}\to\bbc$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+Hermiticity: 
+\begin_inset Formula $\forall a,b\in V.H\left(a,b\right)=\overline{H\left(b,a\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Linearity: 
+\begin_inset Formula $\forall a,b,c\in V.\forall\a,\b\in\bbr.H\left(\a a+\b b,c\right)=\a H\left(a,c\right)+\b H\left(b,c\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Positivity: 
+\begin_inset Formula $\forall a\in V.H\left(a,a\right)\in\bbr_{+}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Induced seminorm)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a finitely generated vector space and let 
+\begin_inset Formula $H$
+\end_inset
+
+ be a semi-inner product on 
+\begin_inset Formula $V$
+\end_inset
+
+, then 
+\begin_inset Formula $\norm a=\sqrt{H\left(a,a\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Least squares approximation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a finitely generated vector space, let 
+\begin_inset Formula $H$
+\end_inset
+
+ be a semi-inner product over 
+\begin_inset Formula $V$
+\end_inset
+
+, let 
+\begin_inset Formula $\left\{ v_{0}\ldots v_{n}\right\} \subseteq V$
+\end_inset
+
+ be linearly independent where 
+\begin_inset Formula $H$
+\end_inset
+
+ is an inner product over 
+\begin_inset Formula $\sp\left\{ v_{0}\ldots v_{n}\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $u\in V$
+\end_inset
+
+, then 
+\begin_inset Formula $\arg\min_{v\in\sp\left\{ v_{0}\ldots v_{n}\right\} }\left(\dist\left(u,v\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a finitely generated vector space, let 
+\begin_inset Formula $H$
+\end_inset
+
+ be a semi-inner product over 
+\begin_inset Formula $V$
+\end_inset
+
+, let 
+\begin_inset Formula $\left\{ v_{0}\ldots v_{n}\right\} \subseteq V$
+\end_inset
+
+ be linearly independent where 
+\begin_inset Formula $H$
+\end_inset
+
+ is an inner product over 
+\begin_inset Formula $\sp\left\{ v_{0}\ldots v_{n}\right\} $
+\end_inset
+
+, let 
+\begin_inset Formula $u\in V$
+\end_inset
+
+ and let 
+\begin_inset Formula $c_{0}\ldots c_{n}\in\bbr$
+\end_inset
+
+, then (
+\begin_inset Formula $\sum_{i=0}^{n}c_{i}v_{i}$
+\end_inset
+
+ is a least squares approximation of 
+\begin_inset Formula $u$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $k\in\left\{ 0\ldots n\right\} $
+\end_inset
+
+ we have 
+\begin_inset Formula $\sum_{i=0}^{n}c_{i}\left(v_{i},v_{k}\right)=\left(u,v_{k}\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a finitely generated vector space, let 
+\begin_inset Formula $H$
+\end_inset
+
+ be a semi-inner product over 
+\begin_inset Formula $V$
+\end_inset
+
+, let 
+\begin_inset Formula $\left\{ v_{0}\ldots v_{n}\right\} \subseteq V$
+\end_inset
+
+ be linearly independent where 
+\begin_inset Formula $H$
+\end_inset
+
+ is an inner product over 
+\begin_inset Formula $\sp\left\{ v_{0}\ldots v_{n}\right\} $
+\end_inset
+
+, let 
+\begin_inset Formula $u\in V$
+\end_inset
+
+ and let 
+\begin_inset Formula $v\in\sp\left\{ v_{0}\ldots v_{n}\right\} $
+\end_inset
+
+ be a least squares approximation, then 
+\begin_inset Formula $\left(v-u\right)\perp\sp\left\{ v_{0}\ldots v_{n}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (System of normal equations)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a finitely generated vector space, let 
+\begin_inset Formula $H$
+\end_inset
+
+ be a semi-inner product over 
+\begin_inset Formula $V$
+\end_inset
+
+, let 
+\begin_inset Formula $\left\{ v_{0}\ldots v_{n}\right\} \subseteq V$
+\end_inset
+
+ be linearly independent where 
+\begin_inset Formula $H$
+\end_inset
+
+ is an inner product over 
+\begin_inset Formula $\sp\left\{ v_{0}\ldots v_{n}\right\} $
+\end_inset
+
+, let 
+\begin_inset Formula $u\in V$
+\end_inset
+
+ and let 
+\begin_inset Formula $c_{0}\ldots c_{n}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{i=0}^{n}c_{i}\left(v_{i},v_{k}\right)=\left(u,v_{k}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a finitely generated vector space, let 
+\begin_inset Formula $H$
+\end_inset
+
+ be a semi-inner product over 
+\begin_inset Formula $V$
+\end_inset
+
+, let 
+\begin_inset Formula $\left\{ v_{0}\ldots v_{n}\right\} \subseteq V$
+\end_inset
+
+ be linearly independent and orthogonal where 
+\begin_inset Formula $H$
+\end_inset
+
+ is an inner product over 
+\begin_inset Formula $\sp\left\{ v_{0}\ldots v_{n}\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $u\in V$
+\end_inset
+
+, then the least squares approximation is 
+\begin_inset Formula $\sum_{i=0}^{n}\frac{H\left(u,v_{i}\right)}{H\left(v_{i},v_{i}\right)}\cdot v_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Weighted inner product)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $w\in C^{1}\left(\left[a,b\right]\right)$
+\end_inset
+
+ be strictly positive up to a null set, then 
+\begin_inset Formula $H:C^{1}\left(\left[a,b\right]\right)^{2}\to\bbr$
+\end_inset
+
+ defined by 
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $H\left(f,g\right)=\intop_{a}^{b}\left(f\cdot g\cdot w\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $w\in C^{1}\left(\left[a,b\right]\right)$
+\end_inset
+
+ be strictly positive up to a null set, then the inner product weighted by 
+\begin_inset Formula $w$
+\end_inset
+
+ is an inner product over 
+\begin_inset Formula $C^{1}\left(\left[a,b\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Orthogonal sequence of polynomials)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $H$
+\end_inset
+
+ be an inner product over 
+\begin_inset Formula $\bbr\left[x\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ q_{n}\right\} _{n=0}^{\infty}\subseteq\bbr\left[x\right]$
+\end_inset
+
+ where 
+\begin_inset Formula $q_{n}\in\Pi_{n}$
+\end_inset
+
+ and for all 
+\begin_inset Formula $i\ne j$
+\end_inset
+
+ we have 
+\begin_inset Formula $H\left(q_{i},q_{j}\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Legendre polynomials)
+\series default
+\color inherit
+: 
+\begin_inset Formula $P_{0}\left(x\right)=1$
+\end_inset
+
+ and 
+\begin_inset Formula $P_{1}\left(x\right)=x$
+\end_inset
+
+ and 
+\begin_inset Formula $P_{n+1}\left(x\right)=\frac{2n+1}{n+1}xP_{n}\left(x\right)-\frac{n}{n+1}P_{n-1}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let the inner product be weighted by 
+\begin_inset Formula $1$
+\end_inset
+
+ on the interval 
+\begin_inset Formula $\left[-1,1\right]$
+\end_inset
+
+, then the Legendre polynomials form an orthogonal sequence of polynomials.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn\backslash\left\{ 0,1\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $P_{n+1}\left(x\right)=x\cdot P_{n}\left(x\right)-\frac{\left(P_{n},P_{n}\right)}{\left(P_{n-1},P_{n-1}\right)}P_{n-1}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Chebyshev polynomials)
+\series default
+\color inherit
+: 
+\begin_inset Formula $T_{n}\left(x\right)=\cos\left(n\cdot\arccos\left(x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let the inner product be weighted by 
+\begin_inset Formula $\frac{1}{\sqrt{1-x^{2}}}$
+\end_inset
+
+ on the interval 
+\begin_inset Formula $\left[-1,1\right]$
+\end_inset
+
+, then the Chebyshev polynomials form an orthogonal sequence of polynomials.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $T_{0}\left(x\right)=1$
+\end_inset
+
+ and 
+\begin_inset Formula $T_{1}\left(x\right)=x$
+\end_inset
+
+ and 
+\begin_inset Formula $T_{n+1}\left(x\right)=2xT_{n}\left(x\right)-T_{n-1}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Laguerre polynomials)
+\series default
+\color inherit
+: 
+\begin_inset Formula $L_{0}\left(x\right)=1$
+\end_inset
+
+ and 
+\begin_inset Formula $L_{1}\left(x\right)=1-x$
+\end_inset
+
+ and 
+\begin_inset Formula $L_{n+1}\left(x\right)=\left(\frac{2n+1}{n+1}-\frac{x}{n+1}\right)L_{n}\left(x\right)-\frac{n}{n+1}L_{n-1}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let the inner product be weighted by 
+\begin_inset Formula $e^{-x}$
+\end_inset
+
+ on the interval 
+\begin_inset Formula $\left[0,\infty\right)$
+\end_inset
+
+, then the Laguerre polynomials form an orthogonal sequence of polynomials.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Hermite polynomials)
+\series default
+\color inherit
+: 
+\begin_inset Formula $H_{0}\left(x\right)=1$
+\end_inset
+
+ and 
+\begin_inset Formula $H_{1}\left(x\right)=2x$
+\end_inset
+
+ and 
+\begin_inset Formula $H_{n+1}\left(x\right)=2xH_{n}\left(x\right)-2nH_{n-1}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let the inner product be weighted by 
+\begin_inset Formula $e^{-x^{2}}$
+\end_inset
+
+ on the interval 
+\begin_inset Formula $\left(-\infty,\infty\right)$
+\end_inset
+
+, then the Hermite polynomials form an orthogonal sequence of polynomials.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbn^{2}\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $Q_{n+1}\left(x\right)=xQ_{n}\left(x\right)+\sum_{i=0}^{n}f\left(n+1,i\right)\cdot Q_{i}\left(x\right)$
+\end_inset
+
+ be an orthogonal sequence of polynomials, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f\left(n+1,i\right)=-\frac{\left(xQ_{n},Q_{i}\right)}{\left(Q_{j},Q_{j}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $i\in\left\{ 0\ldots n-2\right\} $
+\end_inset
+
+ we have 
+\begin_inset Formula $f\left(n+1,i\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $m,n\in\bbn_{+}$
+\end_inset
+
+ where 
+\begin_inset Formula $m>n$
+\end_inset
+
+, let 
+\begin_inset Formula $A\in\M$
+\end_inset
+
+ where the columns of 
+\begin_inset Formula $A$
+\end_inset
+
+ are linearly independent, let 
+\begin_inset Formula $b\in\bbr^{m}$
+\end_inset
+
+ and let 
+\begin_inset Formula $b^{\prime}\in\bbr^{m}$
+\end_inset
+
+ be a least squares approximation of 
+\begin_inset Formula $b$
+\end_inset
+
+ to the space 
+\begin_inset Formula $\left\{ Ax\mid x\in\bbr^{n}\right\} $
+\end_inset
+
+, then there exists a unique solution to the system 
+\begin_inset Formula $A^{T}Ax=A^{T}b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+, then 
+\begin_inset Formula $f^{\prime}\left(x\right)=p^{\prime}\left(x\right)+\frac{\text{d}}{\text{d}x}\left(f\left[x_{0}\ldots x_{n},x\right]\prod_{i=0}^{n}\left(x-x_{i}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Error in the derivative)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+, then 
+\begin_inset Formula $e_{f^{\prime}}\left(x\right)=e_{f}^{\prime}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Valid order of points)
+\series default
+\color inherit
+: Points 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ such that if 
+\begin_inset Formula $x_{i}=x_{j}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ x_{i}\ldots x_{j}\right\} =\left\{ x_{i}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ be in a valid order and let 
+\begin_inset Formula $\sigma\in S_{n+1}$
+\end_inset
+
+ be a permutation in a valid order, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f\left[x_{0}\ldots x_{n}\right]=f\left[x_{\sigma\left(0\right)}\ldots x_{\sigma\left(n\right)}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left[x_{0}\ldots x_{n},x\right]$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\frac{\text{d}}{\text{d}x}f\left[x_{0}\ldots x_{n},x\right]\right)\left(x\right)=f\left[x_{0}\ldots x_{n},x,x\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $e_{f^{\prime}}\left(x\right)=f\left[x_{0}\ldots x_{n},x,x\right]\prod_{i=0}^{n}\left(x-x_{i}\right)+f\left[x_{0}\ldots x_{n},x\right]\frac{\text{d}}{\text{d}x}\left(\prod_{i=0}^{n}\left(x-x_{i}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\left[a,b\right]\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\left[a,b\right]$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $\zeta,\xi\in\left(a,b\right)$
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f^{\prime}\left(x\right)=p^{\prime}\left(x\right)+\frac{f^{\left(n+2\right)}\left(\zeta\right)}{\left(n+2\right)!}\cdot\prod_{i=0}^{n}\left(x-x_{i}\right)+\frac{f^{\left(n+1\right)}\left(\xi\right)}{\left(n+1\right)!}\cdot\frac{\text{d}}{\text{d}x}\left(\prod_{i=0}^{n}\left(x-x_{i}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\left[a,b\right]\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\prod_{i=0}^{n}\left(a-x_{i}\right)=0$
+\end_inset
+
+, then 
+\begin_inset Formula $e_{f^{\prime}}\left(a\right)=\O\left(\left(b-a\right)^{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\frac{\text{d}}{\text{d}x}\left(\prod_{i=0}^{n}\left(x-x_{i}\right)\right)\left(a\right)=0$
+\end_inset
+
+, then 
+\begin_inset Formula $e_{f^{\prime}}\left(a\right)=\O\left(\left(b-a\right)^{n+1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Order of approximation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+, then a maximal 
+\begin_inset Formula $p\in\bbn$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $C\in\bbr$
+\end_inset
+
+ and there exists
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $h\in\left[\min_{i\ne j}\left|x_{i}-x_{j}\right|,\max\left|x_{i}-x_{j}\right|\right]$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|e_{f^{\prime}}\left(a\right)\right|\le Ch^{p}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark
+\series default
+\color inherit
+: Let there be an approximation method over the points 
+\begin_inset Formula $x_{1}\ldots x_{n}$
+\end_inset
+
+ with maximal distance 
+\begin_inset Formula $h$
+\end_inset
+
+ between the points and with error 
+\begin_inset Formula $e\left(x\right)$
+\end_inset
+
+, then the order of approximation of the method is the maximal 
+\begin_inset Formula $p\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|e\left(x\right)\right|=\O\left(h^{p}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbr\backslash\left\{ x_{0}\ldots x_{n}\right\} $
+\end_inset
+
+ such that 
+\begin_inset Formula $\left\{ x_{0}\ldots x_{n}\right\} $
+\end_inset
+
+ are symmetric around 
+\begin_inset Formula $a$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\text{d}}{\text{d}x}\left(\prod_{i=0}^{n}\left(x-x_{i}\right)\right)\left(a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Algebraic degree of accuracy)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $e:\bbr\to\bbr$
+\end_inset
+
+ be an error of an approximation formula, then a maximal 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ we have 
+\begin_inset Formula $e_{p}=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{m}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\size small
+\begin_inset Formula $f^{\prime\prime}\left(x\right)=p^{\prime\prime}\left(x\right)+f\left[x_{0}\ldots x_{n},x,x,x\right]\prod_{i=0}^{n}\left(x-x_{i}\right)+2f\left[x_{0}\ldots x_{n},x,x\right]\frac{\text{d}}{\text{d}x}\left(\prod_{i=0}^{n}\left(x-x_{i}\right)\right)+f\left[x_{0}\ldots x_{n},x\right]\frac{\text{d}^{2}}{\text{d}x^{2}}\left(\prod_{i=0}^{n}\left(x-x_{i}\right)\right)$
+\end_inset
+
+\size default
+.
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Formula $f^{\prime\prime}\left(x\right)=p^{\prime\prime}\left(x\right)+\sum_{i=0}^{m}f\left[x_{0}\ldots x_{n},\underbrace{x\ldots x}_{m+1-i}\right]\frac{\text{d}^{i}}{\text{d}x^{i}}\left(\prod_{i=0}^{n}\left(x-x_{i}\right)\right)$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n+3}\left(\left[a,b\right]\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\left[a,b\right]$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $\zeta,\xi,\chi\in\left(a,b\right)$
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f^{\prime\prime}\left(x\right)=p^{\prime\prime}\left(x\right)+2\cdot\frac{f^{\left(n+3\right)}\left(\zeta\right)}{\left(n+3\right)!}\cdot\prod_{i=0}^{n}\left(x-x_{i}\right)+2\cdot\frac{f^{\left(n+2\right)}\left(\xi\right)}{\left(n+2\right)!}\cdot\frac{\text{d}}{\text{d}x}\left(\prod_{i=0}^{n}\left(x-x_{i}\right)\right)+\frac{f^{\left(n+1\right)}\left(\chi\right)}{\left(n+1\right)!}\cdot\frac{\text{d}^{2}}{\text{d}x^{2}}\left(\prod_{i=0}^{n}\left(x-x_{i}\right)\right)$
+\end_inset
+
+.
+\series bold
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n+m+1}\left(\left[a,b\right]\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\left[a,b\right]$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $\left\{ c_{i}\right\} _{i=0}^{m}\subseteq\left(a,b\right)$
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f^{\left(m\right)}\left(x\right)=p^{\left(m\right)}\left(x\right)+\sum_{i=0}^{m}\frac{m!}{i!}\cdot\frac{f^{\left(n+m+1-i\right)}\left(c_{i}\right)}{\left(n+m+1-i\right)!}\cdot\frac{\text{d}^{i}}{\text{d}x^{i}}\prod_{i=0}^{n}\left(x-x_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Forward difference rule for approximating a derivative)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $h>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{f\left(a+h\right)-f\left(a\right)}{h}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+ where there exists a neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ in which 
+\begin_inset Formula $f^{\prime\prime}$
+\end_inset
+
+ is bounded, then the order of approximation of the forward difference is 
+\begin_inset Formula $\O\left(h\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Central difference rule for approximating a derivative)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $h>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{f\left(a+h\right)-f\left(a-h\right)}{2h}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $h>0$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+ at the points 
+\begin_inset Formula $\left\{ a+h,a-h\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $p^{\prime}\left(a\right)=\frac{f\left(a+h\right)-f\left(a-h\right)}{2h}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{3}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+ where there exists a neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ in which 
+\begin_inset Formula $f^{\prime\prime\prime}$
+\end_inset
+
+ is bounded, then the order of approximation of the central difference is 
+\begin_inset Formula $\O\left(h^{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{3}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+ where there exists a neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ in which 
+\begin_inset Formula $f^{\prime\prime\prime}$
+\end_inset
+
+ is bounded, then the central difference has algebraic degree of accuracy 2.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem [Richardson 1911]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $h>0$
+\end_inset
+
+ and let 
+\begin_inset Formula $D$
+\end_inset
+
+ be an approximation method for 
+\begin_inset Formula $f^{\prime}\left(a\right)$
+\end_inset
+
+ of order 
+\begin_inset Formula $\O\left(h^{2k}\right)$
+\end_inset
+
+ with difference 
+\begin_inset Formula $h$
+\end_inset
+
+ between its points, then 
+\begin_inset Formula $f^{\prime}\left(a\right)=D\left(h\right)+\sum_{i=0}^{\infty}C_{i}h^{2k+2i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary (Richardson extrapolation) [Richardson 1911]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $h>0$
+\end_inset
+
+ and let 
+\begin_inset Formula $D\left(h\right)$
+\end_inset
+
+ be an approximation method for 
+\begin_inset Formula $f^{\prime}\left(a\right)$
+\end_inset
+
+ of order 
+\begin_inset Formula $\O\left(h^{2k}\right)$
+\end_inset
+
+ with difference 
+\begin_inset Formula $h$
+\end_inset
+
+ between its points, then 
+\begin_inset Formula $f^{\prime}\left(a\right)=\frac{4^{k}D\left(h\right)-D\left(2h\right)}{4^{k}-1}+\O\left(h^{2k+2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in R\left(\left[a,b\right]\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+, then 
+\begin_inset Formula $\intop_{a}^{b}f=\intop_{a}^{b}p+\intop_{a}^{b}f\left[x_{0}\ldots x_{n},x\right]\prod_{i=0}^{n}\left(x-x_{i}\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Error in the integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in R\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $E\left(\intop_{a}^{b}f\right)=\intop_{a}^{b}e_{f}\left(x\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n+1}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n},k\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $\max_{i\in\left[n\right]}\max_{x\in\left[a,b\right]}\left|x-x_{i}\right|\le k\left(b-a\right)$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left|E\left(\intop_{a}^{b}f\right)\right|\le\max_{x\in\left[a,b\right]}\frac{\left|f^{\left(n+1\right)}\left(x\right)\right|}{\left(n+1\right)!}\left(b-a\right)\left(k\left(b-a\right)\right)^{n+1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n+1}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n},k\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $\max_{i\in\left[n\right]}\max_{x\in\left[a,b\right]}\left|x-x_{i}\right|\le k\left(b-a\right)$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left|E\left(\intop_{a}^{b}f\right)\right|=\O\left(\left(b-a\right)^{n+2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n+1}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $\prod_{i=0}^{n}\left(x-x_{i}\right)$
+\end_inset
+
+ has constant sign on the interval 
+\begin_inset Formula $\left[a,b\right]$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\xi\in\left(a,b\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|E\left(\intop_{a}^{b}f\right)\right|=\frac{f^{\left(n+1\right)}\left(\xi\right)}{\left(n+1\right)!}\intop_{a}^{b}\prod_{i=0}^{n}\left(x-x_{i}\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n+1}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $\prod_{i=0}^{n}\left(x-x_{i}\right)$
+\end_inset
+
+ has constant sign on the interval 
+\begin_inset Formula $\left[a,b\right]$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left|E\left(\intop_{a}^{b}f\right)\right|=\O\left(\left(b-a\right)^{n+2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Rectangle rule for approximating an integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(b-a\right)f\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{1}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\xi\in\left(a,b\right)$
+\end_inset
+
+ such that the error of the rectangle rule is 
+\begin_inset Formula $E\left(\intop_{a}^{b}f\right)=\frac{\left(b-a\right)^{2}}{2}f^{\prime}\left(\xi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Trapezoidal rule for approximating an integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{b-a}{2}\left(f\left(a\right)+f\left(b\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\xi\in\left(a,b\right)$
+\end_inset
+
+ such that the error of the trapezoidal rule is 
+\begin_inset Formula $E\left(\intop_{a}^{b}f\right)=-\frac{\left(b-a\right)^{3}}{12}f^{\prime\prime}\left(\xi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n+2}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n+1}\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $\intop_{a}^{b}\prod_{i=0}^{n}\left(x-x_{i}\right)\text{d}x=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\prod_{i=0}^{n+1}\left(x-x_{i}\right)$
+\end_inset
+
+ has constant sign on the interval 
+\begin_inset Formula $\left[a,b\right]$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\xi\in\left(a,b\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $E\left(\intop_{a}^{b}f\right)=\frac{f^{\left(n+2\right)}\left(\xi\right)}{\left(n+2\right)!}\intop_{a}^{b}\prod_{i=0}^{n+1}\left(x-x_{i}\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n+2}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n+1}\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $\intop_{a}^{b}\prod_{i=0}^{n}\left(x-x_{i}\right)\text{d}x=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\prod_{i=0}^{n+1}\left(x-x_{i}\right)$
+\end_inset
+
+ has constant sign on the interval 
+\begin_inset Formula $\left[a,b\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|E\left(\intop_{a}^{b}f\right)\right|=\O\left(\left(b-a\right)^{n+3}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Midpoint rule for approximating an integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(b-a\right)f\left(\frac{a+b}{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\xi\in\left(a,b\right)$
+\end_inset
+
+ such that the error of the midpoint rule is 
+\begin_inset Formula $E\left(\intop_{a}^{b}f\right)=\frac{\left(b-a\right)^{3}}{24}f^{\prime\prime}\left(\xi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in R\left(\left[a,b\right]\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $A_{0}\ldots A_{n}\in\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\left[a,b\right]$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+, then (the rule 
+\begin_inset Formula $\sum_{i=0}^{n}A_{i}f\left(x_{i}\right)$
+\end_inset
+
+ for approximating an integral has algebraic degree of accuracy of at least 
+\begin_inset Formula $n$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\intop_{a}^{b}p\left(x\right)\text{d}x=\sum_{i=0}^{n}A_{i}p\left(x_{i}\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f,w\in R\left(\left[a,b\right]\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $w\ge0$
+\end_inset
+
+, let 
+\begin_inset Formula $A_{0}\ldots A_{n}\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}\in\left[a,b\right]$
+\end_inset
+
+, then (the rule 
+\begin_inset Formula $\sum_{i=0}^{n}A_{i}f\left(x_{i}\right)$
+\end_inset
+
+ for approximating 
+\begin_inset Formula $\intop_{a}^{b}f\left(x\right)w\left(x\right)\text{d}x$
+\end_inset
+
+ has algebraic degree of accuracy of at least 
+\begin_inset Formula $n$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $i\in\left\{ 0\ldots n\right\} $
+\end_inset
+
+ we have 
+\begin_inset Formula $A_{i}=\intop_{a}^{b}\ell_{i}\left(x\right)w\left(x\right)\text{d}x$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Simpson's rule for approximating an integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{b-a}{6}\left(f\left(a\right)+4f\left(\frac{a+b}{2}\right)+f\left(b\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+, then Simpson's rule has algebraic degree of accuracy 3.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{4}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\xi\in\left(a,b\right)$
+\end_inset
+
+ such that the error of Simpson's rule is 
+\begin_inset Formula $E\left(\intop_{a}^{b}f\right)=-\left(\frac{b-a}{2}\right)^{5}\cdot\frac{f^{\left(4\right)}\left(\xi\right)}{90}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Composite trapezoidal rule for approximating an integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}$
+\end_inset
+
+ be a partition with constant difference 
+\begin_inset Formula $h$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $T_{h}\left(f\right)=\sum_{i=0}^{n-1}\frac{h}{2}\left(f\left(x_{i}\right)+f\left(x_{i+1}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\xi\in\left(a,b\right)$
+\end_inset
+
+ such that the error of the composite trapezoidal rule is 
+\begin_inset Formula $E\left(\intop_{a}^{b}f\right)=-\frac{\left(b-a\right)h^{2}}{12}f^{\prime\prime}\left(\xi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+ be twice differentiable where 
+\begin_inset Formula $\left|f^{\left(2\right)}\right|\le M$
+\end_inset
+
+, then the error of the composite trapezoidal rule is 
+\begin_inset Formula $\left|E\left(\intop_{a}^{b}f\right)\right|\le\frac{\left(b-a\right)h^{2}}{12}M$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Composite Simpson's rule for approximating an integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{2M}$
+\end_inset
+
+ be a partition with constant difference 
+\begin_inset Formula $h$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $S_{h}\left(f\right)=\frac{h}{3}\left(f\left(x_{0}\right)+f\left(x_{2M}\right)+2\sum_{i=1}^{M-1}f\left(x_{2i}\right)+4\sum_{i=1}^{M-1}f\left(x_{2i-1}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{4}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\xi\in\left(a,b\right)$
+\end_inset
+
+ such that the error of the composite Simpson's rule is 
+\begin_inset Formula $E\left(\intop_{a}^{b}f\right)=-\frac{\left(b-a\right)h^{4}}{180}f^{\left(4\right)}\left(\xi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{0}\ldots x_{n}$
+\end_inset
+
+ be a partition with constant difference 
+\begin_inset Formula $h$
+\end_inset
+
+, then 
+\begin_inset Formula $S_{h}\left(f\right)=\frac{4T_{h}\left(f\right)-T_{2h}\left(f\right)}{3}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Composite trapezoidal rule with error for approximating an integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\left[a,b\right]\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}$
+\end_inset
+
+ be a partition with constant difference 
+\begin_inset Formula $h$
+\end_inset
+
+ and let 
+\begin_inset Formula $\e\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{i=0}^{n-1}\frac{h}{2}\left(f\left(x_{i}\right)+\e_{i}+f\left(x_{i+1}\right)+\e_{i+1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\left[a,b\right]\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $x_{0}\ldots x_{n}$
+\end_inset
+
+ be a partition with constant difference 
+\begin_inset Formula $h$
+\end_inset
+
+ and let 
+\begin_inset Formula $\e\in\bbr^{n}$
+\end_inset
+
+, then the error of the composite trapezoidal rule with error is 
+\begin_inset Formula $\left|E\left(\intop_{a}^{b}f\right)\right|\le\frac{\left(b-a\right)h^{2}}{12}\left|f^{\prime\prime}\left(\xi\right)\right|+\left(b-a\right)\cdot\max_{i\in\left[n\right]}\left(\e_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then the leading coefficient of 
+\begin_inset Formula $T_{n}\left(x\right)$
+\end_inset
+
+ is 
+\begin_inset Formula $2^{n-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ T_{n}=0\right\} =\left\{ \cos\left(\frac{2k+1}{n}\cdot\frac{\pi}{2}\right)\bmid k\in\left\{ 0,\ldots,n-1\right\} \right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\left\{ T_{n}=0\right\} \right|=n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $-1\le T_{n}\le1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then the extremum points of 
+\begin_inset Formula $T_{n}$
+\end_inset
+
+ on the interval 
+\begin_inset Formula $\left(-1,1\right)$
+\end_inset
+
+ are 
+\begin_inset Formula $\left\{ \cos\left(\frac{k\pi}{n}\right)\mid k\in\left\{ 0,\ldots,n\right\} \right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Gauss rule for approximating an integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f,w\in R\left(\left[a,b\right]\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $w\ge0$
+\end_inset
+
+, let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $\left\{ q_{i}\right\} _{i=0}^{\infty}$
+\end_inset
+
+ be an orthogonal sequence of polynomials where 
+\begin_inset Formula $\sols\left(q_{n+1}\right)=\left\{ x_{0}\ldots x_{n}\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{i=0}^{n}\left(\left(\intop_{a}^{b}\ell_{i}\left(x\right)w\left(x\right)\text{d}x\right)\cdot f\left(x_{i}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $w\in R\left(\left[a,b\right]\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $w\ge0$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C^{2n+2}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\xi\in\left(a,b\right)$
+\end_inset
+
+ such that the error of the Gauss rule is 
+\begin_inset Formula $E\left(\intop_{a}^{b}f\right)=\frac{f^{\left(2n+2\right)}\left(\xi\right)}{\left(2n+2\right)!}\cdot\intop_{a}^{b}\left(\prod_{i=0}^{n}\left(x-x_{i}\right)\right)^{2}w\left(x\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $w\in R\left(\left[a,b\right]\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $w\ge0$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C^{2n+2}\left(\left[a,b\right]\right)$
+\end_inset
+
+, then the Gauss rule has algebraic degree of accuracy 
+\begin_inset Formula $2n+1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{n+1}\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $c\in\left(a,b\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\norm{e\left(x\right)}_{\infty}=\left|\frac{f^{\left(n+1\right)}\left(c\right)}{\left(n+1\right)!}\right|\cdot\norm{\prod_{i=0}^{n}\left(x-x_{i}\right)}_{\infty}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Monic Chebyshev polynomial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\widehat{T}_{n}\left(x\right)=\frac{1}{2^{n-1}}T_{n}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Minimax polynomial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+, then a monic 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $q\in\Pi_{n}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\norm{f\left(x\right)-p\left(x\right)}_{\infty}\le\norm{f\left(x\right)-q\left(x\right)}_{\infty}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (Minimax property of the Chebyshev polynomials) [Chebyshev 185?]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ be monic on the interval 
+\begin_inset Formula $\left[-1,1\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\norm{\widehat{T}_{n}}_{\infty}\le\norm p_{\infty}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: The minimax polynomial of degree 
+\begin_inset Formula $n$
+\end_inset
+
+ of 
+\begin_inset Formula $x^{n+1}$
+\end_inset
+
+ on the interval 
+\begin_inset Formula $\left[-1,1\right]$
+\end_inset
+
+ is 
+\begin_inset Formula $x^{n+1}-\widehat{T}_{n+1}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in R\left(\left[-1,1\right]\right)$
+\end_inset
+
+ be a polynomial of degree 
+\begin_inset Formula $n+1$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ be the minimax polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+, then 
+\begin_inset Formula $p$
+\end_inset
+
+ is an interpolation polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+ at the roots of 
+\begin_inset Formula $\widehat{T}_{n+1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (Equioscillation theorem) [Chebyshev 185?, Kirchberger 1902, Borel 1905]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\Pi_{n}$
+\end_inset
+
+ be monic, then (
+\begin_inset Formula $p$
+\end_inset
+
+ is the minimax polynomial of 
+\begin_inset Formula $f$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exist 
+\begin_inset Formula $t_{0}\ldots t_{n+1}\in\left[a,b\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(t_{i}\right)-p\left(t_{i}\right)=\sign\left(e\left(t_{0}\right)\right)\cdot\left(-1\right)^{i}\cdot\norm{f-p}_{\infty}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left\{ 0,\ldots,n+1\right\} $
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Induced norm on the space of matrices)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\nu:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm, then 
+\begin_inset Formula $\nu_{\text{M}}:M_{n}\left(\bbr\right)\to\bbr$
+\end_inset
+
+ defined by
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\nu_{\text{M}}\left(A\right)=\max_{x\in\bbr^{n}\backslash\left\{ 0\right\} }\left\{ \frac{\nu\left(Ax\right)}{\nu\left(x\right)}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\nu:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm, then we denote 
+\begin_inset Formula $\nu=\nu_{\text{M}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\nu:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm, then 
+\begin_inset Formula $\nu$
+\end_inset
+
+ is a norm over 
+\begin_inset Formula $M_{n}\left(\bbr\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\nu:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm and let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\nu\left(A\right)=\max_{v\in\bbs^{n-1}}\left\{ \nu\left(Av\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\nu:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm, let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\nu\left(Ax\right)\le\nu\left(A\right)\cdot\nu\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\nu:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm and let 
+\begin_inset Formula $A,B\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\nu\left(A\cdot B\right)\le\nu\left(A\right)\cdot\nu\left(B\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\norm A_{\infty}=\max_{i\in\left[n\right]}\sum_{j=1}^{n}\left|a_{i,j}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\norm A_{1}=\max_{j\in\left[n\right]}\sum_{i=1}^{n}\left|a_{i,j}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\nu,\eta:\bbr^{n}\to\bbr$
+\end_inset
+
+ be norms, then there exist 
+\begin_inset Formula $m,M>0$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in\bbr^{n}$
+\end_inset
+
+ we have 
+\begin_inset Formula $m\cdot\eta\left(x\right)\le\nu\left(x\right)\le M\cdot\eta\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\spec}{\text{spec}}
+{\text{spec}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Spectrum of a matrix)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\spec\left(A\right)=\left\{ \lambda\in\bbr\mid\lambda\text{ is an eigenvalue of }A\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Spectral radius)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\rho\left(A\right)=\max_{\lambda\in\spec\left(A\right)}\left|\lambda\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\nu:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm and let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\rho\left(A\right)\le\nu\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\nu:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm, then 
+\begin_inset Formula $\nu\left(I\right)=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: The function 
+\begin_inset Formula $f:M_{n}\left(\bbr\right)\to\bbr$
+\end_inset
+
+ defined by 
+\begin_inset Formula $f\left(A\right)=\sum_{i=1}^{n}\sum_{j=1}^{n}\left|a_{i,j}\right|$
+\end_inset
+
+ is not an induced norm.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ and let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then there exists a norm 
+\begin_inset Formula $\nu:\bbr^{n}\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\nu\left(A\right)\le\rho\left(A\right)+\e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Error of a system of equations)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $b,r,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $A\tilde{x}=b+r$
+\end_inset
+
+, then 
+\begin_inset Formula $e=\tilde{x}-x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $b,r,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $A\tilde{x}=b+r$
+\end_inset
+
+, then 
+\begin_inset Formula $Ae=r$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm, let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $b,r,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $A\tilde{x}=b+r$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\norm b\le\norm A\norm x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\norm x\le\norm{A^{-1}}\norm b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\norm r\le\norm A\norm e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\norm e\le\norm{A^{-1}}\norm r$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm, let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $b,r,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $A\tilde{x}=b+r$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\frac{1}{\norm A}\le\frac{\norm e}{\norm r}\le\norm{A^{-1}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\frac{1}{\norm{A^{-1}}}\le\frac{\norm b}{\norm x}\le\norm A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm, let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $b,r,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $A\tilde{x}=b+r$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{1}{\norm A\norm{A^{-1}}}\le\frac{\norm e}{\norm r}\cdot\frac{\norm b}{\norm x}\le\norm A\norm{A^{-1}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\cond}{\text{cond}}
+{\text{cond}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Condition number of a matrix)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm and let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\cond\left(A\right)=\norm A\norm{A^{-1}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Relative error of a system of equations)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm, let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $b,r,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $A\tilde{x}=b+r$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\d\left(x\right)=\frac{\norm e}{\norm x}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\d\left(b\right)=\frac{\norm r}{\norm b}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm, let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $b,r,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $A\tilde{x}=b+r$
+\end_inset
+
+, then 
+\begin_inset Formula $\d\left(x\right)\in\left[\frac{\d\left(b\right)}{\cond\left(A\right)},\cond\left(A\right)\d\left(b\right)\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm and let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then 
+\begin_inset Formula $\cond\left(A\right)\ge\frac{\max\left\{ \left|\lambda\right|\mid\lambda\in\spec\left(A\right)\right\} }{\min\left\{ \left|\lambda\right|\mid\lambda\in\spec\left(A\right)\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm and let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then 
+\begin_inset Formula $\cond\left(A\right)\ge1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm and let 
+\begin_inset Formula $A,B\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $A$
+\end_inset
+
+ is invertible and 
+\begin_inset Formula $B$
+\end_inset
+
+ is not invertible and 
+\begin_inset Formula $A\ne B$
+\end_inset
+
+, then 
+\begin_inset Formula $\cond\left(A\right)\ge\frac{\norm A}{\norm{A-B}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm and let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then 
+\begin_inset Formula $\cond\left(A\right)=\max\left\{ \frac{\norm A}{\norm{A-B}}\bmid\det\left(B\right)=0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm and let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then 
+\begin_inset Formula $\cond\left(A\right)=\frac{\norm A}{\min\left\{ \norm{A-B}\bmid\det\left(B\right)=0\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm, let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $b,r,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $A\tilde{x}=b+r$
+\end_inset
+
+ and 
+\begin_inset Formula $b$
+\end_inset
+
+ is an eigenvector of 
+\begin_inset Formula $\max\spec\left(A\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $r$
+\end_inset
+
+ is an eigenvector of 
+\begin_inset Formula $\min\spec\left(A\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\d\left(x\right)=\left|\frac{\max\spec\left(A\right)}{\min\spec\left(A\right)}\right|\cdot\d\left(b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm and let 
+\begin_inset Formula $A,B\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\cond\left(AB\right)\le\cond\left(A\right)\cdot\cond\left(B\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Error of a system of equations)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,R\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $b,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $\left(A+R\right)\tilde{x}=b$
+\end_inset
+
+, then 
+\begin_inset Formula $e=\tilde{x}-x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,R\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $b,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $\left(A+R\right)\tilde{x}=b$
+\end_inset
+
+, then 
+\begin_inset Formula $Ae=-R\tilde{x}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm, let 
+\begin_inset Formula $A,R\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $A$
+\end_inset
+
+ is invertible and let 
+\begin_inset Formula $b,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $\left(A+R\right)\tilde{x}=b$
+\end_inset
+
+, then 
+\begin_inset Formula $\norm e\le\norm{A^{-1}}\norm R\norm{\tilde{x}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm, let 
+\begin_inset Formula $A,R\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $A$
+\end_inset
+
+ is invertible and let 
+\begin_inset Formula $b,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $\left(A+R\right)\tilde{x}=b$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\norm e}{\norm R}\cdot\frac{\norm A}{\norm{\tilde{x}}}\le\cond\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Error of a system of equations)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,R\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $b,r,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and 
+\begin_inset Formula $\left(A+R\right)\tilde{x}=b+r$
+\end_inset
+
+, then 
+\begin_inset Formula $e=\tilde{x}-x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\norm{\cdot}$
+\end_inset
+
+ be an induced norm, let 
+\begin_inset Formula $A,R\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $A$
+\end_inset
+
+ is invertible and let 
+\begin_inset Formula $b,r,x,\tilde{x}\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+ and
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(A+R\right)\tilde{x}=b+r$
+\end_inset
+
+ and 
+\begin_inset Formula $\norm R<\frac{1}{\norm{A^{-1}}}$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\norm e}{\norm x}\le\frac{\cond\left(A\right)}{1-\cond\left(A\right)\left(\frac{\norm R}{\norm A}\right)}\left(\frac{\norm R}{\norm A}+\frac{\norm r}{\norm b}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be upper triangular and invertible, then the Gaussian elimination algorithm has time complexity 
+\begin_inset Formula $\O\left(n^{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then the Gaussian elimination algorithm has time complexity 
+\begin_inset Formula $\O\left(n^{3}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem (
+\begin_inset Formula $\text{LU}$
+\end_inset
+
+ decomposition theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then there exist 
+\begin_inset Formula $L,U\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $U$
+\end_inset
+
+ is upper triangular and 
+\begin_inset Formula $L$
+\end_inset
+
+ is lower triangular with 1 on the main diagonal such that 
+\begin_inset Formula $A=LU$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then 
+\begin_inset Formula $U_{A}\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ the first upper triangular matrix obtained in the Gaussian elimination algorithm.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then 
+\begin_inset Formula $L_{A}\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\left(L_{A}\right)_{i,j}=\frac{\left(U_{A}\right)_{i,j}}{\left(U_{A}\right)_{j,j}}$
+\end_inset
+
+ where 
+\begin_inset Formula $i>j$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then 
+\begin_inset Formula $L_{A},U_{A}$
+\end_inset
+
+ is an 
+\begin_inset Formula $\text{LU}$
+\end_inset
+
+ decomposition of 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\gpp}{\text{GaussPartialPivoting}}
+{\text{GaussPartialPivoting}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\gel}{\text{GaussElimination}}
+{\text{GaussElimination}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Algorithm (Gaussian elimination with partial pivoting)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $b\in\bbr^{n}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{algorithm}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetAlgoLined
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+DontPrintSemicolon
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetKwFunction{Name}{GaussPartialPivoting}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetKwProg{Fn}{function}{:}{}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+Fn{
+\backslash
+Name{$A,
+ b$}}{
+\end_layout
+
+\begin_layout Plain Layout
+
+    $B 
+\backslash
+gets (A | b)$
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+For{$i 
+\backslash
+gets [1,
+\backslash
+ldots ,n]$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+        $m 
+\backslash
+gets 
+\backslash
+arg
+\backslash
+max
+\backslash
+{(A)_{i,j} 
+\backslash
+mid j 
+\backslash
+in [n]
+\backslash
+}$
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+        $[R_1(B),
+ R_m(B)] 
+\backslash
+gets [R_m(B),
+ R_1(B)]$
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+        
+\backslash
+For{$j 
+\backslash
+gets [i + 1,
+ 
+\backslash
+ldots ,n]$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+            $R_j(B) 
+\backslash
+gets R_i(B) - 
+\backslash
+frac{(A)_{i,
+ j}}{(A)_{i,
+ i}} 
+\backslash
+cdot R_i(B)$
+\end_layout
+
+\begin_layout Plain Layout
+
+        }
+\end_layout
+
+\begin_layout Plain Layout
+
+        $R_i(B) 
+\backslash
+gets 
+\backslash
+frac{1}{(A)_{i,i}} 
+\backslash
+cdot R_i(B)$
+\end_layout
+
+\begin_layout Plain Layout
+
+    }
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+Return $
+\backslash
+left(
+\backslash
+begin{smallmatrix}| &  & |
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+C_{1}
+\backslash
+left(B
+\backslash
+right) & 
+\backslash
+dots & C_{n}
+\backslash
+left(B
+\backslash
+right)
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+| &  & |
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{smallmatrix}
+\backslash
+right),
+ C_{n+1}(B)$
+\end_layout
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{algorithm}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $b\in\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $A,b$
+\end_inset
+
+ are represented in floating point, then 
+\begin_inset Formula $e\left(\text{GaussPartialPivoting}\left(A,b\right)\right)\le e\left(\gel\left(A,b\right)\right)$
+\end_inset
+
+ in finding a solution to the equation 
+\begin_inset Formula $Ax=b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem (
+\begin_inset Formula $\text{QR}$
+\end_inset
+
+ decomposition theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then there exist 
+\begin_inset Formula $Q,R\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $Q$
+\end_inset
+
+ is orthogonal and 
+\begin_inset Formula $R$
+\end_inset
+
+ is upper triangular such that 
+\begin_inset Formula $A=QR$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $v_{1}\ldots v_{n}\in\bbr^{n}$
+\end_inset
+
+ be the result of Gram-Schmidt on 
+\begin_inset Formula $C_{1}\left(A\right),\ldots,C_{n}\left(A\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $Q_{A}=\left(\begin{smallmatrix}| &  & |\\
+v_{1} & \dots & v_{n}\\
+| &  & |
+\end{smallmatrix}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then 
+\begin_inset Formula $R_{A}\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\left(R_{A}\right)_{i,j}=\left<C_{j}\left(A\right),C_{i}\left(Q_{A}\right)\right>$
+\end_inset
+
+ where 
+\begin_inset Formula $i\le j$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be invertible, then 
+\begin_inset Formula $Q_{A},R_{A}$
+\end_inset
+
+ is a 
+\begin_inset Formula $\text{QR}$
+\end_inset
+
+ decomposition of 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $Q\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be orthogonal, then 
+\begin_inset Formula $\cond\left(Q\right)=1$
+\end_inset
+
+ in the standard induced norm.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $r_{i}=\sum_{j\in\left[n\right]\backslash\left\{ i\right\} }\left|\left(A\right)_{i,j}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Gershgorin circle theorem) [Gershgorin 1931]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then for all 
+\begin_inset Formula $\lambda\in\spec\left(A\right)$
+\end_inset
+
+ there exists 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|\lambda-\left(A\right)_{i,i}\right|\le r_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\lambda\in\spec\left(A\right)$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\min_{i\in\left[n\right]}\left(\left|\left(A\right)_{i,i}\right|-r_{i}\right)\le\left|\lambda\right|\le\rho\left(A\right)\le\max_{i\in\left[n\right]}\left(\left|\left(A\right)_{i,i}\right|+r_{i}\right)=\norm A_{\infty}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Strictly row diagonally dominant matrix)
+\series default
+\color inherit
+: A matrix 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|\left(A\right)_{i,i}\right|>r_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be strictly row diagonally dominant, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is invertible.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $\rho\left(A\right)<1$
+\end_inset
+
+ and let 
+\begin_inset Formula $c\in\bbr\backslash\left\{ 0\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $c\left(A-I\right)$
+\end_inset
+
+ is invertible.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Rayleigh quotient)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\sigma:\bbr^{n}\backslash\left\{ 0\right\} \to\bbr$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\sigma\left(x\right)=\frac{x^{T}Ax}{x^{T}x}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $\lambda\in\spec\left(A\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $v\in\bbr^{n}\backslash\left\{ 0\right\} $
+\end_inset
+
+ be an eigenvector of 
+\begin_inset Formula $\lambda$
+\end_inset
+
+, then 
+\begin_inset Formula $\sigma\left(v\right)=\lambda$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $v\in\bbs^{n-1}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sigma\left(v\right)=v^{T}Av$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Power method theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\lambda_{2},\ldots,\lambda_{m}\in\bbc$
+\end_inset
+
+ where 
+\begin_inset Formula $\left|\lambda_{i}\right|\ge\left|\lambda_{j}\right|$
+\end_inset
+
+ for all 
+\begin_inset Formula $i<j$
+\end_inset
+
+, let 
+\begin_inset Formula $\lambda_{1}\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $\left|\lambda_{1}\right|>\left|\lambda_{2}\right|$
+\end_inset
+
+, let 
+\begin_inset Formula $v_{1}\ldots v_{m}\in\bbr^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $C_{1}\ldots C_{m}\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $C_{1}\ne0$
+\end_inset
+
+ and let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $v_{1}\ldots v_{m}$
+\end_inset
+
+ is a maximal linearly independent set of eigenvectors and 
+\begin_inset Formula $v_{i}$
+\end_inset
+
+ is an eigenvector of 
+\begin_inset Formula $\lambda_{i}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[m\right]$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{k\to\infty}\sigma\left(A^{k}\cdot\left(\sum_{i=1}^{m}C_{i}v_{i}\right)\right)=\lambda_{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists 
+\begin_inset Formula $\a\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|\sigma\left(A^{k}\cdot\left(\sum_{i=1}^{m}C_{i}v_{i}\right)\right)-\lambda_{1}\right|\le\a\cdot\left|\frac{\lambda_{2}}{\lambda_{1}}\right|^{k}$
+\end_inset
+
+ for all 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $A$
+\end_inset
+
+ is symmetric, then there exists 
+\begin_inset Formula $\a\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|\sigma\left(A^{k}\cdot\left(\sum_{i=1}^{m}C_{i}v_{i}\right)\right)-\lambda_{1}\right|\le\a\cdot\left|\frac{\lambda_{2}}{\lambda_{1}}\right|^{2k}$
+\end_inset
+
+ for all 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{k\to\infty}\frac{A^{k}\cdot\left(\sum_{i=1}^{m}C_{i}v_{i}\right)}{\lambda_{1}^{k}}=C_{1}v_{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\lambda_{2},\ldots,\lambda_{m}\in\bbc$
+\end_inset
+
+ where 
+\begin_inset Formula $\left|\lambda_{i}\right|\ge\left|\lambda_{j}\right|$
+\end_inset
+
+ for all 
+\begin_inset Formula $i<j$
+\end_inset
+
+, let 
+\begin_inset Formula $\lambda_{1}\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $\left|\lambda_{1}\right|>\left|\lambda_{2}\right|$
+\end_inset
+
+, let 
+\begin_inset Formula $v_{1}\ldots v_{m}\in\bbr^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $C_{1}\ldots C_{m}\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $C_{1}\ne0$
+\end_inset
+
+ and let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $v_{1}\ldots v_{m}$
+\end_inset
+
+ is a maximal linearly independent set of eigenvectors and 
+\begin_inset Formula $v_{i}$
+\end_inset
+
+ is an eigenvector of 
+\begin_inset Formula $\lambda_{i}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[m\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{k\to\infty}\frac{\norm{A^{k+1}\cdot\left(\sum_{i=1}^{m}C_{i}v_{i}\right)}_{2}}{\norm{A^{k}\cdot\left(\sum_{i=1}^{m}C_{i}v_{i}\right)}_{2}}=\left|\lambda_{1}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Inverse power method theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $\mu\in\bbr\backslash\spec\left(A\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\lambda\in\spec\left(A\right)$
+\end_inset
+
+ with eigenvector 
+\begin_inset Formula $v\in\bbr^{n}\backslash\left\{ 0\right\} $
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(A-\mu I\right)^{-1}v=\frac{1}{\lambda-\mu}v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\svd}{\text{SVD}}
+{\text{SVD}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\sing}{\text{Sing}}
+{\text{Sing}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Singular value decomposition, 
+\begin_inset Formula $\svd$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $A=U\Sigma V^{T}$
+\end_inset
+
+ where 
+\begin_inset Formula $V\in M_{m}\left(\bbr\right)$
+\end_inset
+
+ is orthogonal and 
+\begin_inset Formula $U\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ is orthogonal and 
+\begin_inset Formula $\Sigma\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+ is non-negative diagonal such that 
+\begin_inset Formula $\left(\Sigma\right)_{i,i}\le\left(\Sigma\right)_{j,j}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\ge j$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Singular values)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $A=U\Sigma V^{T}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\svd$
+\end_inset
+
+, then 
+\begin_inset Formula $\sing\left(A\right)=\left\{ \left(\Sigma\right)_{i,i}\mid i\in\left[\min\left\{ n,m\right\} \right]\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Right singular vectors)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $A=U\Sigma V^{T}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\svd$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ C_{i}\left(V\right)\mid i\in\left[n\right]\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Left singular vectors)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $A=U\Sigma V^{T}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\svd$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ C_{i}\left(U\right)\mid i\in\left[m\right]\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\spec\left(AA^{T}\right)\cup\left\{ 0\right\} =\spec\left(A^{T}A\right)\cup\left\{ 0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+ with an 
+\begin_inset Formula $\svd$
+\end_inset
+
+, then 
+\begin_inset Formula $\spec\left(A^{T}A\right)\cup\left\{ 0\right\} =\left\{ \sigma^{2}\mid\sigma\in\sing\left(A\right)\right\} \cup\left\{ 0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+ with an 
+\begin_inset Formula $\svd$
+\end_inset
+
+, then the right singular vectors of 
+\begin_inset Formula $A$
+\end_inset
+
+ are eigenvectors of 
+\begin_inset Formula $A^{T}A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+ with an 
+\begin_inset Formula $\svd$
+\end_inset
+
+, then the left singular vectors of 
+\begin_inset Formula $A$
+\end_inset
+
+ are eigenvectors of 
+\begin_inset Formula $AA^{T}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $A=U\Sigma V^{T}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\svd$
+\end_inset
+
+ and let 
+\begin_inset Formula $i\in\left[\min\left\{ n,m\right\} \right]$
+\end_inset
+
+ such that the eigenvalue of 
+\begin_inset Formula $C_{i}\left(V\right)$
+\end_inset
+
+ as an eigenvector of 
+\begin_inset Formula $A^{T}A$
+\end_inset
+
+ equals the eigenvalue of 
+\begin_inset Formula $C_{i}\left(U\right)$
+\end_inset
+
+ as an eigenvector of 
+\begin_inset Formula $AA^{T}$
+\end_inset
+
+, then 
+\begin_inset Formula $C_{i}\left(V\right)\sim C_{i}\left(U\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $A=U\Sigma V^{T}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\svd$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ A\cdot C_{i}\left(V\right)\mid\left(i\in\left[\min\left\{ n,m\right\} \right]\right)\land\left(C_{i}\left(V\right)\sim C_{i}\left(U\right)\right)\right\} $
+\end_inset
+
+ are orthogonal and are eigenvectors of 
+\begin_inset Formula $AA^{T}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Algorithm (Algorithm for finding an 
+\begin_inset Formula $\svd$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $m,n\in\bbn_{+}$
+\end_inset
+
+ where 
+\begin_inset Formula $m\ge n$
+\end_inset
+
+ and let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{algorithm}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetAlgoLined
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetKwFunction{name}{SVD}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetKwProg{Fn}{function}{:}{}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+Fn{
+\backslash
+name{$A$}}{
+\end_layout
+
+\begin_layout Plain Layout
+
+    $(V,
+ D) 
+\backslash
+gets 
+\backslash
+text{OrthogonalDiagonalization}(A^TA)$ 
+\backslash
+tcp{such that $
+\backslash
+forall i
+\backslash
+le j 
+\backslash
+in [n].(D)_{i,i} 
+\backslash
+ge (D)_{j,j}$}
+\end_layout
+
+\begin_layout Plain Layout
+
+    $S 
+\backslash
+gets 
+\backslash
+sqrt{D}$
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    $
+\backslash
+Sigma 
+\backslash
+gets M_{m
+\backslash
+times n}(
+\backslash
+mathbb{R})$
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+For{$i
+\backslash
+in [m]$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+        
+\backslash
+For{$j
+\backslash
+in [n]$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+            $(
+\backslash
+Sigma)_{i,
+ j} 
+\backslash
+gets (S)_{i,j}$
+\end_layout
+
+\begin_layout Plain Layout
+
+        }
+\end_layout
+
+\begin_layout Plain Layout
+
+    }
+\end_layout
+
+\begin_layout Plain Layout
+
+    $U
+\backslash
+gets M_{m}(
+\backslash
+mathbb{R})$
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+    $U
+\backslash
+gets 
+\backslash
+text{GramSchmidt}
+\backslash
+left(
+\backslash
+frac{1}{(S)_{1,1}} A
+\backslash
+cdot C_1(V), 
+\backslash
+ldots , 
+\backslash
+frac{1}{(S)_{
+\backslash
+rank(A),
+\backslash
+rank(A)}} A
+\backslash
+cdot C_{
+\backslash
+rank(A)}(V)
+\backslash
+right)$
+\backslash
+\backslash
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+Return $(U,
+ 
+\backslash
+Sigma,
+ V^T)$
+\end_layout
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{algorithm}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $A$
+\end_inset
+
+ has an 
+\begin_inset Formula $\svd$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Uniqueness of the 
+\begin_inset Formula $\svd$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $A=U\Sigma V^{T}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\svd$
+\end_inset
+
+ where 
+\begin_inset Formula $\left(\Sigma\right)_{i,i}\ne\left(\Sigma\right)_{j,j}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\ne j$
+\end_inset
+
+, then there exists a unique 
+\begin_inset Formula $\svd$
+\end_inset
+
+ up to the sign of the singular vectors.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Uniqueness of the complex 
+\begin_inset Formula $\svd$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n\times m}\left(\bbc\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $A=U\Sigma V^{*}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\svd$
+\end_inset
+
+ where 
+\begin_inset Formula $\left(\Sigma\right)_{i,i}\ne\left(\Sigma\right)_{j,j}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\ne j$
+\end_inset
+
+, then there exists a unique 
+\begin_inset Formula $\svd$
+\end_inset
+
+ up to multiplying the singular vectors by complex numbers 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+ where 
+\begin_inset Formula $\left|z\right|=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{n}\left(\bbr\right)$
+\end_inset
+
+ be symmetric, then 
+\begin_inset Formula $\sing\left(A\right)=\left\{ \left|\lambda\right|\mid\lambda\in\spec\left(A\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\end_body
+\end_document

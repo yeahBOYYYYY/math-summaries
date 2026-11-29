@@ -1,0 +1,6166 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{centernot}
+\usepackage{enumitem}
+\usepackage{chngcntr}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usepackage{wrapfig}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usepackage{xcolor}
+% \usepackage[cm]{fullpage}
+\usepackage{polynom}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+
+% it's here?
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+
+% tikz
+\usetikzlibrary{math}
+\usetikzlibrary{shadows,trees}
+\tikzset{edge from parent fork down, level distance=2cm, every node/.style= {rectangle,rounded corners, minimum height=8mm, very thick, align=center}}
+
+% enumarte
+\counterwithin*{section}{part}
+\setlist{nosep, noitemsep}
+\setlist[enumerate,1]{label = \arabic*., ref = \arabic*}
+\setlist[enumerate,2]{label = \alph*), ref = \theenumi.\emph{\alph*}}
+\setlist[enumerate,3]{label = .\roman*, ref = \theenumii.\roman*}
+\setlist[itemize,1]{label={\textbullet}}
+
+% colors
+\definecolor{blue}{RGB}{14,107,217}
+\definecolor{green}{RGB}{0,158,40}
+\definecolor{red}{RGB}{235,16,16}
+\definecolor{brown}{RGB}{164,66,0}
+\definecolor{orange}{RGB}{231,135,26}
+\definecolor{purple}{RGB}{94,53,177}
+\definecolor{keywordcolor}{RGB}{255,117,0}
+\definecolor{commentcolor}{RGB}{128,128,128}
+\definecolor{stringcolor}{RGB}{0,168,0}
+\definecolor{remarkcolor}{RGB}{150,145,91} % 255,225,88
+
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{gray}{#1}}
+\SetCommentSty{mycommfont}
+
+% hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+\newcommand\colorAutoref[1]{{\hypersetup{linkcolor=blue}\autoref{#1}}}  %% allows for calls to \autoref{} that have a different color from other links.
+
+% math font and implies arrow
+% \setmathfont{NewCMMath-Regular.otf}
+\let\RonMikhelmanLol\implies
+\renewcommand{\implies}{\negthickspace\RonMikhelmanLol\negthickspace}
+\let\RonMikhelmanLoll\iff
+\renewcommand{\iff}{\negthickspace\RonMikhelmanLoll\negthickspace}
+\let\RonMikhelmanLolll\impliedby
+\renewcommand{\impliedby}{\negthickspace\RonMikhelmanLolll\negthickspace}
+
+%for defnos
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{1pt}
+\def\columnseprulecolor{\color{black}}
+\AtBeginDocument{\newfontfamily\hebrewfont{David CLM}}
+\end_preamble
+\options no-math
+\use_default_options true
+\begin_modules
+algorithm2e
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 66
+PackageOptions algorithm2e vlined
+\end_local_layout
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "Times New Roman"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Probability for Sciences lbl"
+\pdf_author "Ron Mikhelman"
+\pdf_subject "Math Summeries"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 2
+\use_package mathdots 2
+\use_package mathtools 2
+\use_package mhchem 2
+\use_package stackrel 2
+\use_package stmaryrd 2
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle empty
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand include
+filename "../../macros.lyx"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Algebra)
+\series default
+: Let 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\mathcal{F}\subseteq2^{\Omega}$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\Omega\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall E\in\mathcal{F}.E^{\mathcal{C}}\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all finite 
+\begin_inset Formula $E\subseteq\mathcal{F}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\bigcup E\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma
+\series default
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be an algebra, then 
+\begin_inset Formula $\emptyset\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma
+\series default
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be an algebra and let 
+\begin_inset Formula $E\subseteq\mathcal{F}$
+\end_inset
+
+ be finite, then 
+\begin_inset Formula $\bigcap E\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra)
+\series default
+: Let 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\mathcal{F}\subseteq2^{\Omega}$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\Omega\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall E\in\mathcal{F}.E^{\mathcal{C}}\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all countable 
+\begin_inset Formula $E\subseteq\mathcal{F}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\bigcup E\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma
+\series default
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra, then 
+\begin_inset Formula $\emptyset\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma
+\series default
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra and let 
+\begin_inset Formula $E\subseteq\mathcal{F}$
+\end_inset
+
+ be countable, then 
+\begin_inset Formula $\bigcap E\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ is an algebra over 
+\begin_inset Formula $\Omega$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Additive function)
+\series default
+: A function 
+\begin_inset Formula $\mu:\mathcal{A}\to\bbr$
+\end_inset
+
+ satisfying for all pairwise disjoint 
+\begin_inset Formula $B_{1}\ldots B_{n}\in\mathcal{A}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\mu\left(\biguplus_{i=1}^{n}B_{i}\right)=\sum_{i=1}^{n}\mu\left(B_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Finitely additive measure)
+\series default
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be an algebra, then an additive 
+\begin_inset Formula $\mu:\mathcal{F}\to\left[0,\infty\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (
+\begin_inset Formula $\sigma$
+\end_inset
+
+-additive function)
+\series default
+: A function 
+\begin_inset Formula $\mu:\mathcal{A}\to\bbr$
+\end_inset
+
+ satisfying for all pairwise disjoint 
+\begin_inset Formula $\left\{ B_{i}\right\} _{i=1}^{\infty}\subseteq\mathcal{A}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\mu\left(\biguplus_{i=1}^{\infty}B_{i}\right)=\sum_{i=1}^{\infty}\mu\left(B_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Measure on a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra)
+\series default
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra, then a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-additive 
+\begin_inset Formula $\mu:\mathcal{F}\to\left[0,\infty\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Measurable space)
+\series default
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\Omega,\mathcal{F}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Measurable set)
+\series default
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, then 
+\begin_inset Formula $E\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma
+\series default
+: Let 
+\begin_inset Formula $\mu$
+\end_inset
+
+ be a measure on 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\exists E\in\mathcal{F}.\mu\left(E\right)>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\mu\left(\emptyset\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma
+\series default
+: Let 
+\begin_inset Formula $\mu$
+\end_inset
+
+ be a measure over a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+, then 
+\begin_inset Formula $\mu$
+\end_inset
+
+ is additive.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mu$
+\end_inset
+
+ be a measure and let 
+\begin_inset Formula $A,B\in\mathcal{F}$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\subseteq B$
+\end_inset
+
+, then 
+\begin_inset Formula $\mu\left(A\right)\le\mu\left(B\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Monotone sequence of sets)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A:\bbn\to\mathcal{A}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Weakly increasing: 
+\begin_inset Formula $\forall n\in\bbn.A_{n}\subseteq A_{n+1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Weakly decreasing: 
+\begin_inset Formula $\forall n\in\bbn.A_{n+1}\subseteq A_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Supremum)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A:\bbn\to\mathcal{A}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sup\left(A\right)=\bigcup_{i=0}^{\infty}A_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Infimum)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A:\bbn\to\mathcal{A}$
+\end_inset
+
+, then 
+\begin_inset Formula $\inf\left(A\right)=\bigcap_{i=0}^{\infty}A_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Limit superior)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A:\bbn\to\mathcal{A}$
+\end_inset
+
+, then 
+\begin_inset Formula $\limsup_{n\to\infty}A_{n}=\bigcap_{n=0}^{\infty}\bigcup_{i=n}^{\infty}A_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Limit inferior)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A:\bbn\to\mathcal{A}$
+\end_inset
+
+, then 
+\begin_inset Formula $\liminf_{n\to\infty}A_{n}=\bigcup_{n=0}^{\infty}\bigcap_{i=n}^{\infty}A_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Limit)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A:\bbn\to\mathcal{A}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\liminf_{n\to\infty}A_{n}=\limsup_{n\to\infty}A_{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{n\to\infty}A_{n}=\liminf_{n\to\infty}A_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mu$
+\end_inset
+
+ be a measure over a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ and let 
+\begin_inset Formula $A:\bbn\to\mathcal{F}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\lim_{n\to\infty}A_{n}=B$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{n\to\infty}\mu\left(A_{n}\right)=\mu\left(B\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Measure space)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be an algebra/
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mu$
+\end_inset
+
+ be a measure on 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\mu\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Probability measure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, then a measure 
+\begin_inset Formula $\bbp:\mathcal{F}\to\left[0,1\right]$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\bbp\left(\Omega\right)=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Probability space)
+\series default
+\color inherit
+: A measure space 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\mu\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\mu$
+\end_inset
+
+ is a probability measure.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Sample space)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space, then 
+\begin_inset Formula $\Omega$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Event)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space, then 
+\begin_inset Formula $E\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Event space)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space, then 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Translation invariance)
+\series default
+\color inherit
+: A probability space 
+\begin_inset Formula $\left(\left(0,1\right],\mathcal{F},\bbp\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $A\subseteq\left(0,1\right]$
+\end_inset
+
+ and for all 
+\begin_inset Formula $b\in\left(0,1\right]$
+\end_inset
+
+ where 
+\begin_inset Formula $A+b\subseteq\left(0,1\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $\bbp\left(A\right)=\bbp\left(A+b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: For every probability space 
+\begin_inset Formula $\left(\left(0,1\right],2^{\left(0,1\right]},\bbp\right)$
+\end_inset
+
+ we do not have translation invariance.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Open set)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $A\subseteq\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall x\in A.\exists\e>0.\left(x-\e,x+\e\right)\subseteq A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Closed set)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $A\subseteq\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $A^{{\cal C}}$
+\end_inset
+
+ is open.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ {\cal F}_{i}\right\} _{i\in I}$
+\end_inset
+
+ be 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebras over 
+\begin_inset Formula $\Omega$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcap_{i\in I}{\cal F}_{i}$
+\end_inset
+
+ is a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\Omega$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Borel 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\bbr$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ {\cal F}_{i}\right\} _{i\in I}$
+\end_inset
+
+ be all the 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebras over 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ containing all the open sets, then 
+\begin_inset Formula $\mathfrak{B}_{\bbr}=\bigcap_{i\in I}{\cal F}_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Borel set)
+\series default
+\color inherit
+: 
+\begin_inset Formula $B\in\mathfrak{B}_{\bbr}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: The Borel 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra is a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ containing all the open sets, then 
+\begin_inset Formula $\mathfrak{B}_{\bbr}\subseteq\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ and let 
+\begin_inset Formula $A\subseteq\Omega$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ E\cap A\mid E\in\mathcal{F}\right\} $
+\end_inset
+
+ is a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Borel 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\left(0,1\right]$
+\end_inset
+
+)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\mathfrak{B}_{\left(0,1\right]}=\left\{ B\cap\left(0,1\right]\mid B\in\mathfrak{B}_{\bbr}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Lebesgue measure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $B\in\mathfrak{B}$
+\end_inset
+
+, then 
+\begin_inset Formula $\lambda\left(B\right)=\inf\left\{ \sum_{i=1}^{\infty}\left(b_{i}-a_{i}\right)\mid B\subseteq\bigcup_{i=1}^{\infty}\left(a_{i},b_{i}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left(\left(0,1\right],\mathfrak{B}_{\left(0,1\right]},\lambda\right)$
+\end_inset
+
+ is a translation-invariant probability space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Uniform probability space on 
+\begin_inset Formula $A$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(A,\mathfrak{B}_{A},\lambda\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Generated 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\mathcal{T}\subseteq2^{\Omega}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\left\{ {\cal F}_{i}\right\} _{i\in I}$
+\end_inset
+
+ be all the 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebras over 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ containing 
+\begin_inset Formula $\mathcal{T}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sigma\left(\mathcal{T}\right)=\bigcap_{i\in I}{\cal F}_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Generating set of a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{T}\subseteq2^{\Omega}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sigma\left(\mathcal{T}\right)$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra, then 
+\begin_inset Formula $\mathcal{T}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\mathcal{T}\subseteq2^{\Omega}$
+\end_inset
+
+, denote 
+\begin_inset Formula $\mathcal{F}_{0}={\cal T}\cup\left\{ \emptyset,\Omega\right\} $
+\end_inset
+
+, for every successor ordinal 
+\begin_inset Formula $\a+1$
+\end_inset
+
+ denote
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\mathcal{F}_{\a+1}=\mathcal{F}_{\a}\cup\left\{ A^{\mathcal{C}}\mid A\in\mathcal{F}_{\a}\right\} \cup\left\{ \bigcap_{n=1}^{\infty}A_{n}\mid A_{n}\in\mathcal{F}_{\a}\right\} $
+\end_inset
+
+ and for every limit ordinal 
+\begin_inset Formula $\lambda$
+\end_inset
+
+ denote 
+\begin_inset Formula $\mathcal{F}_{\lambda}=\bigcup_{\a<\lambda}\mathcal{F}_{\a}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sigma\left(\mathcal{T}\right)=\mathcal{F}_{\omega_{1}}$
+\end_inset
+
+ where 
+\begin_inset Formula $\omega_{1}$
+\end_inset
+
+ is the smallest uncountable limit ordinal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\mathcal{T}\subseteq2^{\Omega}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\omega,\kappa\in\Omega$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall A\in\mathcal{T}.\omega\in A\iff\kappa\in A$
+\end_inset
+
+, then 
+\begin_inset Formula $\forall A\in\sigma\left(\mathcal{T}\right).\omega\in A\iff\kappa\in A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Random variable/measurable function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space, then 
+\begin_inset Formula $X:\Omega\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall B\in\mathfrak{B}_{\bbr}.X^{-1}\left[B\right]\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Borel measurable function)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\varphi:\bbr\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall B\in\mathfrak{B}_{\bbr}.\varphi^{-1}\left[B\right]\in\mathfrak{B}_{\bbr}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space and let 
+\begin_inset Formula $X:\Omega\to\bbr$
+\end_inset
+
+ be a random variable, define 
+\begin_inset Formula $\bbp_{X}:\mathfrak{B}_{\bbr}\to\bbr$
+\end_inset
+
+ by 
+\begin_inset Formula $\bbp_{X}\left(B\right)=\bbp\left(X^{-1}\left[B\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space and let 
+\begin_inset Formula $X:\Omega\to\bbr$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $\left(\bbr,\mathfrak{B}_{\bbr},\bbp_{X}\right)$
+\end_inset
+
+ is a probability space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $A,B\subseteq\bbr$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f^{-1}\left[A\cup B\right]=f^{-1}\left[A\right]\cup f^{-1}\left[B\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f^{-1}\left[A\cap B\right]=f^{-1}\left[A\right]\cap f^{-1}\left[B\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f^{-1}\left[A^{\mathcal{C}}\right]=f^{-1}\left[A\right]^{\mathcal{C}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F}\right)$
+\end_inset
+
+ be a measurable space and let 
+\begin_inset Formula $X:\Omega\to\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ E\subseteq\bbr\mid X^{-1}\left[E\right]\in\mathcal{F}\right\} $
+\end_inset
+
+ is a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space and let 
+\begin_inset Formula $X:\Omega\to\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall t\in\bbr.X^{-1}\left[\left(-\infty,t\right)\right]\in\mathcal{F}\right)\iff$
+\end_inset
+
+(
+\begin_inset Formula $X$
+\end_inset
+
+ is a random variable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra generated by a random variable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable on a probability space 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\sigma\left(X\right)=\sigma\left(\left\{ X^{-1}\left[B\right]\mid B\in\mathfrak{B}_{\bbr}\right\} \right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables on a probability space 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $c\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $cX$
+\end_inset
+
+ is a random variable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $X+Y$
+\end_inset
+
+ is a random variable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $XY$
+\end_inset
+
+ is a random variable.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $f$
+\end_inset
+
+ be a random variable on 
+\begin_inset Formula $\left(\bbr,\mathfrak{B}_{\bbr},\mu\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f\circ X$
+\end_inset
+
+ is a random variable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr$
+\end_inset
+
+ be open, then 
+\begin_inset Formula $f^{-1}\left[\mathcal{U}\right]$
+\end_inset
+
+ is open.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mu$
+\end_inset
+
+ be a measure on 
+\begin_inset Formula $\left(\bbr,\mathfrak{B}_{\bbr}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is a random variable on 
+\begin_inset Formula $\left(\bbr,\mathfrak{B}_{\bbr},\mu\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Cumulative distribution function, CDF)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable on a probability space 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $F:\bbr\to\left[0,1\right]$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $F_{X}\left(t\right)=\bbp\left(X\le t\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable on a probability space 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{t\to\infty}F_{X}\left(t\right)=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{t\to-\infty}F_{X}\left(t\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $F_{X}$
+\end_inset
+
+ is monotonically increasing.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{t\to a^{+}}F_{X}\left(t\right)=F_{X}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Identically distributed random variables)
+\series default
+\color inherit
+: Random variables 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bbp_{X}=\bbp_{Y}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Lemma (Dynkin's 
+\begin_inset Formula $\pi$
+\end_inset
+
+-
+\begin_inset Formula $\lambda$
+\end_inset
+
+ theorem) [Dynkin 1959-1961]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\mathcal{F}_{0}\subseteq2^{\Omega}$
+\end_inset
+
+ be closed under finite intersections such that 
+\begin_inset Formula $\Omega\in\mathcal{F}_{0}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{F}\subseteq2^{\Omega}$
+\end_inset
+
+ be closed under differences and closed under infinite limits such that 
+\begin_inset Formula $\mathcal{F}_{0}\subseteq\mathcal{F}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sigma\left(\mathcal{F}_{0}\right)\subseteq\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then 
+\begin_inset Formula $\left(\bbp_{X}=\bbp_{Y}\right)\iff\left(F_{X}=F_{Y}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Support of a random variable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $\supp\left(X\right)=\left\{ t\in\bbr\mid\forall\e>0.\bbp\left(t-\e<X<t+\e\right)>0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $\supp\left(X\right)$
+\end_inset
+
+ is the minimal closed set in 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bbp\left(X\in\supp\left(X\right)\right)=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Atom of a random variable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $t\in\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\bbp\left(X=t\right)>0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Set of atoms)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $A_{X}=\left\{ t\in\bbr\mid t\text{ is an atom of }X\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $\left|A_{X}\right|\le\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Discrete random variable)
+\series default
+\color inherit
+: A random variable 
+\begin_inset Formula $X$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\bbp\left(X\in A_{X}\right)=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Density function)
+\series default
+\color inherit
+: A piecewise continuous 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\ge0$
+\end_inset
+
+ and 
+\begin_inset Formula $\int_{-\infty}^{\infty}f\left(x\right)\text{d}x=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Continuous random variable)
+\series default
+\color inherit
+: A random variable 
+\begin_inset Formula $X$
+\end_inset
+
+ such that there exists a density function 
+\begin_inset Formula $f:\bbr\to\bbr$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $a<b$
+\end_inset
+
+ we have
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\bbp\left(a<X<b\right)=\int_{a}^{b}f\left(x\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous random variable, then 
+\begin_inset Formula $f_{X}$
+\end_inset
+
+ is the density function of 
+\begin_inset Formula $X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is continuous)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\bbp\left(X\in A_{X}\right)=0$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Remark
+\series default
+\color inherit
+: Not every random variable is discrete or continuous, and in this case 
+\begin_inset Formula $0<\bbp\left(X\in A_{X}\right)<1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous random variable, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $t\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X=t\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $F_{X}\left(t\right)=\int_{-\infty}^{t}f_{X}\left(x\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous random variable and let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $f_{X}\in C\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $F_{X}^{\prime}\left(a\right)=f_{X}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (
+\begin_inset Formula $p$
+\end_inset
+
+-quantile)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable such that 
+\begin_inset Formula $F_{X}$
+\end_inset
+
+ is strictly increasing until 
+\begin_inset Formula $F_{X}=1$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\left(0,1\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $x_{p}\in\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $F_{X}\left(x_{p}\right)=p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (
+\begin_inset Formula $p$
+\end_inset
+
+-quantile)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable such that 
+\begin_inset Formula $F_{X}$
+\end_inset
+
+ is increasing and let 
+\begin_inset Formula $p\in\left(0,1\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $x_{p}=\sup\left\{ t\mid F_{X}\left(t\right)\le p\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $F:\bbr\to\bbr$
+\end_inset
+
+ be monotonically increasing and right-continuous such that 
+\begin_inset Formula $\lim_{x\to-\infty}F\left(x\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\lim_{x\to\infty}F\left(x\right)=1$
+\end_inset
+
+, then there exists a random variable 
+\begin_inset Formula $X$
+\end_inset
+
+ on a probability space 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $F_{X}=F$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $F:\bbr\to\bbr$
+\end_inset
+
+ be monotonically increasing and right-continuous such that 
+\begin_inset Formula $\lim_{x\to-\infty}F\left(x\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\lim_{x\to\infty}F\left(x\right)=1$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $X^{\star}\left(s\right)=\sup\left\{ t\mid F\left(t\right)\le s\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $F:\bbr\to\bbr$
+\end_inset
+
+ be monotonically increasing and right-continuous such that 
+\begin_inset Formula ${\displaystyle \lim_{x\to-\infty}F\left(x\right)=0}$
+\end_inset
+
+ and 
+\begin_inset Formula ${\displaystyle \lim_{x\to\infty}F\left(x\right)=1}$
+\end_inset
+
+, then 
+\begin_inset Formula $X^{\star}$
+\end_inset
+
+ is a random variable on
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(\left(0,1\right),\mathfrak{B}_{\left(0,1\right)},\lambda\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem (Inverse transform sampling)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $F:\bbr\to\bbr$
+\end_inset
+
+ be monotonically increasing and right-continuous such that 
+\begin_inset Formula $\lim_{x\to-\infty}F\left(x\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\lim_{x\to\infty}F\left(x\right)=1$
+\end_inset
+
+, then 
+\begin_inset Formula $F_{X^{\star}}=F$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim (Poisson limit theorem) [Poisson 1837]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\lambda>0$
+\end_inset
+
+, let 
+\begin_inset Formula $X_{n}\sim\text{Bin}\left(n,\frac{\lambda}{n}\right)$
+\end_inset
+
+ be random variables, let 
+\begin_inset Formula $X\sim\text{Poi}\left(\lambda\right)$
+\end_inset
+
+ be a random variable and let 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X_{n}=k\right)\xrightarrow[n\to\infty]{}\bbp\left(X=k\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Poisson process)
+\series default
+\color inherit
+: Random variables 
+\begin_inset Formula $\left\{ N_{t}\right\} _{t\in\bbr_{+}}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $t\in\bbr_{+}$
+\end_inset
+
+ the random variable 
+\begin_inset Formula $N_{t}$
+\end_inset
+
+ counts the number of independent events that occurred up to time 
+\begin_inset Formula $t$
+\end_inset
+
+, in particular
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+ 
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+\begin_inset Formula $N_{0}=0$
+\end_inset
+
+ and 
+\begin_inset Formula $N_{t+s}-N_{s}\sim\text{Poi}\left(\lambda t\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $\lambda$
+\end_inset
+
+ is the mean number of events per unit time.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim (Memorylessness of the exponential distribution)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\lambda>0$
+\end_inset
+
+, let 
+\begin_inset Formula $X\sim\text{Exp}\left(\lambda\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a,b>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X>a+b\mid X>a\right)=\bbp\left(X>b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim (Characterization of the exponential distribution by memorylessness)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable satisfying 
+\begin_inset Formula $\forall a,b>0.\bbp\left(X>a+b\mid X>a\right)=\bbp\left(X>b\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\lambda>0$
+\end_inset
+
+ such that 
+\begin_inset Formula $X\sim\text{Exp}\left(\lambda\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: The interarrival time of a Poisson process with rate 
+\begin_inset Formula $\lambda$
+\end_inset
+
+ occurrences per unit time is distributed 
+\begin_inset Formula $\text{Exp}\left(\lambda\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous random variable and let 
+\begin_inset Formula $\varphi:\bbr\to\bbr$
+\end_inset
+
+ be surjective, strictly increasing and differentiable, then 
+\begin_inset Formula $f_{\varphi\circ X}\left(t\right)=\frac{f_{X}\left(\varphi^{-1}\left(t\right)\right)}{\varphi^{\prime}\left(\varphi^{-1}\left(t\right)\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous random variable and let 
+\begin_inset Formula $\varphi:\bbr\to\bbr$
+\end_inset
+
+ be surjective, strictly decreasing and differentiable, then 
+\begin_inset Formula $f_{\varphi\circ X}\left(t\right)=-\frac{f_{X}\left(\varphi^{-1}\left(t\right)\right)}{\varphi^{\prime}\left(\varphi^{-1}\left(t\right)\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $X^{+}=\max\left\{ X,0\right\} $
+\end_inset
+
+, 
+\begin_inset Formula $X^{-}=\min\left\{ X,0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Expectation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a discrete random variable, then 
+\begin_inset Formula $\bbe\left[X\right]=\sum_{c\in A_{X}}c\cdot\bbp\left(X=c\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a discrete random variable, then 
+\begin_inset Formula $\bbe\left[X\right]=\bbe\left[X^{+}\right]+\bbe\left[X^{-}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Integrable random variable)
+\series default
+\color inherit
+: A discrete random variable 
+\begin_inset Formula $X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bbe\left[\left|X\right|\right]$
+\end_inset
+
+ is finite.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Symmetric random variable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+, then a random variable 
+\begin_inset Formula $X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall k\in\bbr.\bbp\left(X\ge a+k\right)=\bbp\left(X\le a-k\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a discrete integrable random variable symmetric about 
+\begin_inset Formula $a$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbe\left[X\right]=a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim (Linearity of expectation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a discrete integrable random variable, then 
+\begin_inset Formula $\bbe\left[aX+b\right]=a\bbe\left[X\right]+b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Dominating random variable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then 
+\begin_inset Formula $X$
+\end_inset
+
+ dominates 
+\begin_inset Formula $Y$
+\end_inset
+
+ if 
+\begin_inset Formula $Y\le X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim (Monotonicity of expectation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X\ge Y$
+\end_inset
+
+ be discrete random variables, then 
+\begin_inset Formula $\bbe\left[X\right]\ge\bbe\left[Y\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Expectation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\bbe\left[X^{+}\right]=\sup\left\{ \bbe\left[Y\right]\mid\left(0\le Y\le X^{+}\right)\land\left(Y\text{ is a discrete random variable}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\bbe\left[X^{-}\right]=-\sup\left\{ \bbe\left[Y\right]\mid\left(0\le Y\le-X^{-}\right)\land\left(Y\text{ is a discrete random variable}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\bbe\left[X\right]=\bbe\left[X^{+}\right]+\bbe\left[X^{-}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Integrable random variable)
+\series default
+\color inherit
+: A random variable 
+\begin_inset Formula $X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bbe\left[X\right]$
+\end_inset
+
+ is finite.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim (Linearity of expectation)
+\series default
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an integrable random variable, then 
+\begin_inset Formula $\bbe\left[aX+b\right]=a\bbe\left[X\right]+b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim (Monotonicity of expectation)
+\series default
+: Let 
+\begin_inset Formula $X\ge Y$
+\end_inset
+
+ be random variables, then 
+\begin_inset Formula $\bbe\left[X\right]\ge\bbe\left[Y\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim (Tail integral formula)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $\bbe\left[X\right]=\int_{0}^{\infty}\left(1-F_{X}\left(t\right)\right)\text{d}t+\int_{-\infty}^{0}\left(0-F_{X}\left(t\right)\right)\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous random variable, then 
+\begin_inset Formula $\bbe\left[X\right]=\int_{-\infty}^{\infty}tf_{X}\left(t\right)\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Stochastically dominating random variable)
+\series default
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then 
+\begin_inset Formula $X$
+\end_inset
+
+ stochastically dominates 
+\begin_inset Formula $Y$
+\end_inset
+
+ if 
+\begin_inset Formula $F_{Y}\ge F_{X}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables such that 
+\begin_inset Formula $\bbp\left(Y\le X\right)=1$
+\end_inset
+
+, then 
+\begin_inset Formula $X$
+\end_inset
+
+ stochastically dominates 
+\begin_inset Formula $Y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $X$
+\end_inset
+
+ stochastically dominates 
+\begin_inset Formula $Y$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbe\left[Y\right]\le\bbe\left[X\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\bbp\left(Y\le X\right)=1$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbe\left[Y\right]\le\bbe\left[X\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Additivity: 
+\begin_inset Formula $\bbe\left[X+Y\right]=\bbe\left[X\right]+\bbe\left[Y\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim (Markov's inequality) [Markov 1884]
+\series default
+: Let 
+\begin_inset Formula $X\ge0$
+\end_inset
+
+ be an integrable random variable and let 
+\begin_inset Formula $b>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X\ge b\right)\le\frac{\bbe\left[X\right]}{b}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an integrable discrete random variable and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be Borel measurable, then 
+\begin_inset Formula $\bbe\left[\varphi\circ X\right]=\sum_{c\in A_{X}}\varphi\left(c\right)\cdot\bbp\left(X=c\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous random variable and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be piecewise continuous, then 
+\begin_inset Formula $\bbe\left[\varphi\circ X\right]=\int_{-\infty}^{\infty}\varphi\left(t\right)f_{X}\left(t\right)\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a bounded random variable, then 
+\begin_inset Formula $\bbe\left[X\right]=\int_{0}^{1}X^{\star}\left(t\right)\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable bounded below, then 
+\begin_inset Formula $\bbe\left[X\right]=\lim_{\e\to0}\int_{0}^{1-\e}X^{\star}\left(t\right)\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable bounded above, then 
+\begin_inset Formula $\bbe\left[X\right]=\lim_{\e\to0}\int_{0+\e}^{1}X^{\star}\left(t\right)\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Variance)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an integrable random variable, then 
+\begin_inset Formula $\var\left(X\right)=\bbe\left[\left(X-\bbe\left[X\right]\right)^{2}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Standard deviation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an integrable random variable, then 
+\begin_inset Formula $\sigma\left(X\right)=\sqrt{\var\left(X\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an integrable random variable, then 
+\begin_inset Formula $\var\left(X\right)=\bbe\left[X^{2}\right]-\bbe^{2}\left[X\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an integrable random variable and let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\var\left(aX+b\right)=a^{2}\var\left(X\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim (Chebyshev's inequality) [Bienaymé 1853, Chebyshev 1867]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an integrable random variable with a variance and let 
+\begin_inset Formula $a>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(\left|X-\bbe\left[X\right]\right|\ge a\right)\le\frac{\var\left(X\right)}{a^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Moment generating function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $M_{X}:\bbr\to\bbr$
+\end_inset
+
+ defined by 
+\begin_inset Formula $M_{X}\left(t\right)=\bbe\left[e^{tX}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable and let 
+\begin_inset Formula $I$
+\end_inset
+
+ be an interval such that 
+\begin_inset Formula $0\in I$
+\end_inset
+
+ and 
+\begin_inset Formula $M_{X}\in C^{n}\left(I\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $M_{X}^{\left(n\right)}\left(0\right)=\bbe\left[X^{n}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable and let 
+\begin_inset Formula $I$
+\end_inset
+
+ be an interval such that 
+\begin_inset Formula $0\in I$
+\end_inset
+
+ and 
+\begin_inset Formula $M_{X}\left(t\right)$
+\end_inset
+
+ exists and is finite on 
+\begin_inset Formula $I$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbe\left[\left|X\right|^{n}\right]$
+\end_inset
+
+ converges for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable and let 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ such that 
+\begin_inset Formula $M_{X}\left(t\right)$
+\end_inset
+
+ exists and is finite on 
+\begin_inset Formula $\left(-\e,\e\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $M_{X}\left(t\right)=\sum_{n=0}^{\infty}\frac{t^{n}\bbe\left[X^{n}\right]}{n!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Borel 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra over 
+\begin_inset Formula $\bbr^{n}$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ {\cal F}_{i}\right\} _{i\in I}$
+\end_inset
+
+ be all the 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebras over 
+\begin_inset Formula $\bbr^{n}$
+\end_inset
+
+ containing all the open sets, then 
+\begin_inset Formula $\mathfrak{B}_{\bbr^{n}}=\bigcap_{i\in I}{\cal F}_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space, then 
+\begin_inset Formula $X:\Omega\to\bbr^{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall B\in\mathfrak{B}_{\bbr^{n}}.X^{-1}\left[B\right]\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space and let 
+\begin_inset Formula $X:\Omega\to\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall t\in\bbr.\forall i\in\left[n\right].X_{i}^{-1}\left[\left(-\infty,t\right)\right]\in\mathcal{F}\right)\iff$
+\end_inset
+
+(
+\begin_inset Formula $X$
+\end_inset
+
+ is a random variable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space and let 
+\begin_inset Formula $X:\Omega\to\bbr^{n}$
+\end_inset
+
+ be a random variable, define 
+\begin_inset Formula $\bbp_{X}:\mathfrak{B}_{\bbr^{n}}\to\left[0,1\right]$
+\end_inset
+
+ by 
+\begin_inset Formula $\bbp_{X}\left(B\right)=\bbp\left(X^{-1}\left[B\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space and let 
+\begin_inset Formula $X:\Omega\to\bbr^{n}$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $\left(\bbr^{n},\mathfrak{B}_{\bbr^{n}},\bbp_{X}\right)$
+\end_inset
+
+ is a probability space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Joint cumulative distribution function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable on 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $F:\bbr^{n}\to\left[0,1\right]$
+\end_inset
+
+ satisfying
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $F_{X}\left(t\right)=\bbp\left(X_{1}\le t_{1},\ldots,X_{n}\le t_{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,Y\right)$
+\end_inset
+
+ be a two-dimensional random variable, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\ell\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{k\to-\infty}F_{X,Y}\left(k,\ell\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $k\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{\ell\to-\infty}F_{X,Y}\left(k,\ell\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{\ell\to\infty}\lim_{k\to\infty}F_{X,Y}\left(k,\ell\right)=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Right-continuity: let 
+\begin_inset Formula $p,q\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{k\to p^{+}}\lim_{\ell\to q^{+}}F_{X,Y}\left(k,\ell\right)=F_{X,Y}\left(p,q\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,Y\right)$
+\end_inset
+
+ be a two-dimensional random variable and let 
+\begin_inset Formula $k_{1}<k_{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $\ell_{1}<\ell_{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $F_{X,Y}\left(k_{2},\ell_{2}\right)+F_{X,Y}\left(k_{1},\ell_{1}\right)\ge F_{X,Y}\left(k_{2},\ell_{1}\right)+F_{X,Y}\left(k_{1},\ell_{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Identically distributed random variables)
+\series default
+\color inherit
+: 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variables 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bbp_{X}=\bbp_{Y}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variables, then 
+\begin_inset Formula $\left(\bbp_{X}=\bbp_{Y}\right)\iff\left(F_{X}=F_{Y}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable, then 
+\begin_inset Formula $X_{i}$
+\end_inset
+
+ is a one-dimensional random variable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Marginal random variable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable, then 
+\begin_inset Formula $X_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Marginal cumulative distribution function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,Y\right)$
+\end_inset
+
+ be a two-dimensional random variable, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $F_{X}\left(t\right)=\lim_{y\to\infty}F_{X,Y}\left(t,y\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $F_{Y}\left(t\right)=\lim_{x\to\infty}F_{X,Y}\left(x,t\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Atom)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable, then 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bbp\left(X=a\right)>0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Set of atoms)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable, then 
+\begin_inset Formula $A_{X}=\left\{ t\in\bbr^{n}\mid t\text{ is an atom of }X\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable, then 
+\begin_inset Formula $\left|A_{X}\right|\le\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Discrete random variable)
+\series default
+\color inherit
+: An 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable 
+\begin_inset Formula $X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bbp\left(X\in A_{X}\right)=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a discrete 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable, then 
+\begin_inset Formula $\forall a\in A_{X}.\bbp_{X}\left(a\right)=\bbp\left(X=a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is a discrete random variable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $X_{i}$
+\end_inset
+
+ is a discrete random variable for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Joint density function)
+\series default
+\color inherit
+: A piecewise continuous 
+\begin_inset Formula $f:\bbr^{n}\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\ge0$
+\end_inset
+
+ and 
+\begin_inset Formula $\int_{-\infty}^{\infty}\ldots\int_{-\infty}^{\infty}f\left(x_{1},\ldots,x_{n}\right)\text{d}x_{1}\ldots\text{d}x_{n}=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Continuous random variable)
+\series default
+\color inherit
+: An 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable 
+\begin_inset Formula $X$
+\end_inset
+
+ such that there exists a density function 
+\begin_inset Formula $f:\bbr^{n}\to\bbr$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $a_{i}<b_{i}$
+\end_inset
+
+ we have
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\bbp\left(a_{1}<X_{1}<b_{1},\ldots,a_{n}<X_{n}<b_{n}\right)=\int_{a_{n}}^{b_{n}}\ldots\int_{a_{1}}^{b_{1}}f\left(x_{1},\ldots,x_{n}\right)\text{d}x_{1}\ldots\text{d}x_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is continuous)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\bbp\left(X\in A_{X}\right)=0$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable and let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X=a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable, then 
+\begin_inset Formula $F_{X}\left(a\right)=\intop_{-\infty}^{a_{n}}\ldots\intop_{-\infty}^{a_{1}}f_{X}\left(x_{1}\ldots x_{n}\right)\text{d}x_{1}\ldots\text{d}x_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable and let 
+\begin_inset Formula $p:\left[n\right]\to\left[n\right]$
+\end_inset
+
+ be a permutation, then 
+\begin_inset Formula $F_{X}\left(a\right)=\intop_{-\infty}^{a_{p\left(n\right)}}\ldots\intop_{-\infty}^{a_{p\left(1\right)}}f_{X}\left(x_{1}\ldots x_{n}\right)\text{d}x_{1}\ldots\text{d}x_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable and let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f_{X}\in C\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\partial^{n}F_{X}}{\partial x_{1}\ldots\partial x_{n}}\left(a\right)=f_{X}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable, then 
+\begin_inset Formula $X_{i}$
+\end_inset
+
+ is a continuous random variable for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Marginal density function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,Y\right)$
+\end_inset
+
+ be a two-dimensional random variable, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f_{X}\left(t\right)=\intop_{-\infty}^{\infty}f_{X,Y}\left(t,y\right)\text{d}y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f_{Y}\left(t\right)=\intop_{-\infty}^{\infty}f_{X,Y}\left(x,t\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable and let 
+\begin_inset Formula $B\in\mathfrak{B}_{\bbr^{n}}$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X\in B\right)=\intop_{B}f_{X}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Borel measurable function)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\varphi:\bbr^{n}\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall B\in\mathfrak{B}_{\bbr}.\varphi^{-1}\left[B\right]\in\mathfrak{B}_{\bbr^{n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable and let 
+\begin_inset Formula $\varphi:\bbr^{n}\to\bbr$
+\end_inset
+
+ be Borel measurable, then 
+\begin_inset Formula $\varphi\left(X\right)$
+\end_inset
+
+ is a one-dimensional random variable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,Y\right)$
+\end_inset
+
+ be a two-dimensional random variable, then 
+\begin_inset Formula $f_{X+Y}\left(s\right)=\intop_{-\infty}^{\infty}f_{X,Y}\left(x,s-x\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be an 
+\begin_inset Formula $n$
+\end_inset
+
+-dimensional random variable and let 
+\begin_inset Formula $\varphi:\bbr^{n}\to\bbr$
+\end_inset
+
+ be Borel and piecewise continuous, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\bbe\left[\varphi\left(X\right)\right]=\intop_{-\infty}^{\infty}\ldots\intop_{-\infty}^{\infty}\varphi\left(x_{1}\ldots x_{n}\right)f_{X}\left(x_{1}\ldots x_{n}\right)\text{d}x_{1}\ldots\text{d}x_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Covariance)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables on the same probability space, then 
+\begin_inset Formula $\cov\left[X,Y\right]=\bbe\left[\left(X-\bbe\left[X\right]\right)\left(Y-\bbe\left[Y\right]\right)\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Uncorrelated variables)
+\series default
+\color inherit
+: Random variables 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ on the same probability space such that 
+\begin_inset Formula $\cov\left[X,Y\right]=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Correlation coefficient)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then 
+\begin_inset Formula $\rho_{X,Y}=\frac{\cov\left[X,Y\right]}{\sigma\left(X\right)\sigma\left(Y\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem (Cauchy-Schwarz inequality) [Cauchy 1821, Bunyakovsky 1859, Schwarz 1888]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables with a first and second moment, then 
+\begin_inset Formula $\bbe\left[XY\right]^{2}\le\bbe\left[X^{2}\right]\bbe\left[Y^{2}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables with a first and second moment, then 
+\begin_inset Formula $\left(\bbe\left[XY\right]^{2}=\bbe\left[X^{2}\right]\bbe\left[Y^{2}\right]\right)\iff\left(\exists c\in\bbr.\bbp\left(Y=cX\right)=1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then 
+\begin_inset Formula $\rho_{X,Y}\in\left[-1,1\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\rho_{X,Y}=1\right)\iff\left(\exists a>0.\exists b\in\bbr.\bbp\left(X=aY+b\right)=1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\rho_{X,Y}=-1\right)\iff\left(\exists a<0.\exists b\in\bbr.\bbp\left(X=aY+b\right)=1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then 
+\begin_inset Formula $\cov\left[X,Y\right]=\bbe\left[XY\right]-\bbe\left[X\right]\bbe\left[Y\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\cov\left[X,X\right]=\var\left[X\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\cov\left[X,Y\right]=\cov\left[Y,X\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\cov\left[aX+b,Y\right]=a\cov\left[X,Y\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\cov\left[\sum_{i=1}^{n}X_{i},\sum_{j=1}^{m}Y_{j}\right]=\sum_{i=1}^{n}\sum_{j=1}^{m}\cov\left[X_{i},Y_{j}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Independent random variables)
+\series default
+\color inherit
+: One-dimensional random variables 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ such that for all events 
+\begin_inset Formula $\left\{ B_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall k\in\left[n\right].B_{k}\in\sigma\left(X_{k}\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $\bbp\left(\bigcap_{i=1}^{n}B_{i}\right)=\prod_{i=1}^{n}\bbp\left(B_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be independent random variables and let 
+\begin_inset Formula $\left\{ g_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be Borel measurable functions, then 
+\begin_inset Formula $\left\{ g_{i}\left(X_{i}\right)\right\} _{i=1}^{n}$
+\end_inset
+
+ are independent random variables.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be random variables, then (
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ are independent)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $F_{X_{1}\ldots X_{n}}\left(x_{1}\ldots x_{n}\right)=\prod_{i=1}^{n}F_{X_{i}}\left(x_{i}\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be continuous random variables, then (
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ are independent)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f_{X_{1}\ldots X_{n}}\left(x_{1}\ldots x_{n}\right)=\prod_{i=1}^{n}f_{X_{i}}\left(x_{i}\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be continuous random variables and let 
+\begin_inset Formula $\left\{ g_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be non-negative and piecewise continuous satisfying 
+\begin_inset Formula $f_{X_{1}\ldots X_{n}}\left(x_{1}\ldots x_{n}\right)=\prod_{i=1}^{n}g_{i}\left(x_{i}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ are independent random variables.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be independent integrable random variables, then 
+\begin_inset Formula $\bbe\left[XY\right]=\bbe\left[X\right]\bbe\left[Y\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be independent random variables, then 
+\begin_inset Formula $\cov\left[X,Y\right]=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be independent random variables with a second moment, then 
+\begin_inset Formula $\var\left[\sum_{i=1}^{n}X_{i}\right]=\sum_{i=1}^{n}\var\left[X_{i}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be independent random variables such that 
+\begin_inset Formula $M_{X_{i}}\left(t\right)$
+\end_inset
+
+ exists for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $M_{\sum_{i=1}^{n}X_{i}}\left(t\right)=\prod_{i=1}^{n}M_{X_{i}}\left(t\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Order statistic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be independent identically distributed random variables, then 
+\begin_inset Formula $X_{\left(k\right)}$
+\end_inset
+
+ is the 
+\begin_inset Formula $k$
+\end_inset
+
+-th value by size in the collection 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be independent identically distributed random variables, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $F_{X_{\left(k\right)}}\left(t\right)=\sum_{i=k}^{n}\left({n \choose i}\cdot F_{X_{1}}\left(t\right)^{i}\cdot\left(1-F_{X_{1}}\left(t\right)\right)^{n-i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f_{X_{\left(k\right)}}\left(t\right)=n\cdot f_{X_{1}}\left(t\right)\cdot F_{X_{1}}\left(t\right)^{k-1}\cdot\left(1-F_{X_{1}}\left(t\right)\right)^{n-k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Sample mean)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be independent identically distributed random variables, then 
+\begin_inset Formula $\overline{X_{n}}=\frac{1}{n}\sum_{i=1}^{n}X_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be independent identically distributed random variables, then 
+\begin_inset Formula $\bbe\left[\overline{X_{n}}\right]=\bbe\left[X_{1}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be independent identically distributed random variables, then 
+\begin_inset Formula $\var\left[\overline{X_{n}}\right]\to0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Convergence of random variables)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be random variables and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then
+\end_layout
+
+\begin_layout Itemize
+Convergence in distribution: 
+\begin_inset Formula $\left(X_{n}\limd X\right)\iff\left(\forall t\in\bbr.\left(F_{X}\in C\left(\left\{ t\right\} \right)\right)\implies\left(F_{X_{n}}\left(t\right)\xrightarrow[n\to\infty]{}F_{X}\left(t\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Convergence in probability: 
+\begin_inset Formula $\left(X_{n}\limp X\right)\iff\left(\forall\e>0.\bbp\left(\left|X_{n}-X\right|\ge\e\right)\xrightarrow[n\to\infty]{}0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Almost sure convergence: 
+\begin_inset Formula $\left(X_{n}\limas X\right)\iff\left(\bbp\left(\left\{ \omega\in\Omega\mid X_{n}\left(\omega\right)\xrightarrow[n\to\infty]{}X\left(\omega\right)\right\} \right)=1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be random variables and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $\left(X_{n}\limas X\right)\implies\left(X_{n}\limp X\right)\implies\left(X_{n}\limd X\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Weak law of large numbers)
+\series default
+\color inherit
+: Random variables 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\overline{X_{n}}-\bbe\left[\overline{X_{n}}\right]\limp0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be independent identically distributed random variables with a second moment, then 
+\begin_inset Formula $\overline{X_{n}}-\bbe\left[\overline{X_{n}}\right]\limp0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be independent random variables with a second moment such that 
+\begin_inset Formula $\frac{\sum_{k=1}^{n}\var\left[X_{k}\right]}{n^{2}}\to0$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{X_{n}}-\bbe\left[\overline{X_{n}}\right]\limp0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Lemma [Kronecker 188?]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a_{n},b_{n}$
+\end_inset
+
+ be sequences such that 
+\begin_inset Formula $a_{n}\ge0$
+\end_inset
+
+ and 
+\begin_inset Formula $b_{n}\uparrow\infty$
+\end_inset
+
+ and 
+\begin_inset Formula $\sum_{n=1}^{\infty}\frac{a_{n}}{b_{n}}<\infty$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\sum_{k=1}^{n}a_{k}}{b_{n}}\to0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be independent random variables with a second moment such that 
+\begin_inset Formula $\sum_{n=1}^{\infty}\frac{\var\left[X_{n}\right]}{n^{2}}<\infty$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{X_{n}}-\bbe\left[\overline{X_{n}}\right]\limp0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A:\bbn\to\mathcal{A}$
+\end_inset
+
+, then 
+\begin_inset Formula $\limsup A_{n}=\left\{ A_{n}\text{ infinitely often}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A:\bbn\to\mathcal{A}$
+\end_inset
+
+, then 
+\begin_inset Formula $\liminf A_{n}=\left\{ A_{n}\text{ eventually}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be random variables and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable, then 
+\begin_inset Formula $\left(X_{n}\limas X\right)\iff\left(\forall\e>0.\bbp\left(\limsup\left\{ \left|X_{n}-X\right|\ge\e\right\} \right)=0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Independent events)
+\series default
+\color inherit
+: Events 
+\begin_inset Formula $\left\{ A_{n}\right\} _{n=1}^{\infty}$
+\end_inset
+
+ satisfying that for all finite 
+\begin_inset Formula $I\subseteq\bbn$
+\end_inset
+
+ we have 
+\begin_inset Formula $\bbp\left(\bigcap_{i\in I}A_{i}\right)=\prod_{i\in I}\bbp\left(A_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim (Borel-Cantelli lemma) [Borel 1909, Cantelli 1917]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ A_{n}\right\} _{n=1}^{\infty}$
+\end_inset
+
+ be events, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\bbp\left(\limsup A_{n}\right)=0\right)\impliedby\left(\sum_{n=1}^{\infty}\bbp\left(A_{n}\right)<\infty\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\bbp\left(\limsup A_{n}\right)=1$
+\end_inset
+
+)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $\left(\sum_{n=1}^{\infty}\bbp\left(A_{n}\right)=\infty\right)\land$
+\end_inset
+
+(
+\begin_inset Formula $\left\{ A_{n}\right\} _{n=1}^{\infty}$
+\end_inset
+
+ are independent events)).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be random variables and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable such that for all 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ we have 
+\begin_inset Formula $\sum_{n=1}^{\infty}\bbp\left(\left|X_{n}-X\right|\ge\e\right)<\infty$
+\end_inset
+
+, then 
+\begin_inset Formula $X_{n}\limas X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Strong law of large numbers)
+\series default
+\color inherit
+: Random variables 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\overline{X_{n}}-\bbe\left[\overline{X_{n}}\right]\limas0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be random variables with a uniformly bounded fourth moment such that 
+\begin_inset Formula $\forall i\in\bbn.\bbe\left[X_{i}\right]=0$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{X_{n}}\limas0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be random variables such that 
+\begin_inset Formula $\forall i\in\bbn.\bbe\left[X_{i}\right]=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\sum_{n=1}^{\infty}\frac{\var\left(X_{n}\right)}{n^{2}}<\infty$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{X_{n}}\limas0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Tail 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be random variables, then 
+\begin_inset Formula $\bigcap_{n=1}^{\infty}\sigma\left(\bigcup_{i=n}^{\infty}\sigma\left(X_{i}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Tail event)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be random variables and let 
+\begin_inset Formula $\mathcal{F}$
+\end_inset
+
+ be the tail 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra, then 
+\begin_inset Formula $A\in\mathcal{F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim (Kolmogorov's 0-1 law) [Kolmogorov 1933]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be independent random variables and let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a tail event, then 
+\begin_inset Formula $\bbp\left(A\right)\in\left\{ 0,1\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ A_{n}\right\} _{n=1}^{\infty}$
+\end_inset
+
+ be independent events, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\bbp\left(\limsup A_{n}\right)=0\right)\iff\left(\sum_{n=1}^{\infty}\bbp\left(A_{n}\right)<\infty\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\bbp\left(\limsup A_{n}\right)=1\right)\iff\left(\sum_{n=1}^{\infty}\bbp\left(A_{n}\right)=\infty\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Standard normal random variable)
+\series default
+\color inherit
+: A random variable 
+\begin_inset Formula $Z$
+\end_inset
+
+ such that 
+\begin_inset Formula $Z\sim\mathcal{N}\left(0,1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $Z\sim\mathcal{N}\left(0,1\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $M_{Z}\left(t\right)=e^{\frac{t^{2}}{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $Z\sim\mathcal{N}\left(0,1\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $\mu\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sigma\in\bbr_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sigma Z+\mu\sim\mathcal{N}\left(\mu,\sigma^{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $Z\sim\mathcal{N}\left(\mu,\sigma^{2}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $M_{Z}\left(t\right)=e^{\frac{\sigma^{2}t^{2}}{2}+\mu t}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be independent random variables such that 
+\begin_inset Formula $X_{i}\sim\mathcal{N}\left(\mu_{i},\sigma_{i}^{2}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{i=1}^{n}X_{i}\sim\mathcal{N}\left(\sum_{i=1}^{n}\mu_{i},\sum_{i=1}^{n}\sigma_{i}^{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be independent random variables such that 
+\begin_inset Formula $X_{i}\sim\mathcal{N}\left(\mu_{i},\sigma_{i}^{2}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\sum_{i=1}^{n}X_{i}-\sum_{i=1}^{n}\mu_{i}}{\sqrt{\sum_{i=1}^{n}\sigma_{i}^{2}}}\sim\mathcal{N}\left(0,1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem (Central limit theorem) [De Moivre 1733, Laplace 1812]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be independent identically distributed random variables with a second moment, then 
+\begin_inset Formula $\frac{\sum_{i=1}^{n}X_{i}-n\bbe\left[X_{1}\right]}{\sqrt{n\var\left(X_{1}\right)}}\limd\mathcal{N}\left(0,1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Conditional expectation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space, let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable and let 
+\begin_inset Formula $\mathcal{F}_{0}\subseteq\mathcal{F}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebra, then a random variable 
+\begin_inset Formula $\bbe\left[X\mid\mathcal{F}_{0}\right]$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{F}_{0}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $A\in\mathcal{F}_{0}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\bbe\left[\chi_{A}\cdot X\right]=\bbe\left[\chi_{A}\cdot\bbe\left[X\mid\mathcal{F}_{0}\right]\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space and let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then 
+\begin_inset Formula $\bbe\left[X\mid Y\right]=\bbe\left[X\mid\sigma\left(Y\right)\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Conditional random variable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,Y\right)$
+\end_inset
+
+ be a discrete two-dimensional random variable, then a random variable 
+\begin_inset Formula $X\mid Y=y$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bbp\left(X=x\mid Y=y\right)=\frac{\bbp\left(X=x,Y=y\right)}{\bbp\left(Y=y\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,Y\right)$
+\end_inset
+
+ be a discrete two-dimensional random variable, then 
+\begin_inset Formula $\bbe\left[X\mid Y=y\right]=\sum x\cdot\bbp\left(X=x\mid Y=y\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Conditional random variable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,Y\right)$
+\end_inset
+
+ be a continuous two-dimensional random variable, then a random variable 
+\begin_inset Formula $X|Y$
+\end_inset
+
+ such that 
+\begin_inset Formula $f_{X|Y}\left(x\mid y\right)=\frac{f_{X,Y}\left(x,y\right)}{f_{Y}\left(y\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,Y\right)$
+\end_inset
+
+ be a continuous two-dimensional random variable, then 
+\begin_inset Formula $\bbe\left[X|Y=y\right]=\intop_{-\infty}^{\infty}xf_{X|Y=y}\left(x\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim (Tower property)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space, let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a random variable and let 
+\begin_inset Formula $\mathcal{F}_{1}\subseteq\mathcal{F}_{2}\subseteq\mathcal{F}$
+\end_inset
+
+ be 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-algebras, then 
+\begin_inset Formula $\bbe\left[X|\mathcal{F}_{1}\right]=\bbe\left[\bbe\left[X|\mathcal{F}_{2}\right]|\mathcal{F}_{1}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary (Smoothing formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Omega,\mathcal{F},\bbp\right)$
+\end_inset
+
+ be a probability space and let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be random variables, then 
+\begin_inset Formula $\bbe\left[X\right]=\bbe\left[\bbe\left[X|Y\right]\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a continuous random variable and let 
+\begin_inset Formula $A\in\mathcal{F}$
+\end_inset
+
+ be an event, then 
+\begin_inset Formula $\bbp\left(A\right)=\intop_{-\infty}^{\infty}\bbp\left(A\mid X=x\right)f_{X}\left(x\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Comment
+status open
+
+\begin_layout Plain Layout
+\begin_inset Formula $06.04.2024$
+\end_inset
+
+ - everything
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Title
+Distributions
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Bernoulli distribution)
+\series default
+: Let 
+\begin_inset Formula $p\in\left[0,1\right]$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is the indicator of success in a trial with success probability 
+\begin_inset Formula $p$
+\end_inset
+
+ and failure probability 
+\begin_inset Formula $1-p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Probability function: 
+\begin_inset Formula $\bbp\left(X=1\right)=p$
+\end_inset
+
+, 
+\begin_inset Formula $\bbp\left(X=0\right)=1-p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{Ber}\left(p\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=p\left(1-p\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Binomial distribution)
+\series default
+: Let 
+\begin_inset Formula $p\in\left[0,1\right]$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is the number of successful trials when performing 
+\begin_inset Formula $n$
+\end_inset
+
+ independent Bernoulli trials with success probability 
+\begin_inset Formula $p$
+\end_inset
+
+ per trial.
+\end_layout
+
+\begin_layout Itemize
+Probability function: let 
+\begin_inset Formula $k\in\left\{ 0,\ldots,n\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X=k\right)={n \choose k}p^{k}\left(1-p\right)^{n-k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{Bin}\left(n,p\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=np$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=np\left(1-p\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Negative binomial distribution)
+\series default
+: Let 
+\begin_inset Formula $p\in\left[0,1\right]$
+\end_inset
+
+ and let 
+\begin_inset Formula $r\in\bbn$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is the number of independent Bernoulli trials with success probability 
+\begin_inset Formula $p$
+\end_inset
+
+ required until the 
+\begin_inset Formula $r$
+\end_inset
+
+-th success, inclusive.
+\end_layout
+
+\begin_layout Itemize
+Probability function: let 
+\begin_inset Formula $k\in\bbn\backslash\left\{ 0\ldots r-1\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X=k\right)={k-1 \choose r-1}p^{r}\left(1-p\right)^{k-r}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{NB}\left(r,p\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=\frac{r}{p}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=\frac{r\left(1-p\right)}{p^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Geometric distribution)
+\series default
+: Let 
+\begin_inset Formula $p\in\left[0,1\right]$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is the number of independent Bernoulli trials with success probability 
+\begin_inset Formula $p$
+\end_inset
+
+ required until the first success, inclusive.
+\end_layout
+
+\begin_layout Itemize
+Probability function: let 
+\begin_inset Formula $k\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X=k\right)=\left(1-p\right)^{k-1}p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{Geo}\left(p\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=\frac{1}{p}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=\frac{1-p}{p^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Hypergeometric distribution)
+\series default
+: Let 
+\begin_inset Formula $N\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $D,n\in\left\{ 0\ldots N\right\} $
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is the number of special items in a sample of 
+\begin_inset Formula $n$
+\end_inset
+
+ items without replacement from 
+\begin_inset Formula $N$
+\end_inset
+
+ items of which 
+\begin_inset Formula $D$
+\end_inset
+
+ are special.
+\end_layout
+
+\begin_layout Itemize
+Probability function: let 
+\begin_inset Formula $k\in\left\{ \max\left\{ 0,n+D-N\right\} \ldots\min\left(n,D\right)\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X=k\right)=\frac{{D \choose k}{N-D \choose n-k}}{{N \choose n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{HG}\left(N,D,n\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=\frac{nD}{N}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=\frac{nD}{N}\left(1-\frac{D}{N}\right)\left(\frac{N-n}{N-1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Negative hypergeometric distribution)
+\series default
+: Let 
+\begin_inset Formula $N\in\bbn$
+\end_inset
+
+, let 
+\begin_inset Formula $K\in\left\{ 0,\ldots,N\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $r\in\left\{ 0,\ldots,N-K\right\} $
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is the number of special items drawn without replacement until the 
+\begin_inset Formula $r$
+\end_inset
+
+-th non-special item from 
+\begin_inset Formula $N$
+\end_inset
+
+ items of which 
+\begin_inset Formula $K$
+\end_inset
+
+ are special.
+\end_layout
+
+\begin_layout Itemize
+Probability function: let 
+\begin_inset Formula $k\in\left\{ 0,\ldots,K\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X=k\right)=\frac{{k+r-1 \choose k}{N-r-k \choose K-k}}{{N \choose K}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{NHG}\left(N,K,r\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=\frac{rK}{N-K+1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=\left(\frac{r\left(N+1\right)K}{\left(N-K+1\right)\left(N-K+2\right)}\right)\left(1-\frac{r}{N-K+1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Poisson distribution)
+\series default
+: Let 
+\begin_inset Formula $\lambda>0$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is the number of events that occurred in a given time period with an event rate 
+\begin_inset Formula $\lambda$
+\end_inset
+
+ in this time period.
+\end_layout
+
+\begin_layout Itemize
+Probability function: let 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X=k\right)=e^{-\lambda}\frac{\lambda^{k}}{k!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{Poi}\left(\lambda\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=\lambda$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=\lambda$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Discrete uniform distribution)
+\series default
+: Let 
+\begin_inset Formula $a<b\in\bbz$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is a random choice of a point in the set 
+\begin_inset Formula $\left\{ a\ldots b\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Probability function: let 
+\begin_inset Formula $k\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbp\left(X=k\right)=\left\{ \begin{smallmatrix}\frac{1}{b-a+1} &  & k\in\left[a,b\right]\cap\bbz\\
+0 &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{Uni}\left(\left\{ a\ldots b\right\} \right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=\frac{a+b}{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=\frac{\left(b-a+1\right)^{2}-1}{12}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Continuous uniform distribution)
+\series default
+: Let 
+\begin_inset Formula $a<b$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is a random choice of a point in the interval 
+\begin_inset Formula $\left(a,b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Cumulative distribution function: 
+\begin_inset Formula $F_{X}\left(t\right)=\left\{ \begin{smallmatrix}0 &  & t\le a\\
+\frac{t-a}{b-a} &  & t\in\left(a,b\right)\\
+1 &  & t\ge b
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Density function: 
+\begin_inset Formula $f_{X}\left(t\right)=\left\{ \begin{smallmatrix}\frac{1}{b-a} &  & t\in\left(a,b\right)\\
+0 &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{Uni}\left(a,b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=\frac{a+b}{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=\frac{\left(b-a\right)^{2}}{12}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Exponential distribution)
+\series default
+: Let 
+\begin_inset Formula $\lambda>0$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is the lifetime of a process that lasts 
+\begin_inset Formula $\frac{1}{\lambda}$
+\end_inset
+
+ time units on average.
+\end_layout
+
+\begin_layout Itemize
+Cumulative distribution function: 
+\begin_inset Formula $F_{X}\left(t\right)=\left\{ \begin{smallmatrix}1-e^{-\lambda t} &  & t\ge0\\
+0 &  & t<0
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Density function: 
+\begin_inset Formula $f_{X}\left(t\right)=\left\{ \begin{smallmatrix}\lambda e^{-\lambda t} &  & t\ge0\\
+0 &  & t<0
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{Exp}\left(\lambda\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=\frac{1}{\lambda}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=\frac{1}{\lambda^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Gamma distribution)
+\series default
+: Let 
+\begin_inset Formula $n,\lambda>0$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is the sum of 
+\begin_inset Formula $n$
+\end_inset
+
+ independent exponential random variables with parameter 
+\begin_inset Formula $\lambda$
+\end_inset
+
+ where 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Cumulative distribution function: 
+\begin_inset Formula $F_{X}\left(t\right)=\left\{ \begin{smallmatrix}\frac{\lambda^{n}}{\Gamma\left(n\right)}\intop_{0}^{t}x^{n-1}e^{-\lambda x}\text{d}x &  & t\ge0\\
+0 &  & t<0
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Density function: 
+\begin_inset Formula $f_{X}\left(t\right)=\left\{ \begin{smallmatrix}\frac{\lambda^{n}}{\Gamma\left(n\right)}t^{n-1}e^{-\lambda t} &  & t\ge0\\
+0 &  & t<0
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\text{Gamma}\left(n,\lambda\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=\frac{n}{\lambda}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=\frac{n}{\lambda^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Normal distribution)
+\series default
+: Let 
+\begin_inset Formula $\sigma\in\bbr_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mu\in\bbr$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Random variable: 
+\begin_inset Formula $X$
+\end_inset
+
+ is 
+\begin_inset Formula $\sigma Z+\mu$
+\end_inset
+
+ where 
+\begin_inset Formula $Z\sim\mathcal{N}\left(0,1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Cumulative distribution function: 
+\begin_inset Formula $F_{X}\left(t\right)=\Phi\left(\frac{t-\mu}{\sigma}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Density function: 
+\begin_inset Formula $f_{X}\left(t\right)=\frac{1}{\sigma\sqrt{2\pi}}e^{-\frac{1}{2}\left(\frac{t-\mu}{\sigma}\right)^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Notation: 
+\begin_inset Formula $X\sim\mathcal{N}\left(\mu,\sigma^{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Expectation: 
+\begin_inset Formula $\bbe\left[X\right]=\mu$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Variance: 
+\begin_inset Formula $\var\left(X\right)=\sigma^{2}$
+\end_inset
+
+.
+\end_layout
+
+\end_body
+\end_document

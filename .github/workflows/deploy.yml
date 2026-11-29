@@ -16,9 +16,9 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
-      - run: npm install jsdom
+      - run: npm install jsdom@24
 
       # Run your builder
       - run: node website/builder.js
@@ -30,7 +30,6 @@ jobs:
           cp website/main.css out/
           cp website/main.js out/
           cp website/favicon.ico out/
-          cp ToDo.md out/
           cp -r website/icon out/icon
 
       # Copy all PDFs from main branch
@@ -41,6 +40,20 @@ jobs:
           git ls-tree -r origin/main --name-only | grep '\.pdf$' | while read file; do
             mkdir -p "out/$(dirname "$file")"
             git show origin/main:"$file" > "out/$file"
+            # Keep the links from before the src/ directory alive
+            name="${file#src/*/}"
+            case "$file" in
+              src/lbl/he/*) old="lbl/${file#src/lbl/he/}" ;;
+              src/self-taught/*) old="lbl/selfTaught/$name" ;;
+              src/full-summaries/*) old="other/fullSummaries/$name" ;;
+              src/not-used/*) old="other/NotUsed/$name" ;;
+              src/bagrut/*|src/cheatsheet/*) old="other/${file#src/}" ;;
+              *) old="" ;;
+            esac
+            if [ -n "$old" ]; then
+              mkdir -p "out/$(dirname "$old")"
+              cp "out/$file" "out/$old"
+            fi
           done
 
       # Deploy to gh-pages

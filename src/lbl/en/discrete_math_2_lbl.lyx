@@ -1,0 +1,5406 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{centernot}
+\usepackage{enumitem}
+\usepackage{chngcntr}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usepackage{wrapfig}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usepackage{xcolor}
+% \usepackage[cm]{fullpage}
+\usepackage{polynom}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+
+% it's here?
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+
+% tikz
+\usetikzlibrary{math}
+\usetikzlibrary{shadows,trees}
+\tikzset{edge from parent fork down, level distance=2cm, every node/.style= {rectangle,rounded corners, minimum height=8mm, very thick, align=center}}
+
+% enumarte
+\counterwithin*{section}{part}
+\setlist{nosep, noitemsep}
+\setlist[enumerate,1]{label = \arabic*., ref = \arabic*}
+\setlist[enumerate,2]{label = \alph*), ref = \theenumi.\emph{\alph*}}
+\setlist[enumerate,3]{label = .\roman*, ref = \theenumii.\roman*}
+\setlist[itemize,1]{label={\textbullet}}
+
+% colors
+\definecolor{blue}{RGB}{14,107,217}
+\definecolor{green}{RGB}{0,158,40}
+\definecolor{red}{RGB}{235,16,16}
+\definecolor{brown}{RGB}{164,66,0}
+\definecolor{orange}{RGB}{231,135,26}
+\definecolor{purple}{RGB}{94,53,177}
+\definecolor{keywordcolor}{RGB}{255,117,0}
+\definecolor{commentcolor}{RGB}{128,128,128}
+\definecolor{stringcolor}{RGB}{0,168,0}
+\definecolor{remarkcolor}{RGB}{150,145,91} % 255,225,88
+
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{gray}{#1}}
+\SetCommentSty{mycommfont}
+
+% hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+\newcommand\colorAutoref[1]{{\hypersetup{linkcolor=blue}\autoref{#1}}}  %% allows for calls to \autoref{} that have a different color from other links.
+
+% math font and implies arrow
+% \setmathfont{NewCMMath-Regular.otf}
+\let\RonMikhelmanLol\implies
+\renewcommand{\implies}{\negthickspace\RonMikhelmanLol\negthickspace}
+\let\RonMikhelmanLoll\iff
+\renewcommand{\iff}{\negthickspace\RonMikhelmanLoll\negthickspace}
+\let\RonMikhelmanLolll\impliedby
+\renewcommand{\impliedby}{\negthickspace\RonMikhelmanLolll\negthickspace}
+
+%for defnos
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{1pt}
+\def\columnseprulecolor{\color{black}}
+\AtBeginDocument{\newfontfamily\hebrewfont{David CLM}}
+\end_preamble
+\options no-math
+\use_default_options true
+\begin_modules
+algorithm2e
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 66
+PackageOptions algorithm2e vlined
+\end_local_layout
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "Times New Roman"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Discrete Math 2 lbl"
+\pdf_author "Ron Mikhelman"
+\pdf_subject "Math Summeries"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 2
+\use_package mathdots 2
+\use_package mathtools 2
+\use_package mhchem 2
+\use_package stackrel 2
+\use_package stmaryrd 2
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle empty
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand include
+filename "../../macros.lyx"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\renewcommand{\P}[2]{\mathcal{P}_{#2}\left(#1\right)}
+{\mathcal{P}_{#2}\left(#1\right)}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[n\right]=\left\{ 1,\ldots,n\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim (Addition principle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ be finite sets, then 
+\begin_inset Formula $\left|\biguplus_{i=1}^{n}A_{i}\right|=\sum_{i=1}^{n}\left|A_{i}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim (Complement principle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be finite sets where 
+\begin_inset Formula $A\subseteq B$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|A\right|+\left|B\backslash A\right|=\left|B\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim (Multiplication principle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ be disjoint finite sets where for all 
+\begin_inset Formula $i,j\in\left[n\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|A_{i}\right|=\left|A_{j}\right|$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\biguplus_{i=1}^{n}A_{i}\right|=n\cdot\left|A_{1}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim (Multiplication principle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a finite set and let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be an equivalence relation such that for all 
+\begin_inset Formula $x,y\in A$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|\left[x\right]_{R}\right|=\left|\left[y\right]_{R}\right|$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\forall x\in A.\left(\left|A\right|=\left|\left[x\right]_{R}\right|\cdot\left|\nicefrac{A}{R}\right|\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim (Multiplication principle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a finite set and let 
+\begin_inset Formula $\Pi\subseteq\P A{}$
+\end_inset
+
+ be a partition such that for all 
+\begin_inset Formula $X,Y\in\Pi$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|X\right|=\left|Y\right|$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\forall X\in\Pi.\left(\left|A\right|=\left|\Pi\right|\cdot\left|X\right|\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim (Division principle/symmetry argument)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ be disjoint finite sets where for all 
+\begin_inset Formula $i,j\in\left[n\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|A_{i}\right|=\left|A_{j}\right|$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\frac{\left|\biguplus_{i=1}^{n}A_{i}\right|}{n}=\left|A_{1}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Permutation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a finite set, then an injective and surjective function 
+\begin_inset Formula $f:A\to A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\left[k\right]\to\left[n\right]\right|=n^{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $n^{k}$
+\end_inset
+
+ is counting with regard to order and with repetition.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Factorial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $n!=\prod_{k=1}^{n}k$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\left\{ f\in\left[n\right]\to\left[n\right]\bmid f\text{ is injective and surjective}\right\} \right|=n!$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Factorial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $A!=\left|\left\{ f\in A\to A\bmid f\text{ is injective and surjective}\right\} \right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets such that 
+\begin_inset Formula $\left|A\right|=\left|B\right|$
+\end_inset
+
+, then 
+\begin_inset Formula $A!=B!$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\aleph_{0}!=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Number of partial permutations)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $P\left(k,n\right)=\left|\left\{ f\in\left[k\right]\to\left[n\right]\bmid f\text{ is injective}\right\} \right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $P\left(k,n\right)=\frac{n!}{\left(n-k\right)!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $P\left(n,k\right)$
+\end_inset
+
+ is counting with regard to order and without repetition.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\P Ak=\left\{ B\in\P A{}\mid\left|B\right|=k\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Number of combinations)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $C\left(n,k\right)=\left|\P{\left[n\right]}k\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Binomial coefficient)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\binom{n}{k}=\frac{n!}{k!\left(n-k\right)!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $C\left(n,k\right)=\binom{n}{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $C\left(n,k\right)$
+\end_inset
+
+ is counting without regard to order and without repetition.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Number of combinations with repetition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $S\left(n,k\right)=\left|\left\{ x\in\bbn^{n}\mid\sum_{i=1}^{n}x_{i}=k\right\} \right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $S\left(n,k\right)=\binom{k+n-1}{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $S\left(n,k\right)$
+\end_inset
+
+ is counting without regard to order and with repetition.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Multiset)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $f:A\to\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(A,f\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Cardinality of a multiset)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(A,f\right)$
+\end_inset
+
+ be a multiset, then 
+\begin_inset Formula $\left|\left(A,f\right)\right|=\left|A\right|\cdot\sum_{a\in A}f\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{P}_{k}^{\text{Multi}}\left(A\right)=\left\{ \left(B,f\right)\mid\left(B\subseteq A\right)\land\left(f:B\to\bbn_{+}\right)\land\left(\left|\left(B,f\right)\right|=k\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\mathcal{P}_{k}^{\text{Multi}}\left(\left[n\right]\right)\right|=S\left(n,k\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark (Arranging objects in a row)
+\series default
+\color inherit
+: The number of ways to arrange 
+\begin_inset Formula $n$
+\end_inset
+
+ objects in a row is 
+\begin_inset Formula $n!$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark (Arranging objects in a circle)
+\series default
+\color inherit
+: The number of ways to arrange 
+\begin_inset Formula $n$
+\end_inset
+
+ objects in a circle is 
+\begin_inset Formula $\left(n-1\right)!$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark (Choice)
+\series default
+\color inherit
+: The number of ways to choose 
+\begin_inset Formula $k$
+\end_inset
+
+ objects out of 
+\begin_inset Formula $n$
+\end_inset
+
+ objects is 
+\begin_inset Formula $\binom{n}{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark (Distributing balls into cells)
+\series default
+\color inherit
+: The number of ways to distribute 
+\begin_inset Formula $k$
+\end_inset
+
+ identical balls into 
+\begin_inset Formula $n$
+\end_inset
+
+ distinct cells is 
+\begin_inset Formula $S\left(n,k\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+ where 
+\begin_inset Formula $k\le n$
+\end_inset
+
+, then 
+\begin_inset Formula $\binom{n}{k}=\binom{n}{n-k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim (Pascal's identity) [Pascal 1665]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\binom{n}{k}=\binom{n-1}{k}+\binom{n-1}{k-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $k\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $k\cdot\binom{n}{k}=\binom{n-1}{k-1}\cdot n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\binom{n}{\floor{\frac{n}{2}}}=\binom{n}{\ceil{\frac{n}{2}}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\binom{n}{k}\le\binom{n}{\floor{\frac{n}{2}}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Binomial theorem) [Newton 1676]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(a+b\right)^{n}=\sum_{k=0}^{n}\binom{n}{k}a^{k}b^{n-k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\left\{ X\in\P{\left[n\right]}{}\mid\left|X\right|\in\bbn_{\text{even}}\right\} \right|=2^{n-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\left\{ X\in\P{\left[n\right]}{}\mid\left|X\right|\in\bbn_{\text{odd}}\right\} \right|=2^{n-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Multinomial coefficient)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,k_{1}\ldots k_{\ell}\in\bbn$
+\end_inset
+
+ where 
+\begin_inset Formula $\sum_{i=1}^{\ell}k_{i}=n$
+\end_inset
+
+, then 
+\begin_inset Formula $\binom{n}{k_{1},\ldots,k_{\ell}}=\frac{n!}{k_{1}!\cdot\ldots\cdot k_{\ell}!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Alphabet)
+\series default
+\color inherit
+: The universe of discourse.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\ell,n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $k_{1}\ldots k_{\ell}\in\bbn$
+\end_inset
+
+ where 
+\begin_inset Formula $\sum_{i=1}^{\ell}k_{i}=n$
+\end_inset
+
+, then 
+\begin_inset Formula $\binom{n}{k_{1},\ldots,k_{\ell}}=\left\{ f:\left[n\right]\to\left[\ell\right]\mid\forall i\in\left[\ell\right].f^{-1}\left[\left\{ i\right\} \right]=k_{i}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim (Multinomial formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\ell,n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{1}\ldots x_{\ell}\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula ${\displaystyle \left(x_{1}+\ldots+x_{\ell}\right)^{n}=\sum_{\substack{k\in\bbn^{\ell}\\
+\sum_{i=1}^{\ell}k_{i}=n
+}
+}\left(\binom{n}{k_{1},\ldots,k_{\ell}}\prod_{i=1}^{\ell}x_{i}^{k_{i}}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Falling factorial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $r\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $r^{\underline{k}}=\prod_{i=0}^{k-1}\left(r-i\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Generalized binomial coefficient)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\binom{\a}{k}=\frac{\a^{\underline{k}}}{k!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim (Generalized binomial theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x,y,\a\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(x+y\right)^{\a}=\sum_{k=0}^{\infty}\binom{\a}{k}x^{k}y^{\a-k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\left|A\cup B\right|=\left|A\right|+\left|B\right|-\left|A\cap B\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim (Inclusion-exclusion formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula ${\displaystyle \left|\bigcup_{i=1}^{n}A_{i}\right|=\sum_{\emptyset\ne I\subseteq\left[n\right]}\left(\left(-1\right)^{\left|I\right|+1}\left|\bigcap_{i\in I}A_{i}\right|\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim (Symmetric inclusion-exclusion formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ be sets such that for all 
+\begin_inset Formula $k\in\left[n\right]$
+\end_inset
+
+ and for all 
+\begin_inset Formula $I,J\in\P{\left[n\right]}k$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|\bigcap_{i\in I}A_{i}\right|=\left|\bigcap_{i\in J}A_{i}\right|$
+\end_inset
+
+, then 
+\begin_inset Formula ${\displaystyle \left|\bigcup_{i=1}^{n}A_{i}\right|=\sum_{k=1}^{n}\left(\left(-1\right)^{k+1}\binom{n}{k}\left|\bigcap_{i=1}^{k}A_{i}\right|\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Fixed point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $f:A\to A$
+\end_inset
+
+ be a function, then 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(a\right)=a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\left\{ f:\left[n\right]\to\left[n\right]\mid f\text{ is a permutation}\right\} \right|=\sum_{k=0}^{n}\left(-1\right)^{k}\frac{n!}{k!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim (Pigeonhole principle) [Dirichlet 1834]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\left[n+1\right]\to\left[n\right]$
+\end_inset
+
+, then there exist distinct 
+\begin_inset Formula $i,j\in\left[n+1\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(i\right)=f\left(j\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim (Generalized pigeonhole principle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,m\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\left[m\right]\to\left[n\right]$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|f^{-1}\left[\left\{ i\right\} \right]\right|\ge\ceil{\frac{m}{n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark (Measure function)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $\mu:\bbr^{2}\to\bbr_{+}$
+\end_inset
+
+ where 
+\begin_inset Formula $\mu\left(A\right)$
+\end_inset
+
+ is the 
+\begin_inset Quotes eld
+\end_inset
+
+area
+\begin_inset Quotes erd
+\end_inset
+
+ of 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $m\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mu$
+\end_inset
+
+ be a measure, then 
+\begin_inset Formula $\mu\left(\biguplus_{i=1}^{m}A_{i}\right)=\sum_{i=1}^{m}\mu\left(A_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mu$
+\end_inset
+
+ be a measure and let 
+\begin_inset Formula $A,B\subseteq\bbr^{2}$
+\end_inset
+
+ where 
+\begin_inset Formula $A\subseteq B$
+\end_inset
+
+, then 
+\begin_inset Formula $\mu\left(A\right)\le\mu\left(B\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim (Geometric pigeonhole principle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mu$
+\end_inset
+
+ be a measure, let 
+\begin_inset Formula $A\subseteq\bbr^{2}$
+\end_inset
+
+ and let 
+\begin_inset Formula $A_{1},\ldots,A_{m}\subseteq A$
+\end_inset
+
+ be sets such that 
+\begin_inset Formula $\sum_{i=1}^{m}\mu\left(A_{i}\right)>\mu\left(A\right)$
+\end_inset
+
+, then there exist distinct 
+\begin_inset Formula $i,j\in\left[m\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $A_{i}\cap A_{j}\ne\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{2}$
+\end_inset
+
+ be a set where 
+\begin_inset Formula $\left|A\right|\le\aleph_{0}$
+\end_inset
+
+, then 
+\begin_inset Formula $\mu\left(A\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\u}{\mathcal{U}}
+{\mathcal{U}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A_{1}\ldots A_{n}\subseteq\u$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\left|\bigcap_{i=1}^{n}A_{i}^{{\cal C}}\right|=\left|{\cal U}\right|+\sum_{\emptyset\ne I\subseteq\left[n\right]}\left(\left(-1\right)^{\left|I\right|}\left|\bigcap_{i\in I}A_{i}\right|\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Catalan number)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $C_{n}=\frac{1}{n+1}\binom{2n}{n}=\binom{2n}{n}-\binom{2n}{n-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $C_{0}=C_{1}=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, let 
+\begin_inset Formula $k\in\bbn_{+}$
+\end_inset
+
+, let 
+\begin_inset Formula $f:A\to B^{k}$
+\end_inset
+
+, let 
+\begin_inset Formula $i\in\left[k\right]$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in A$
+\end_inset
+
+, then 
+\begin_inset Formula $f_{i}\left(a\right)=\left(f\left(a\right)\right)_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Valid lattice path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $f:\left[n\right]\to\bbn^{2}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ we have that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f\left(i+1\right)\in\left\{ \left<f_{1}\left(i\right)+1,f_{2}\left(i\right)\right>,\left<f_{1}\left(i\right),f_{2}\left(i\right)+1\right>\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Valid lattice path between points)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbn^{2}$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\text{Path}\left(a,b\right)=\bigcup_{n=0}^{\infty}\left\{ f:\left[n\right]\to\bbn^{2}\mid\left(f\text{ is a valid lattice path}\right)\land\left(f\left(1\right)=a\right)\land\left(f\left(n\right)=b\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbn^{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{PC}\left(a,b\right)=\bigcup_{n=0}^{\infty}\left\{ f\in\text{Path}\left(a,b\right)\mid\exists i\in\left[n\right].f_{1}\left(i\right)<f_{2}\left(i\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{Path}\left(\left<0,0\right>,\left<n-1,n+1\right>\right)=\text{PC}\left(\left<0,0\right>,\left<n,n\right>\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbn^{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{PB}\left(a,b\right)=\bigcup_{n=0}^{\infty}\left\{ f\in\text{Path}\left(a,b\right)\mid\forall i\in\left[n\right].f_{1}\left(i\right)\ge f_{2}\left(i\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{PB}\left(\left<0,0\right>,\left<n,n\right>\right)=C_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: 
+\begin_inset Formula $C_{n}=\sum_{i=1}^{n}\left(C_{i-1}\cdot C_{n-i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Balanced sequence)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\text{BS}\left(n\right)=\left\{ f:\left[2n\right]\to\left\{ 0,1\right\} \mid\left(\left|f^{-1}\left[\left\{ 0\right\} \right]\right|=\left|f^{-1}\left[\left\{ 1\right\} \right]\right|\right)\land\left(\forall k\in\left[n\right].\left|\left(f_{\upharpoonright_{\left[k\right]}}\right)^{-1}\left(\left\{ 0\right\} \right)\right|\le\left|\left(f_{\upharpoonright_{\left[k\right]}}\right)^{-1}\left(\left\{ 1\right\} \right)\right|\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\text{BS}\left(n\right)\right|=C_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Convex set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $K\subseteq\bbr^{n}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $a,b\in K$
+\end_inset
+
+ and for all 
+\begin_inset Formula $t\in\left[0,1\right]$
+\end_inset
+
+ we have that 
+\begin_inset Formula $ta+\left(1-t\right)b\in K$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Non-convex set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $K\subseteq\bbr^{n}$
+\end_inset
+
+ that is not convex.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Sidon set)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $A\subseteq\bbn$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $a,b,c,d\in A$
+\end_inset
+
+ we have 
+\begin_inset Formula $a+b\ne x+y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: If 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ is injective, then we denote 
+\begin_inset Formula $f:A\overset{1-1}{\to}B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: If 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ is surjective, then we denote 
+\begin_inset Formula $f:A\underset{\text{onto}}{\to}B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem [Erdős-Szekeres 1935]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\left[a\cdot b+1\right]\to\bbr$
+\end_inset
+
+ be injective, then one of the following holds
+\end_layout
+
+\begin_layout Itemize
+There exist 
+\begin_inset Formula $k_{1}<\ldots<k_{a+1}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f_{\upharpoonright_{\left\{ k_{1},\ldots,k_{a+1}\right\} }}$
+\end_inset
+
+ is monotonically increasing.
+\end_layout
+
+\begin_layout Itemize
+There exist 
+\begin_inset Formula $k_{1}<\ldots<k_{b+1}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f_{\upharpoonright_{\left\{ k_{1},\ldots,k_{b+1}\right\} }}$
+\end_inset
+
+ is monotonically decreasing.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr\backslash\left\{ 1\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{i=0}^{n}x^{i}=\frac{1-x^{n+1}}{1-x}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim (Geometric series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x\in\left(-1,1\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{i=0}^{\infty}x^{i}=\frac{1}{1-x}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Sequence)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $a$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\dom\left(a\right)=\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Real sequence)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $a:\bbn\to\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Power series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a$
+\end_inset
+
+ be a real sequence, then 
+\begin_inset Formula $\sum_{n=0}^{\infty}a_{n}x^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Sequence generated by a power series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sum_{n=0}^{\infty}a_{n}x^{n}$
+\end_inset
+
+ be a power series, then 
+\begin_inset Formula $\lambda n\in\bbn.a_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $m\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{1}{\left(1-x\right)^{m}}=\sum_{n=0}^{\infty}S\left(m,n\right)x^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Derivative of a power series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\left(x\right)=\sum_{n=0}^{\infty}a_{n}x^{n}$
+\end_inset
+
+ be a power series, then 
+\begin_inset Formula $f^{\prime}\left(x\right)=\sum_{n=1}^{\infty}na_{n}x^{n-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Integral of a power series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\left(x\right)=\sum_{n=0}^{\infty}a_{n}x^{n}$
+\end_inset
+
+ be a power series, then 
+\begin_inset Formula $\intop f\left(x\right)=\sum_{n=0}^{\infty}\frac{a_{n}}{n+1}x^{n+1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f,g$
+\end_inset
+
+ be series where 
+\begin_inset Formula $f\left(x\right)$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.a_{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $g\left(x\right)$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.b_{n}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f\left(x\right)+g\left(x\right)$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.a_{n}+b_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f\left(x\right)-g\left(x\right)$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.a_{n}-b_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $c\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $cf\left(x\right)$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.c\cdot a_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $m\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $x^{m}f\left(x\right)$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.\left\{ \begin{smallmatrix}0 &  & n<m\\
+a_{n-m} &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f\left(x\right)g\left(x\right)$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.\sum_{k=0}^{n}a_{k}b_{n-k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\frac{f\left(x\right)}{1-x}$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.\sum_{k=0}^{n}a_{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,a,c\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $m\in\bbn$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.x^{m}$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.\left\{ \begin{smallmatrix}1 &  & n=m\\
+0 &  & n\ne m
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.\frac{1}{1-x}$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.\frac{1}{1+x}$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.\left(-1\right)^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.\frac{1}{1-cx}$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.c^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.\left(1+x\right)^{\a}$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.{\a \choose n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.\frac{1}{\left(1-x\right)^{\a}}$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.{\a+n-1 \choose n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.\frac{x}{\left(1-x\right)^{2}}$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.\left(-\ln\left(1-x\right)\right)$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.\left\{ \begin{smallmatrix}0 &  & n=0\\
+\frac{1}{n} &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.e^{\a x}$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.\frac{\a^{n}}{n!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.\cosh\left(\a x\right)$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.\left\{ \begin{smallmatrix}\frac{\a^{n}}{n!} &  & n\in\bbn_{\text{even}}\\
+0 &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lambda x\in\bbr.\sinh\left(\a x\right)$
+\end_inset
+
+ generates 
+\begin_inset Formula $\lambda n\in\bbn.\left\{ \begin{smallmatrix}\frac{\a^{n}}{n!} &  & n\in\bbn_{\text{odd}}\\
+0 &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Rational function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p,q\in\bbr\left[x\right]$
+\end_inset
+
+ where 
+\begin_inset Formula $\exists a\in\bbr.q\left(a\right)\ne0$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{p}{q}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Partial fraction decomposition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\in\bbc_{n}\left[x\right]$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a_{1},\ldots\a_{n}\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $A_{1},\ldots A_{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\frac{P\left(x\right)}{\prod_{i=1}^{n}\left(x-\a_{i}\right)}=\sum_{i=1}^{n}\frac{A_{i}}{x-\a_{i}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Exponential generating function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\lambda n\in\bbn.a_{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{n=0}^{\infty}a_{n}\frac{x^{n}}{n!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Recurrence relation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then a function 
+\begin_inset Formula $f:\bbr^{n}\to\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Sequence generated by a recurrence relation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\bbr^{i}\to\bbr$
+\end_inset
+
+ be a recurrence relation, then a sequence 
+\begin_inset Formula $a$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $n\ge i$
+\end_inset
+
+ we have
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $a_{n}=f\left(a_{n-1},\ldots a_{n-i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Order of a recurrence relation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $i\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a recurrence relation, then the minimal 
+\begin_inset Formula $k\in\left[n\right]$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $g:\bbr^{k}\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\left(x_{1}\ldots x_{n}\right)=g\left(x_{1}\ldots x_{k}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $x\in\bbr^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Remark
+\series default
+\color inherit
+: From here on we assume that all recurrence relations 
+\begin_inset Formula $f:\bbr^{n}\to\bbr$
+\end_inset
+
+ are of order 
+\begin_inset Formula $n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Initial condition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f$
+\end_inset
+
+ be a recurrence relation of order 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $p\in\bbr^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Initial value problem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f$
+\end_inset
+
+ be a recurrence relation of order 
+\begin_inset Formula $i\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\bbr^{i}$
+\end_inset
+
+ be an initial condition, then a real sequence 
+\begin_inset Formula $a$
+\end_inset
+
+ such that 
+\begin_inset Formula $a_{n}=p_{n}$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\left[i\right]$
+\end_inset
+
+ and 
+\begin_inset Formula $a_{n}=f\left(a_{n-1},\ldots a_{n-i}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $n>i$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Fibonacci sequence)
+\series default
+\color inherit
+: 
+\begin_inset Formula $F_{0}=0$
+\end_inset
+
+ and 
+\begin_inset Formula $F_{1}=1$
+\end_inset
+
+ and 
+\begin_inset Formula $F_{n}=F_{n-1}+F_{n-2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Linear recurrence relation)
+\series default
+\color inherit
+: A recurrence relation 
+\begin_inset Formula $f:\bbr^{n}\to\bbr$
+\end_inset
+
+ such that there exist 
+\begin_inset Formula $\a_{1}\ldots\a_{n+1}\in\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\left(x\right)=\left(\sum_{i=1}^{n}\a_{i}x_{i}\right)+\a_{n+1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Homogeneous linear recurrence relation)
+\series default
+\color inherit
+: A recurrence relation 
+\begin_inset Formula $f:\bbr^{n}\to\bbr$
+\end_inset
+
+ such that there exist 
+\begin_inset Formula $\a_{1}\ldots\a_{n}\in\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\left(x\right)=\sum_{i=1}^{n}\a_{i}x_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Characteristic polynomial)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr^{n-1}\to\bbr$
+\end_inset
+
+ be a homogeneous recurrence relation where 
+\begin_inset Formula $f\left(x\right)=\sum_{i=1}^{n-1}\a_{i}x_{i}$
+\end_inset
+
+, then 
+\begin_inset Formula $p_{f}\left(x\right)=x^{n}-\sum_{i=0}^{n-1}\a_{i}x^{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (Existence and uniqueness of a solution to a homogeneous linear recurrence problem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr^{n-1}\to\bbr$
+\end_inset
+
+ be a homogeneous recurrence relation and let 
+\begin_inset Formula $p\in\bbr^{n-1}$
+\end_inset
+
+ be an initial condition, then there exists a unique solution to the initial value problem.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (Solution to the initial value problem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr^{i-1}\to\bbr$
+\end_inset
+
+ be a homogeneous linear recurrence relation and let 
+\begin_inset Formula $\left\{ \b_{1},\ldots,\b_{i}\right\} $
+\end_inset
+
+ be the roots of 
+\begin_inset Formula $p_{f}$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $A_{1}\ldots A_{i}\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $a_{n}=\sum_{j=1}^{i}A_{j}\b_{j}^{n}$
+\end_inset
+
+ is a solution to the initial value problem.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Remark
+\series default
+\color inherit
+: The theorem above applies only when 
+\begin_inset Formula $p_{f}$
+\end_inset
+
+ has 
+\begin_inset Formula $i$
+\end_inset
+
+ distinct roots.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (Generalization of the solution to the initial value problem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr^{i-1}\to\bbr$
+\end_inset
+
+ be a homogeneous linear recurrence relation, let 
+\begin_inset Formula $\left\{ \b_{1},\ldots,\b_{k}\right\} $
+\end_inset
+
+ be the roots of 
+\begin_inset Formula $p_{f}$
+\end_inset
+
+ and let 
+\begin_inset Formula $r:\left[k\right]\to\left[i\right]$
+\end_inset
+
+ where 
+\begin_inset Formula $r\left(j\right)$
+\end_inset
+
+ is the multiplicity of 
+\begin_inset Formula $\b_{j}$
+\end_inset
+
+ among the roots of 
+\begin_inset Formula $p_{f}$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $A_{1}\ldots A_{i}\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $a_{n}=\sum_{j=1}^{k}\sum_{\ell=0}^{r\left(j\right)-1}n^{\ell}A_{j}\b_{j}^{n}$
+\end_inset
+
+ is a solution to the initial value problem.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: The sequence 
+\begin_inset Formula $F_{n}=\frac{1}{\sqrt{5}}\left(\left(\frac{1+\sqrt{5}}{2}\right)^{n}-\left(\frac{1-\sqrt{5}}{2}\right)^{n}\right)$
+\end_inset
+
+ is a solution to the initial value problem of the Fibonacci sequence.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Golden ratio)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\phi=\lim_{n\to\infty}\frac{F_{n+1}}{F_{n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\phi=\frac{1+\sqrt{5}}{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S_{0},\ldots,S_{k}\subseteq\bbn$
+\end_inset
+
+, denote by 
+\begin_inset Formula $a_{n}$
+\end_inset
+
+ the number of solutions of 
+\begin_inset Formula $n=\sum_{i=0}^{k}x_{i}$
+\end_inset
+
+ for 
+\begin_inset Formula $x_{i}\in S_{i}$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\sum_{n=0}^{\infty}a_{n}x^{n}=\prod_{i=1}^{k}\left(\sum_{\ell=0}^{\infty}\mathds{1}_{S_{i}}\left(\ell\right)x^{\ell}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $p_{A}\left(n\right)=\left|\bigcup_{i=1}^{n}\left\{ a\in A^{i}\bmid\left(\sum_{j=1}^{i}a_{i}=n\right)\land\left(a\text{ is increasing}\right)\right\} \right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Number of partitions of a number)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $p\left(n\right)=p_{\bbn}\left(n\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Number of partitions of a number into distinct parts)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $p_{\text{dist}}\left(n\right)=\left|\bigcup_{i=1}^{n}\left\{ a\in\bbn^{i}\bmid\left(\sum_{j=1}^{i}a_{i}=n\right)\land\left(a\text{ is strictly increasing}\right)\right\} \right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Number of partitions of a number into odd parts)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $p_{\text{odd}}\left(n\right)=p_{\bbn_{\text{odd}}}\left(n\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem [Euler 1748]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $p_{\text{odd}}\left(n\right)=p_{\text{dist}}\left(n\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Directed graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ and let 
+\begin_inset Formula $E\subseteq V^{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<V,E\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Undirected graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ and let 
+\begin_inset Formula $E\subseteq\P V2$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<V,E\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Set of vertices/nodes)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<V,E\right>$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $V\left(G\right)=V$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Set of arcs/edges)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<V,E\right>$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $E\left(G\right)=E$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Loop)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a directed graph and let 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<v,v\right>\in E\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Simple graph)
+\series default
+\color inherit
+: A directed graph without loops.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Remark
+\series default
+\color inherit
+: In the course we discuss only undirected graphs unless stated otherwise.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Path graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<\left[n\right],\left\{ \left\{ k,k+1\right\} \mid k\in\left[n-1\right]\right\} \right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Cycle graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $C_{n}=\left<\left[n\right],\left\{ \left\{ k,k+1\right\} \mid k\in\left[n-1\right]\right\} \cup\left\{ \left\{ 0,n\right\} \right\} \right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (
+\begin_inset Formula $n$
+\end_inset
+
+-partite graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $V_{1}\ldots V_{n}$
+\end_inset
+
+ be disjoint sets, then a graph 
+\begin_inset Formula $\left<\biguplus_{i=1}^{n}V_{i},E\right>$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $e\in E$
+\end_inset
+
+ there exist distinct 
+\begin_inset Formula $i,j\in\left[n\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|e\cap V_{i}\right|=\left|e\cap V_{j}\right|=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Complete 
+\begin_inset Formula $n$
+\end_inset
+
+-partite graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $V_{1}\ldots V_{n}$
+\end_inset
+
+ be disjoint sets, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $K_{\left|V_{1}\right|,\ldots\left|V_{n}\right|}=\left<\biguplus_{i=1}^{n}V_{i},\bigcup_{i=1}^{n}\bigcup_{j=i+1}^{n}\left\{ \left\{ v,u\right\} \mid\left(v\in V_{i}\right)\land\left(u\in V_{j}\right)\right\} \right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $V_{1}\ldots V_{n}$
+\end_inset
+
+ be disjoint sets, then 
+\begin_inset Formula $K_{\left|V_{1}\right|,\ldots\left|V_{n}\right|}$
+\end_inset
+
+ is an 
+\begin_inset Formula $n$
+\end_inset
+
+-partite graph.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Complete graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $K_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Set of neighbors)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $N_{G}\left(v\right)=\left\{ u\in V\left(G\right)\mid\left\{ u,v\right\} \in E\left(G\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Degree)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\deg\left(v\right)=d_{G}\left(v\right)=\left|N\left(v\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Isolated vertex)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $d\left(v\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Leaf)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $d\left(v\right)=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $\forall v\in V\left(G\right).0\le d\left(v\right)\le\left|V\left(G\right)\right|-1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim (Handshaking lemma) [Euler 1736]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $2\left|E\left(G\right)\right|=\sum_{v\in V\left(G\right)}\left(d\left(v\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Subgraph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then a graph 
+\begin_inset Formula $T$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left(V\left(T\right)\subseteq V\left(G\right)\right)\land\left(E\left(T\right)\subseteq E\left(G\right)\cap\P{V\left(T\right)}2\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a subgraph of 
+\begin_inset Formula $G$
+\end_inset
+
+, then 
+\begin_inset Formula $T\lhd G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Induced subgraph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $U\subseteq V\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $G\left[U\right]=\left<U,\P U2\cap E\left(G\right)\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Complement graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $\overline{G}=\left<V\left(G\right),\P{V\left(G\right)}2\backslash E\left(G\right)\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Walk)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $v,u\in V\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $a\in V\left(G\right)^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $a_{1}=v$
+\end_inset
+
+ and 
+\begin_inset Formula $a_{n}=u$
+\end_inset
+
+ and 
+\begin_inset Formula $\forall i\in\left[n-1\right].\left\{ a_{i},a_{i+1}\right\} \in E\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Length of a walk)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $\sigma\in V\left(G\right)^{n}$
+\end_inset
+
+ be a walk, then 
+\begin_inset Formula $\ell\left(\sigma\right)=n-1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then a walk 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ such that for all distinct 
+\begin_inset Formula $i,j\in\left[\ell\left(\sigma\right)\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left\{ \sigma_{i},\sigma_{i+1}\right\} \ne\left\{ \sigma_{j},\sigma_{j+1}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Subpath)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $\left<a_{1},\ldots,a_{n}\right>$
+\end_inset
+
+ be a path, then 
+\begin_inset Formula $\left<a_{i},\ldots,a_{j}\right>$
+\end_inset
+
+ for 
+\begin_inset Formula $i,j\in\left[n\right]$
+\end_inset
+
+ where 
+\begin_inset Formula $i<j$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Cycle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+, then a path between 
+\begin_inset Formula $v$
+\end_inset
+
+ and 
+\begin_inset Formula $v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Simple path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then a path 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ such that every subpath of 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is not a cycle.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Simple cycle)
+\series default
+\color inherit
+: A cycle 
+\begin_inset Formula $\left<a_{1},\ldots,a_{n},a_{1}\right>$
+\end_inset
+
+ satisfying that 
+\begin_inset Formula $\left<a_{1},\ldots,a_{n}\right>$
+\end_inset
+
+ is a simple path.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $v_{1},v_{2}\in V\left(G\right)$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(There exists a simple path from 
+\begin_inset Formula $v_{1}$
+\end_inset
+
+ to 
+\begin_inset Formula $v_{2}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a walk from 
+\begin_inset Formula $v_{1}$
+\end_inset
+
+ to 
+\begin_inset Formula $v_{2}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(There exists a simple cycle from 
+\begin_inset Formula $v_{1}$
+\end_inset
+
+ to 
+\begin_inset Formula $v_{1}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a cycle from 
+\begin_inset Formula $v_{1}$
+\end_inset
+
+ to 
+\begin_inset Formula $v_{1}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an acyclic graph, then 
+\begin_inset Formula $\cn{E\left(G\right)}<\cn{V\left(G\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an acyclic graph, then there exist distinct 
+\begin_inset Formula $v,u\in V\left(G\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $v,u$
+\end_inset
+
+ are leaves.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Connectivity relation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $\underset{G}{\to}\subseteq V\left(G\right)^{2}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $u,v\in V\left(G\right)$
+\end_inset
+
+ we have (there exists a walk from 
+\begin_inset Formula $v$
+\end_inset
+
+ to 
+\begin_inset Formula $u$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $v\underset{G}{\to}u$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $\underset{G}{\to}$
+\end_inset
+
+ is an equivalence relation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Connected component)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $\left[v\right]_{\underset{G}{\to}}$
+\end_inset
+
+ for 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $K\in\nicefrac{V\left(G\right)}{\underset{G}{\to}}$
+\end_inset
+
+, then 
+\begin_inset Formula $\forall v\in K.d_{G\left[K\right]}\left(v\right)=d_{G}\left(v\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Connected graph)
+\series default
+\color inherit
+: A graph 
+\begin_inset Formula $G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|\nicefrac{V\left(G\right)}{\underset{G}{\to}}\right|=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $F\subseteq\P{V\left(G\right)}2$
+\end_inset
+
+, then 
+\begin_inset Formula $G+F=\left<V\left(G\right),E\left(G\right)\cup F\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $F\subseteq\P{V\left(G\right)}2$
+\end_inset
+
+, then 
+\begin_inset Formula $G-F=\left<V\left(G\right),E\left(G\right)\backslash F\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $v,u\in V\left(G\right)$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\left(v\underset{G}{\to}u\right)\implies\left(\left[v\right]_{\xrightarrow[G]{}}=\left[v\right]_{\xrightarrow[G+\left\{ \left\{ v,u\right\} \right\} ]{}}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\left(\neg\left(v\underset{G}{\to}u\right)\right)\implies\left(\left[v\right]_{\xrightarrow[G]{}}\uplus\left[u\right]_{\xrightarrow[G]{}}=\left[v\right]_{\xrightarrow[G+\left\{ \left\{ v,u\right\} \right\} ]{}}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $\left|\nicefrac{V\left(G\right)}{\xrightarrow[G]{}}\right|\ge\left|V\left(G\right)\right|-\left|E\left(G\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph such that 
+\begin_inset Formula $\cn{V\left(G\right)}-1>\cn{E\left(G\right)}$
+\end_inset
+
+, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is not connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a connected graph, then 
+\begin_inset Formula $\cn{E\left(G\right)}\ge\cn{V\left(G\right)}-1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an acyclic graph, then 
+\begin_inset Formula $\cn{E\left(G\right)}\le\cn{V\left(G\right)}-1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Tree)
+\series default
+\color inherit
+: A graph 
+\begin_inset Formula $T$
+\end_inset
+
+ where 
+\begin_inset Formula $T$
+\end_inset
+
+ is connected and acyclic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $K\in\nicefrac{V\left(G\right)}{\xrightarrow[G]{}}$
+\end_inset
+
+, then 
+\begin_inset Formula $K$
+\end_inset
+
+ is a tree.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a tree, then 
+\begin_inset Formula $\cn{E\left(T\right)}=\cn{V\left(T\right)}-1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Spanning tree)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then a tree 
+\begin_inset Formula $\left<V\left(G\right),F\right>$
+\end_inset
+
+ where 
+\begin_inset Formula $F\subseteq E\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Forest)
+\series default
+\color inherit
+: A graph 
+\begin_inset Formula $T$
+\end_inset
+
+ where 
+\begin_inset Formula $T$
+\end_inset
+
+ is acyclic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Minimally connected)
+\series default
+\color inherit
+: A graph 
+\begin_inset Formula $G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $e\in E\left(G\right)$
+\end_inset
+
+ we have that 
+\begin_inset Formula $G-\left\{ e\right\} $
+\end_inset
+
+ is not connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Maximal acyclic)
+\series default
+\color inherit
+: A graph 
+\begin_inset Formula $G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $v,u\in V\left(G\right)$
+\end_inset
+
+ we have that 
+\begin_inset Formula $G+\left\{ \left\{ v,u\right\} \right\} $
+\end_inset
+
+ has a cycle.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem (Characterization of trees)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G$
+\end_inset
+
+ is a tree.
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $G$
+\end_inset
+
+ is acyclic)
+\begin_inset Formula $\land$
+\end_inset
+
+(
+\begin_inset Formula $\cn{E\left(G\right)}=\cn{V\left(G\right)}-1$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $G$
+\end_inset
+
+ is connected)
+\begin_inset Formula $\land$
+\end_inset
+
+(
+\begin_inset Formula $\cn{E\left(G\right)}=\cn{V\left(G\right)}-1$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G$
+\end_inset
+
+ is minimally connected.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G$
+\end_inset
+
+ is maximal acyclic.
+\end_layout
+
+\begin_layout Itemize
+Between every two vertices in 
+\begin_inset Formula $G$
+\end_inset
+
+ there exists a unique path.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Planar graph)
+\series default
+\color inherit
+: A graph 
+\begin_inset Formula $G$
+\end_inset
+
+ where 
+\begin_inset Formula $G$
+\end_inset
+
+ has a diagram in which no two edges of the graph intersect.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $\Delta\left(G\right)=\max\left(d_{G}\left(v\right)\mid v\in V\left(G\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $\d\left(G\right)=\min\left(d_{G}\left(v\right)\mid v\in V\left(G\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Hamiltonian path/Hamilton path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then a simple path 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $v\in\sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Hamiltonian cycle/Hamilton cycle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then a simple cycle 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $v\in\sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem [Dirac 1952]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge3}$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph where 
+\begin_inset Formula $V\left(G\right)=\left[n\right]$
+\end_inset
+
+, then (there exists a Hamilton cycle in 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $\d\left(G\right)\ge\frac{n}{2}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $G+\left\{ v\right\} =\left<V\left(G\right)\cup\left\{ v\right\} ,E\left(G\right)\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $G-\left\{ v\right\} =\left<V\left(G\right)\backslash\left\{ v\right\} ,E\left(G\right)\backslash\left\{ \left\{ v,u\right\} \mid u\in V\left(G\right)\right\} \right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a tree and let 
+\begin_inset Formula $v\in V\left(T\right)$
+\end_inset
+
+ be a leaf, then 
+\begin_inset Formula $G-\left\{ v\right\} $
+\end_inset
+
+ is a tree.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Weighted graph)
+\series default
+\color inherit
+: A graph 
+\begin_inset Formula $G$
+\end_inset
+
+ and a function 
+\begin_inset Formula $f:E\left(G\right)\to\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem [Borchardt 1860, Cayley 1889]
+\series default
+\color inherit
+: The number of trees on 
+\begin_inset Formula $n$
+\end_inset
+
+ vertices is 
+\begin_inset Formula $n^{\left(n-2\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Euler path)
+\series default
+\color inherit
+: A path that passes through all the edges of the graph.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Euler path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then a path 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $e\in E\left(G\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $e\in\sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Euler cycle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then a cycle 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ where 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is an Euler path.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem [Euler 1736, Hierholzer 1873]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a connected graph, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $G$
+\end_inset
+
+ has an Euler cycle)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\forall v\in V\left(G\right).d\left(v\right)\in\bbn_{\text{even}}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $G$
+\end_inset
+
+ has an Euler path)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left|\left\{ v\in V\left(G\right)\mid d\left(v\right)\in\bbn_{\text{odd}}\right\} \right|\in\left\{ 0,2\right\} $
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Strong homomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,S$
+\end_inset
+
+ be graphs, then 
+\begin_inset Formula $f:V\left(G\right)\to V\left(S\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $v,u\in V\left(G\right)$
+\end_inset
+
+ we have
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(\left\{ v,e\right\} \in E\left(G\right)\right)\iff\left(\left\{ f\left(v\right),f\left(u\right)\right\} \in E\left(S\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Isomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,S$
+\end_inset
+
+ be graphs, then a strong homomorphism 
+\begin_inset Formula $f:V\left(G\right)\to V\left(S\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $f$
+\end_inset
+
+ is a bijection.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Isomorphic graphs)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,S$
+\end_inset
+
+ be graphs and let 
+\begin_inset Formula $f:V\left(G\right)\to V\left(S\right)$
+\end_inset
+
+ be an isomorphism, then 
+\begin_inset Formula $G\cong S$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,S$
+\end_inset
+
+ be graphs, let 
+\begin_inset Formula $f:V\left(G\right)\to V\left(S\right)$
+\end_inset
+
+ be an isomorphism, let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sigma\in V\left(G\right)^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(\sigma\right)=\left<f\left(\sigma_{1}\right),\ldots,f\left(\sigma_{n}\right)\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,S$
+\end_inset
+
+ be graphs and let 
+\begin_inset Formula $f:V\left(G\right)\to V\left(S\right)$
+\end_inset
+
+ be an isomorphism, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\cn{V\left(G\right)}=\cn{V\left(S\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\cn{E\left(G\right)}=\cn{E\left(S\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $d_{G}\left(v\right)=d_{S}\left(f\left(v\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sigma\in V\left(G\right)^{n}$
+\end_inset
+
+, then (
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is a walk in 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(\sigma\right)$
+\end_inset
+
+ is a walk in 
+\begin_inset Formula $S$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $G$
+\end_inset
+
+ is connected)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $S$
+\end_inset
+
+ is connected).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,S$
+\end_inset
+
+ be isomorphic graphs, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $G$
+\end_inset
+
+ is a tree)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $S$
+\end_inset
+
+ is a tree).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $G$
+\end_inset
+
+ is acyclic)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $S$
+\end_inset
+
+ is acyclic).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,S$
+\end_inset
+
+ be graphs, let 
+\begin_inset Formula $f:V\left(G\right)\to V\left(S\right)$
+\end_inset
+
+ be an isomorphism, let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sigma\in V\left(G\right)^{n}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is a path in 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(\sigma\right)$
+\end_inset
+
+ is a path in 
+\begin_inset Formula $S$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is a simple path in 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(\sigma\right)$
+\end_inset
+
+ is a simple path in 
+\begin_inset Formula $S$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is a cycle in 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(\sigma\right)$
+\end_inset
+
+ is a cycle in 
+\begin_inset Formula $S$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is a simple cycle in 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(\sigma\right)$
+\end_inset
+
+ is a simple cycle in 
+\begin_inset Formula $S$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is an Euler path in 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(\sigma\right)$
+\end_inset
+
+ is an Euler path in 
+\begin_inset Formula $S$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is an Euler cycle in 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(\sigma\right)$
+\end_inset
+
+ is an Euler cycle in 
+\begin_inset Formula $S$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is a Hamilton path in 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(\sigma\right)$
+\end_inset
+
+ is a Hamilton path in 
+\begin_inset Formula $S$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\sigma$
+\end_inset
+
+ is a Hamilton cycle in 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(\sigma\right)$
+\end_inset
+
+ is a Hamilton cycle in 
+\begin_inset Formula $S$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\text{Graph}\left(V\right)=\left\{ \left<V,E\right>\mid E\subseteq\P V2\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Unlabeled graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $K\in\nicefrac{\text{Graph}\left(V\right)}{\cong}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{2^{\binom{n}{2}}}{n!}\le\left|\nicefrac{\text{Graph}\left(\left[n\right]\right)}{\cong}\right|\le2^{\binom{n}{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Edge coloring)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then a function 
+\begin_inset Formula $f:E\left(G\right)\to A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Monochromatic subgraph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph and let 
+\begin_inset Formula $f$
+\end_inset
+
+ be a coloring, then 
+\begin_inset Formula $S\lhd G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall e_{1},e_{2}\in E\left(S\right).f\left(e_{1}\right)=f\left(e_{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Ramsey number)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $s,t\ge2$
+\end_inset
+
+, then 
+\begin_inset Formula $R\left(s,t\right)$
+\end_inset
+
+ is the minimal 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ such that for every edge coloring 
+\begin_inset Formula $f:E\left(K_{n}\right)\to\left\{ 0,1\right\} $
+\end_inset
+
+ we have that (there exists in 
+\begin_inset Formula $K_{n}$
+\end_inset
+
+ a monochromatic clique 
+\begin_inset Formula $K_{s}$
+\end_inset
+
+ of color 0)
+\begin_inset Formula $\lor$
+\end_inset
+
+(there exists in 
+\begin_inset Formula $K_{n}$
+\end_inset
+
+ a monochromatic clique 
+\begin_inset Formula $K_{t}$
+\end_inset
+
+ of color 1).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: 
+\begin_inset Formula $R\left(3,3\right)=6$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $s,t\ge2$
+\end_inset
+
+, then 
+\begin_inset Formula $R\left(s,t\right)=R\left(t,s\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem [Ramsey 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $s,t\ge2$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $R\left(s,t\right)=n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\kappa$
+\end_inset
+
+ be a cardinality and let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a set where 
+\begin_inset Formula $\left|V\right|=\kappa$
+\end_inset
+
+, then 
+\begin_inset Formula $K_{\kappa}=\left<V,\left\{ X\subseteq V\mid\left|X\right|=2\right\} \right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Weakly compact cardinal)
+\series default
+\color inherit
+: A cardinality 
+\begin_inset Formula $\kappa$
+\end_inset
+
+ such that for every edge coloring 
+\begin_inset Formula $f:E\left(K_{\kappa}\right)\to\left\{ 0,1\right\} $
+\end_inset
+
+ there exists in 
+\begin_inset Formula $K_{\kappa}$
+\end_inset
+
+ a monochromatic clique 
+\begin_inset Formula $K_{\kappa}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Infinite Ramsey theorem) [Ramsey 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in\P{\bbn}2\to\left\{ 0,1\right\} $
+\end_inset
+
+, then there exists a countable 
+\begin_inset Formula $H\subseteq\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $\cn{f\left[\P H2\right]}=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\aleph_{0}$
+\end_inset
+
+ is a weakly compact cardinal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem [Erdős-Rado 1956]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph where 
+\begin_inset Formula $\aleph<\left|V\left(G\right)\right|$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\P{V\left(G\right)}2\to\bbn$
+\end_inset
+
+, then there exists a monochromatic 
+\begin_inset Formula $B\subseteq A$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\aleph_{0}<\left|B\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: In 
+\begin_inset Formula $\text{ZFC}$
+\end_inset
+
+ the existence of weakly compact cardinals greater than 
+\begin_inset Formula $\aleph_{0}$
+\end_inset
+
+ can be neither proved nor refuted.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Vertex coloring)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $f:V\left(G\right)\to A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Proper vertex coloring)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then a vertex coloring 
+\begin_inset Formula $f:V\left(G\right)\to A$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $v,u\in V\left(G\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $\left\{ v,u\right\} \in E\left(G\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $f\left(v\right)\ne f\left(u\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ f:\left[n\right]\to\left[n\right]\mid f\text{ is a proper coloring}\right\} =n!$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (
+\begin_inset Formula $k$
+\end_inset
+
+-colorable graph)
+\series default
+\color inherit
+: A graph 
+\begin_inset Formula $G$
+\end_inset
+
+ such that there exists a proper coloring of 
+\begin_inset Formula $G$
+\end_inset
+
+ with 
+\begin_inset Formula $k$
+\end_inset
+
+ colors.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $G$
+\end_inset
+
+ is 
+\begin_inset Formula $1$
+\end_inset
+
+-colorable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $E\left(G\right)=\emptyset$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $G$
+\end_inset
+
+ is 
+\begin_inset Formula $2$
+\end_inset
+
+-colorable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $G$
+\end_inset
+
+ is a bipartite graph).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is a bipartite graph)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $G$
+\end_inset
+
+ has no cycles of odd length).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Chromatic number)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then 
+\begin_inset Formula $\chi\left(G\right)=\min\left\{ n\in\bbn\mid G\text{ is }n\text{-colorable}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph satisfying 
+\begin_inset Formula $E\left(G\right)\ne\emptyset$
+\end_inset
+
+, then 
+\begin_inset Formula $2\le\chi\left(G\right)\le\cn{V\left(G\right)}$
+\end_inset
+
+.
+\end_layout
+
+\end_body
+\end_document

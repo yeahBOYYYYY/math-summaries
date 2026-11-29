@@ -1,0 +1,7731 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{centernot}
+\usepackage{enumitem}
+\usepackage{chngcntr}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usepackage{wrapfig}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usepackage{xcolor}
+% \usepackage[cm]{fullpage}
+\usepackage{polynom}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+
+% it's here?
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+
+% tikz
+\usetikzlibrary{math}
+\usetikzlibrary{shadows,trees}
+\tikzset{edge from parent fork down, level distance=2cm, every node/.style= {rectangle,rounded corners, minimum height=8mm, very thick, align=center}}
+
+% enumarte
+\counterwithin*{section}{part}
+\setlist{nosep, noitemsep}
+\setlist[enumerate,1]{label = \arabic*., ref = \arabic*}
+\setlist[enumerate,2]{label = \alph*), ref = \theenumi.\emph{\alph*}}
+\setlist[enumerate,3]{label = .\roman*, ref = \theenumii.\roman*}
+\setlist[itemize,1]{label={\textbullet}}
+
+% colors
+\definecolor{blue}{RGB}{14,107,217}
+\definecolor{green}{RGB}{0,158,40}
+\definecolor{red}{RGB}{235,16,16}
+\definecolor{brown}{RGB}{164,66,0}
+\definecolor{orange}{RGB}{231,135,26}
+\definecolor{purple}{RGB}{94,53,177}
+\definecolor{keywordcolor}{RGB}{255,117,0}
+\definecolor{commentcolor}{RGB}{128,128,128}
+\definecolor{stringcolor}{RGB}{0,168,0}
+\definecolor{remarkcolor}{RGB}{150,145,91} % 255,225,88
+
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{gray}{#1}}
+\SetCommentSty{mycommfont}
+
+% hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+\newcommand\colorAutoref[1]{{\hypersetup{linkcolor=blue}\autoref{#1}}}  %% allows for calls to \autoref{} that have a different color from other links.
+
+% math font and implies arrow
+% \setmathfont{NewCMMath-Regular.otf}
+\let\RonMikhelmanLol\implies
+\renewcommand{\implies}{\negthickspace\RonMikhelmanLol\negthickspace}
+\let\RonMikhelmanLoll\iff
+\renewcommand{\iff}{\negthickspace\RonMikhelmanLoll\negthickspace}
+\let\RonMikhelmanLolll\impliedby
+\renewcommand{\impliedby}{\negthickspace\RonMikhelmanLolll\negthickspace}
+
+%for defnos
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{1pt}
+\def\columnseprulecolor{\color{black}}
+\AtBeginDocument{\newfontfamily\hebrewfont{David CLM}}
+\end_preamble
+\options no-math
+\use_default_options true
+\begin_modules
+algorithm2e
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 66
+PackageOptions algorithm2e vlined
+\end_local_layout
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "Times New Roman"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Discrete Math 1 lbl"
+\pdf_author "Ron Mikhelman"
+\pdf_subject "Math Summeries"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 2
+\use_package mathdots 2
+\use_package mathtools 2
+\use_package mhchem 2
+\use_package stackrel 2
+\use_package stmaryrd 2
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle empty
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand include
+filename "../../macros.lyx"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\renewcommand{\P}[2]{\mathcal{P}_{#2}\left(#1\right)}
+{\mathcal{P}_{#2}\left(#1\right)}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\f}{\text{False}}
+{\text{False}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\t}{\text{True}}
+{\text{True}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Formalization)
+\series default
+\color inherit
+: Conversion of a verbal proposition into the language of mathematical forms.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Atomic proposition)
+\series default
+\color inherit
+: A self-contained statement that can be true or false.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Disjunction/or connective)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be atomic propositions, then 
+\begin_inset Formula $A\lor B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Conjunction/and connective)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be atomic propositions, then 
+\begin_inset Formula $A\land B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Implication/entailment connective)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be atomic propositions, then 
+\begin_inset Formula $A\implies B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Negation connective)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an atomic proposition, then 
+\begin_inset Formula $\neg A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Proposition/statement)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ be atomic propositions, then a combination of 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ using connectives in a valid way.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Antecedent)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\implies B$
+\end_inset
+
+ be a proposition, then 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Consequent)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\implies B$
+\end_inset
+
+ be a proposition, then 
+\begin_inset Formula $B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Assignment)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ be atomic propositions, then a choice of the value 
+\begin_inset Formula $\t$
+\end_inset
+
+ or 
+\begin_inset Formula $\f$
+\end_inset
+
+ for each of them.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an atomic proposition and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then 
+\begin_inset Formula $v\left(A\right)=\t$
+\end_inset
+
+ if we determined that 
+\begin_inset Formula $A$
+\end_inset
+
+ receives the value true in the assignment 
+\begin_inset Formula $v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an atomic proposition and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then 
+\begin_inset Formula $v\left(A\right)=\f$
+\end_inset
+
+ if we determined that 
+\begin_inset Formula $A$
+\end_inset
+
+ receives the value false in the assignment 
+\begin_inset Formula $v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an atomic proposition and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then 
+\begin_inset Formula $\left(\left(v\left(A\right)=\t\right)\land\left(v\left(A\right)\ne\f\right)\right)\lor\left(\left(v\left(A\right)=\f\right)\land\left(v\left(A\right)\ne\t\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Truth table)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be atomic propositions, then a table summarizing all possible assignments.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim (Truth tables of connectives)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be atomic propositions, then
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "27text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $A$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\begin_inset Formula $B$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $A\lor B$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "27text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $A$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\begin_inset Formula $B$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $A\land B$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "27text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="40pt">
+<column alignment="center" valignment="top" width="40pt">
+<column alignment="center" valignment="top" width="40pt">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $A$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\begin_inset Formula $B$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $A\implies B$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "19text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $A$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\neg A$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\f$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\t$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ be atomic propositions, then there exist 
+\begin_inset Formula $2^{n}$
+\end_inset
+
+ assignments for them.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be propositions and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then 
+\begin_inset Formula $\left(v\left(A\right)=\f\right)\implies\left(v\left(A\implies B\right)=\t\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Equivalent propositions)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be propositions, we say that 
+\begin_inset Formula $A\equiv B$
+\end_inset
+
+ if for every assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ we have 
+\begin_inset Formula $v\left(A\right)=v\left(B\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be propositions, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(A\implies B\right)\equiv\left(\left(\neg A\right)\lor B\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(A\implies B\right)\equiv\left(\left(\neg B\right)\implies\left(\neg A\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\neg\left(\neg A\right)\right)\equiv A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Distributivity of conjunction over disjunction: 
+\begin_inset Formula $\left(A\land\left(B\lor C\right)\right)\equiv\left(\left(A\land B\right)\lor\left(A\land C\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Distributivity of disjunction over conjunction: 
+\begin_inset Formula $\left(A\lor\left(B\land C\right)\right)\equiv\left(\left(A\lor B\right)\land\left(A\lor C\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\neg\left(A\implies B\right)\right)\equiv\left(A\land\left(\neg B\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(A\land B\right)\equiv\left(B\land A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(A\lor B\right)\equiv\left(B\lor A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(A\land\left(B\land C\right)\right)\equiv\left(\left(A\land B\right)\land C\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(A\lor\left(B\lor C\right)\right)\equiv\left(\left(A\lor B\right)\lor C\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim (De Morgan's laws) [De Morgan 1847]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be propositions, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\neg\left(A\land B\right)\right)\equiv\left(\left(\neg A\right)\lor\left(\neg B\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\neg\left(A\lor B\right)\right)\equiv\left(\left(\neg A\right)\land\left(\neg B\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (If and only if, iff)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be propositions, then 
+\begin_inset Formula $\left(A\iff B\right)\equiv\left(\left(A\implies B\right)\land\left(B\implies A\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Tautology)
+\series default
+\color inherit
+: A proposition 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for every assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ we have that 
+\begin_inset Formula $v\left(A\right)=\t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Contradiction)
+\series default
+\color inherit
+: A proposition 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for every assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ we have that 
+\begin_inset Formula $v\left(A\right)=\f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a proposition, then (
+\begin_inset Formula $A$
+\end_inset
+
+ is a contradiction)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\neg A$
+\end_inset
+
+ is a tautology).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a proposition, then 
+\begin_inset Formula $P\implies P$
+\end_inset
+
+ is a tautology.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim (Law of excluded middle)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a proposition, then 
+\begin_inset Formula $P\lor\left(\neg P\right)$
+\end_inset
+
+ is a tautology.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Semantically entailed proposition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a_{1}\ldots\a_{n}$
+\end_inset
+
+ be propositions, then a proposition 
+\begin_inset Formula $\a$
+\end_inset
+
+ satisfying that for every assignment such that 
+\begin_inset Formula $v\left(\a_{1}\right)=\ldots=v\left(\a_{n}\right)=\t$
+\end_inset
+
+ we have that 
+\begin_inset Formula $v\left(\a\right)=\t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (
+\begin_inset Formula $n$
+\end_inset
+
+-place predicate)
+\series default
+\color inherit
+: A proposition in 
+\begin_inset Formula $n$
+\end_inset
+
+ variables.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Existential quantifier)
+\series default
+\color inherit
+: There exists an object that satisfies the predicate.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: The existential quantifier is denoted 
+\begin_inset Formula $\exists$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Universal quantifier)
+\series default
+\color inherit
+: For every object we have the predicate.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: The universal quantifier is denoted 
+\begin_inset Formula $\forall$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Quantified formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p$
+\end_inset
+
+ be a one-place predicate, then 
+\begin_inset Formula $\forall x.p\left(x\right)$
+\end_inset
+
+ or 
+\begin_inset Formula $\exists x.p\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ be formulas and atomic statements, then a combination of 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ using connectives and quantifiers in a valid way.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Domain of quantification/universe of discourse)
+\series default
+\color inherit
+: The set of objects that serve as the source for substitutions of variables.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Interpretation of a predicate)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p$
+\end_inset
+
+ be a formula and let 
+\begin_inset Formula $D$
+\end_inset
+
+ be a universe of discourse, then an assignment from 
+\begin_inset Formula $D$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p$
+\end_inset
+
+ be a formula and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment from a universe of discourse 
+\begin_inset Formula $D$
+\end_inset
+
+, if for all 
+\begin_inset Formula $a$
+\end_inset
+
+ in 
+\begin_inset Formula $D$
+\end_inset
+
+ we have 
+\begin_inset Formula $p\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $D\models\forall x.p\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p$
+\end_inset
+
+ be a formula and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment from a universe of discourse 
+\begin_inset Formula $D$
+\end_inset
+
+, if there exists 
+\begin_inset Formula $a$
+\end_inset
+
+ in 
+\begin_inset Formula $D$
+\end_inset
+
+ such that 
+\begin_inset Formula $p\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $D\models\exists x.p\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Equivalent formulas)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p,q$
+\end_inset
+
+ be formulas such that for every domain of quantification 
+\begin_inset Formula $D$
+\end_inset
+
+ we have 
+\begin_inset Formula $D\models\left(p\iff q\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p,q$
+\end_inset
+
+ be equivalent formulas, then 
+\begin_inset Formula $p\equiv q$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p,q,\varphi,\psi$
+\end_inset
+
+ be formulas, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\neg\left(\exists x.p\left(x\right)\right)\right)\equiv\left(\forall x.\left(\neg p\left(x\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\neg\left(\forall x.p\left(x\right)\right)\right)\equiv\left(\exists x.\left(\neg p\left(x\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\forall x.\forall y.\varphi\left(x,y\right)\right)\equiv\left(\forall y.\forall x.\varphi\left(x,y\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\exists x.\exists y.\varphi\left(x,y\right)\equiv\exists y.\exists x.\varphi\left(x,y\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall x.\left(\varphi\left(x\right)\land\psi\left(x\right)\right)\equiv\left(\forall x.\varphi\left(x\right)\right)\land\left(\forall y.\psi\left(y\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\exists x.\left(\varphi\left(x\right)\lor\psi\left(x\right)\right)\equiv\left(\exists x.\varphi\left(x\right)\right)\lor\left(\exists y.\psi\left(y\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Proof of an existence statement)
+\series default
+\color inherit
+: For 
+\begin_inset Formula $\exists x.P\left(x\right)$
+\end_inset
+
+ we present 
+\begin_inset Formula $x$
+\end_inset
+
+ such that we have 
+\begin_inset Formula $P\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Proof of a universal statement)
+\series default
+\color inherit
+: For 
+\begin_inset Formula $\forall x.P\left(x\right)$
+\end_inset
+
+ we present it for a general 
+\begin_inset Formula $x$
+\end_inset
+
+ in the domain of quantification.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Unique existence)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then 
+\begin_inset Formula $\left(\exists!x.\varphi\left(x\right)\right)\equiv\left(\left(\exists x.\varphi\left(x\right)\right)\land\left(\forall x.\forall y.\left(\left(\varphi\left(x\right)\land\varphi\left(y\right)\right)\implies\left(x=y\right)\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Iota notation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula such that 
+\begin_inset Formula $\exists!x.\phi\left(x\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\phi\left(\iota x.\phi\left(x\right)\right)$
+\end_inset
+
+ is true.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark
+\series default
+\color inherit
+: We work over the axiom system 
+\begin_inset Formula $\mathrm{ZFC}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Set)
+\series default
+\color inherit
+: A collection of elements without regard to order and without repetitions.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Membership)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ if 
+\begin_inset Formula $a$
+\end_inset
+
+ is in 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $a$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(a\notin A\right)\iff\left(\neg\left(a\in A\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Set notation)
+\series default
+\color inherit
+:
+\end_layout
+
+\begin_layout Itemize
+List of elements: 
+\begin_inset Formula $\left\{ a_{1},\ldots,a_{n}\right\} $
+\end_inset
+
+ where 
+\begin_inset Formula $\left(a\in\left\{ a_{1},\ldots,a_{n}\right\} \right)\iff\left(\left(a=a_{1}\right)\lor\ldots\lor\left(a=a_{n}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Principle of separation: 
+\begin_inset Formula $\left\{ x\in A\mid\phi\left(x\right)\right\} $
+\end_inset
+
+ where 
+\begin_inset Formula $\left(a\in\left\{ x\in A\mid\phi\left(x\right)\right\} \right)\iff\left(\left(a\in A\right)\land\phi\left(a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Principle of replacement: 
+\begin_inset Formula $\left\{ f\left(x\right)\mid x\in A\right\} $
+\end_inset
+
+ where 
+\begin_inset Formula $\left(a\in\left\{ f\left(x\right)\mid x\in A\right\} \right)\iff\left(\exists x\in A.f\left(x\right)=a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Empty set)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\emptyset=\left\{ \right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Natural numbers)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbn=\left\{ 0,1,2,3,\ldots\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Positive integers)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbn_{+}=\left\{ x\in\bbn\mid x>0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Prime numbers)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbp=\left\{ p\in\bbn_{+}\mid\forall n\in\bbn_{+}.\left(\left(1<n<p\right)\implies n\nmid p\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Integers)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbz=\left\{ \ldots,-2,-1,0,1,2,\ldots\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Rational numbers)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbq=\left\{ \frac{m}{n}\mid m\in\bbz\land n\in\bbn_{+}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Real numbers)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr=$
+\end_inset
+
+\begin_inset Quotes eld
+\end_inset
+
+all the real numbers
+\begin_inset Quotes erd
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Positive real numbers)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{+}=\left\{ x\in\bbr\mid x>0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Complex numbers)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbc=\left\{ a+ib\mid\left(a\in\bbr\right)\land\left(b\in\bbr\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Segment/interval)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $a\le b$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(a,b\right)=\left\{ x\in\bbr\mid a<x<b\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(a,b\right]=\left\{ x\in\bbr\mid a<x\le b\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left[a,b\right)=\left\{ x\in\bbr\mid a\le x<b\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left[a,b\right]=\left\{ x\in\bbr\mid a\le x\le b\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Inclusion)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\left(A\subseteq B\right)\iff\left(\forall x\left(\left(x\in A\right)\implies\left(x\in B\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\emptyset\subseteq A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\left(A\nsubseteq B\right)\iff\left(\neg\left(A\subseteq B\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Proper inclusion)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\left(A\subset B\right)\iff\left(\left(A\subseteq B\right)\land\left(B\nsubseteq A\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B,C$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\left(\left(A\subseteq B\right)\land\left(B\subseteq C\right)\right)\implies\left(A\subseteq C\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Equality/principle of extensionality)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\left(A=B\right)\iff\left(\forall x\left(\left(x\in A\right)\iff\left(x\in B\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\left(A=B\right)\iff\left(\left(A\subseteq B\right)\land\left(B\subseteq A\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim (Uniqueness of the empty set)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\forall X\left(\forall y.y\notin X\implies X=\emptyset\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Intersection)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $A\cap B=\left\{ x\in A\mid x\in B\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Union)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $A\cup B=\left\{ x\mid x\in A\lor x\in B\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Difference)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $A\backslash B=\left\{ x\in A\mid x\notin B\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Complement)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula ${\cal U}$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A\subseteq{\cal U}$
+\end_inset
+
+, then 
+\begin_inset Formula $A^{{\cal C}}=\left\{ x\in{\cal U}\mid x\notin A\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Symmetric difference)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $A\triangle B=\left(A\backslash B\right)\cup\left(B\backslash A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B,C$
+\end_inset
+
+ be sets, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A\cap\left(B\cap C\right)=\left(A\cap B\right)\cap C$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A\cup\left(B\cup C\right)=\left(A\cup B\right)\cup C$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A\cap\left(B\cup C\right)=\left(A\cap B\right)\cup\left(A\cap C\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A\cup\left(B\cap C\right)=\left(A\cup B\right)\cap\left(A\cup C\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A\cup B=B\cup A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A\cap B=B\cap A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+De Morgan's law for unions: 
+\begin_inset Formula $\left(A\cup B\right)^{{\cal C}}=A^{{\cal C}}\cap B^{{\cal C}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+De Morgan's law for intersections: 
+\begin_inset Formula $\left(A\cap B\right)^{{\cal C}}=A^{{\cal C}}\cup B^{{\cal C}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem (Principle of mathematical induction)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\left(x\right)$
+\end_inset
+
+ be a predicate, then 
+\begin_inset Formula $\left(P\left(0\right)\land\left(\forall n\in\bbn.P\left(n\right)\implies P\left(n+1\right)\right)\right)\implies\left(\forall n\in\bbn.P\left(n\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Cardinality)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\left|A\right|$
+\end_inset
+
+ is the number of elements in 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Power set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\P A{}=\left\{ B\mid B\subseteq A\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a finite set, then 
+\begin_inset Formula $\left|\P A{}\right|=2^{\left|A\right|}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\left(A\subseteq B\right)\iff\left(\P A{}\subseteq\P B{}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Generalized intersection)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A_{i}$
+\end_inset
+
+ be a set for all 
+\begin_inset Formula $i\in I$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcap_{i\in I}A_{i}=\left\{ x\mid\forall i\in I.x\in A_{i}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Generalized union)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A_{i}$
+\end_inset
+
+ be a set for all 
+\begin_inset Formula $i\in I$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcup_{i\in I}A_{i}=\left\{ x\mid\exists i\in I.x\in A_{i}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A_{i}$
+\end_inset
+
+ be a set for all 
+\begin_inset Formula $i\in I$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcap\left\{ A_{i}\mid i\in I\right\} =\bigcap_{i\in I}A_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A_{i}$
+\end_inset
+
+ be a set for all 
+\begin_inset Formula $i\in I$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcup\left\{ A_{i}\mid i\in I\right\} =\bigcup_{i\in I}A_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{i}$
+\end_inset
+
+ be a set for all 
+\begin_inset Formula $i\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcap_{i=0}^{\infty}A_{i}=\bigcap_{i\in\bbn}A_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{i}$
+\end_inset
+
+ be a set for all 
+\begin_inset Formula $i\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcup_{i=0}^{\infty}A_{i}=\bigcup_{i\in\bbn}A_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Floor)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\floor x=\max\left(n\in\bbz\mid n\le x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Ceiling)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\ceil x=\min\left(n\in\bbz\mid x\le n\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: There exists a statement 
+\begin_inset Formula $\phi\left(x\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left\{ x\mid\phi\left(x\right)\right\} $
+\end_inset
+
+ is not a set.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim (Russell's paradox) [Russell 1903]
+\series default
+\color inherit
+: The set 
+\begin_inset Formula $\left\{ x\mid x\notin x\right\} $
+\end_inset
+
+ is not defined.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: The set of all sets is not defined.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Ordered pair)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x,y$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<x,y\right>=\left\{ \left\{ x\right\} ,\left\{ x,y\right\} \right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b,c,d$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\left<a,b\right>=\left<c,d\right>\right)\iff\left(\left(a=c\right)\land\left(b=d\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Cartesian product)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $A\times B=\left\{ \left<a,b\right>\mid a\in A\land b\in B\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $A^{1}=A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Cartesian power)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then 
+\begin_inset Formula $A^{n}=A^{n-1}\times A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B,C$
+\end_inset
+
+ be sets, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A\times\left(B\cup C\right)=\left(A\times B\right)\cup\left(A\times C\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A\times\left(B\cap C\right)=\left(A\times B\right)\cap\left(A\times C\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Disjoint union)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets such that 
+\begin_inset Formula $A\cap B=\emptyset$
+\end_inset
+
+, then 
+\begin_inset Formula $A\uplus B=A\cup B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n}$
+\end_inset
+
+ be finite sets, then 
+\begin_inset Formula $\left|A_{1}\times\ldots\times A_{n}\right|=\left|A_{1}\right|\cdot\ldots\cdot\left|A_{n}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Real coordinate space)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbr^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Relation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition
+\series default
+\color inherit
+:
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $<_{\bbn}=\left\{ \left<n,m\right>\in\bbn^{2}\mid\exists k\in\bbn_{+}.n+k=m\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\le_{\bbn}=\left\{ \left<n,m\right>\in\bbn^{2}\mid\exists k\in\bbn.n+k=m\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\id_{A}=\left\{ \left<n,n\right>\mid\in A\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, let 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ and let 
+\begin_inset Formula $b\in B$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(aRb\right)\iff\left(\left<a,b\right>\in R\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Domain)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+, then 
+\begin_inset Formula $\dom\left(R\right)=\left\{ a\in A\mid\exists b\in B.aRb\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Image)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+, then 
+\begin_inset Formula $\im\left(R\right)=\left\{ b\in B\mid\exists a\in A.aRb\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Inverse relation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+, then 
+\begin_inset Formula $R^{-1}=\left\{ \left<b,a\right>\mid aRb\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(R^{-1}\right)^{-1}=R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+, then 
+\begin_inset Formula $\dom\left(R^{-1}\right)=\im\left(R\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Composition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+ and let 
+\begin_inset Formula $S\subseteq B\times C$
+\end_inset
+
+, then 
+\begin_inset Formula $S\circ R=\left\{ \left<a,c\right>\in A\times C\mid\exists b\in B.aRb\land bSc\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+ and let 
+\begin_inset Formula $S\subseteq C\times A$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(R\circ S\right)^{-1}=S^{-1}\circ R^{-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+, then 
+\begin_inset Formula $R=R\circ\id_{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+, then 
+\begin_inset Formula $R=\id_{B}\circ R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Reflexive relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a\in A.aRa$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Symmetric relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a,b\in A.aRb\implies bRa$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Transitive relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a,b,c\in A.aRb\land bRc\implies aRc$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Equivalence relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ where 
+\begin_inset Formula $R$
+\end_inset
+
+ is reflexive, symmetric and transitive.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Divisor)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,m\in\bbz$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(n|m\right)\iff\left(\exists k\in\bbz.kn=m\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem (Division with remainder)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbz$
+\end_inset
+
+ and let 
+\begin_inset Formula $m\in\bbz\backslash\left\{ 0\right\} $
+\end_inset
+
+, then there exists a unique 
+\begin_inset Formula $r\in\left\{ 0,\ldots,\left|m\right|-1\right\} $
+\end_inset
+
+ and there exists a unique 
+\begin_inset Formula $q\in\bbz$
+\end_inset
+
+ such that 
+\begin_inset Formula $n=m\cdot q+r$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $R$
+\end_inset
+
+ is reflexive)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\id_{A}\subseteq R$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $R$
+\end_inset
+
+ is symmetric)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $R^{-1}=R$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $R$
+\end_inset
+
+ is transitive)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $R\circ R\subseteq R$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Equivalence class)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be an equivalence relation and let 
+\begin_inset Formula $x\in A$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[x\right]_{R}=\left\{ y\in A\mid xRy\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Quotient set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be an equivalence relation, then 
+\begin_inset Formula $\nicefrac{A}{R}=\left\{ \left[x\right]_{R}\mid x\in A\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be an equivalence relation and let 
+\begin_inset Formula $a,b\in A$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\left[a\right]_{R}\cap\left[b\right]_{R}\ne\emptyset\right)\implies\left[a\right]_{R}=\left[b\right]_{R}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(aRb\right)\iff\left(b\in\left[a\right]_{R}\right)\iff\left(\left[a\right]_{R}=\left[b\right]_{R}\right)\iff\left(a\in\left[b\right]_{R}\right)\iff\left(bRa\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\neg\left(aRb\right)\right)\iff\left(\left[a\right]_{R}\cap\left[b\right]_{R}=\emptyset\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (System of representatives)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be an equivalence relation, then 
+\begin_inset Formula $C\subseteq A$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left(\forall a,b\in C.\left(a\ne b\right)\implies\left(\left[a\right]\cap\left[b\right]=\emptyset\right)\right)\land\left(\forall a\in A.\exists b\in C.aRb\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Partition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\Pi\subseteq\P A{}\backslash\left\{ \emptyset\right\} $
+\end_inset
+
+ such that 
+\begin_inset Formula $\left(\biguplus\Pi=A\right)\land\left(\forall X,Y\in\Pi.\left(\left(X\ne Y\right)\implies\left(X\cap Y=\emptyset\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $k\in\bbn_{+}$
+\end_inset
+
+, let 
+\begin_inset Formula $\left<a_{1},\ldots,a_{k}\right>\in A^{k}$
+\end_inset
+
+ and let 
+\begin_inset Formula $i\in\left\{ 1,\ldots,k\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\left<a_{1},\ldots,a_{k}\right>\right)_{i}=a_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbn^{1}$
+\end_inset
+
+, then 
+\begin_inset Formula $\prod_{i=1}^{1}a_{i}=a_{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $k\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbn^{k}$
+\end_inset
+
+, then 
+\begin_inset Formula $\prod_{i=1}^{k}a_{i}=\left(\prod_{i=1}^{k-1}a_{i}\right)\cdot a_{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (Fundamental theorem of arithmetic) [Gauss 1801]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+, then there exists a unique 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+ and there exists a unique 
+\begin_inset Formula $a\in\bbp^{k}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\prod_{i=1}^{k}a_{i}=t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem [Euclid 3?? BC]
+\series default
+\color inherit
+: For all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|\bbp\right|\ge n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim (Partition induced by a relation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be an equivalence relation, then 
+\begin_inset Formula $\nicefrac{A}{R}$
+\end_inset
+
+ is a partition of 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Relation induced by a partition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\Pi$
+\end_inset
+
+ be a partition of 
+\begin_inset Formula $A$
+\end_inset
+
+, then 
+\begin_inset Formula $R_{\Pi}=\biguplus_{X\in\Pi}X^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\Pi$
+\end_inset
+
+ be a partition of 
+\begin_inset Formula $A$
+\end_inset
+
+, then 
+\begin_inset Formula $R_{\Pi}$
+\end_inset
+
+ is an equivalence relation over 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $S\subseteq A^{2}$
+\end_inset
+
+ be an equivalence relation, then 
+\begin_inset Formula $R_{\left(\nicefrac{A}{S}\right)}=S$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\Pi$
+\end_inset
+
+ be a partition of 
+\begin_inset Formula $A$
+\end_inset
+
+, then 
+\begin_inset Formula $\nicefrac{A}{R_{\Pi}}=\Pi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Left-total relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a\in A.\exists b\in B.aRb$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Partial function/single-valued relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a\in A.\forall b_{1},b_{2}\in B.\left(\left(\left(aRb_{1}\right)\land\left(aRb_{2}\right)\right)\implies\left(b_{1}=b_{2}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\subseteq A\times B$
+\end_inset
+
+ be a single-valued relation, let 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ and let 
+\begin_inset Formula $b\in B$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f\left(a\right)=b\right)\iff\left(afb\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Function)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A\times B$
+\end_inset
+
+ where 
+\begin_inset Formula $R$
+\end_inset
+
+ is single-valued and left-total.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $A\to B=\left\{ f\in\P{A\times B}{}\mid f\text{ is a function}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $A^{B}=A\to B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $^{B}A=A^{B}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be finite sets, then 
+\begin_inset Formula $\left|A^{B}\right|=\left|A\right|^{\left|B\right|}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets and let 
+\begin_inset Formula $f\subseteq A\times B$
+\end_inset
+
+ be a relation, then 
+\begin_inset Formula $\left(f:A\to B\right)\iff\left(f\in A\to B\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Lambda notation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets and let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\lambda x\in A.f\left(x\right)\right)=\left\{ \left<x,f\left(x\right)\right>\mid x\in A\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $a\in A$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\lambda x\in A.f\left(x\right)\right)\left(a\right)=f\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Equality of functions)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f,g$
+\end_inset
+
+ be functions, then 
+\begin_inset Formula $\left(f=g\right)\iff\left(\left(\dom\left(f\right)=\dom\left(g\right)\right)\land\left(\forall x\in\dom\left(f\right).f\left(x\right)=g\left(x\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Image)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ and let 
+\begin_inset Formula $b\in B$
+\end_inset
+
+ where 
+\begin_inset Formula $f\left(a\right)=b$
+\end_inset
+
+, then 
+\begin_inset Formula $b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Preimage)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ and let 
+\begin_inset Formula $b\in B$
+\end_inset
+
+ where 
+\begin_inset Formula $f\left(a\right)=b$
+\end_inset
+
+, then 
+\begin_inset Formula $a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Image of a set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ and let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left[X\right]=\left\{ f\left(a\right)\mid a\in X\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Preimage of a set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ and let 
+\begin_inset Formula $Y\subseteq B$
+\end_inset
+
+, then 
+\begin_inset Formula $f^{-1}\left[Y\right]=\left\{ a\in A\mid f\left(a\right)\in Y\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Codomain)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets and let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+, then 
+\begin_inset Formula $\range\left(f\right)=B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $f\left(a,b\right)=f\left(\left<a,b\right>\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (
+\begin_inset Formula $\text{curry}$
+\end_inset
+
+ function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B,C$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\text{curry}:C^{A\times B}\to\left(C^{B}\right)^{A}$
+\end_inset
+
+ where 
+\begin_inset Formula $\text{curry}=\lambda f\in C^{A\times B}.\lambda a\in A.\lambda b\in B.f\left(\left<a,b\right>\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Restriction)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ and let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $f_{\upharpoonright_{X}}:X\to B$
+\end_inset
+
+ where 
+\begin_inset Formula $f_{\upharpoonright_{X}}=\lambda x\in X.f\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in A\to B$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in B\to C$
+\end_inset
+
+, then 
+\begin_inset Formula $\forall a\in A.\left(g\circ f\right)\left(a\right)=g\left(f\left(a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in A\to B$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in B\to C$
+\end_inset
+
+, then 
+\begin_inset Formula $g\circ f:A\to C$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $h:A\to B$
+\end_inset
+
+, let 
+\begin_inset Formula $g:B\to C$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:C\to D$
+\end_inset
+
+, then 
+\begin_inset Formula $f\circ\left(g\circ h\right)=\left(f\circ g\right)\circ h$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Injective function)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a_{1},a_{2}.\left(f\left(a_{1}\right)=f\left(a_{2}\right)\right)\implies\left(a_{1}=a_{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (
+\begin_inset Formula $n$
+\end_inset
+
+-to-one function)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall b\in B.\left|f^{-1}\left[\left\{ b\right\} \right]\right|=n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Surjective function)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall b\in B.\exists a\in A.f\left(a\right)=b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is injective)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f^{-1}$
+\end_inset
+
+ is single-valued).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is surjective)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f^{-1}$
+\end_inset
+
+ is left-total).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is injective and surjective)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f^{-1}:B\to A$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Invertibility)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Left invertible: 
+\begin_inset Formula $\exists g\in B\to A.g\circ f=\id_{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Right invertible: 
+\begin_inset Formula $\exists g\in B\to A.f\circ g=\id_{B}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Bijection/invertible: 
+\begin_inset Formula $f$
+\end_inset
+
+ is right invertible and left invertible.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\ne\emptyset$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is injective)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is left invertible).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is surjective)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is right invertible). 
+\begin_inset Note Greyedout
+status open
+
+\begin_layout Plain Layout
+requires the axiom of choice
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\ne\emptyset$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is injective and surjective)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is invertible).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\ne\emptyset$
+\end_inset
+
+, let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ and let 
+\begin_inset Formula $g,h:B\to A$
+\end_inset
+
+ such that 
+\begin_inset Formula $g\circ f=\id_{A}$
+\end_inset
+
+ and 
+\begin_inset Formula $h\circ f=\id_{A}$
+\end_inset
+
+ and 
+\begin_inset Formula $f\circ g=\id_{B}$
+\end_inset
+
+ and 
+\begin_inset Formula $f\circ h=\id_{B}$
+\end_inset
+
+, then 
+\begin_inset Formula $g=h$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Function defined by cases)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B,C$
+\end_inset
+
+ be sets, let 
+\begin_inset Formula $q$
+\end_inset
+
+ be a predicate, let 
+\begin_inset Formula $f:A\to C$
+\end_inset
+
+ and let 
+\begin_inset Formula $g:B\to C$
+\end_inset
+
+, then 
+\begin_inset Formula $h:A\cup B\to C$
+\end_inset
+
+ such that
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $x\in A\cup B$
+\end_inset
+
+ if 
+\begin_inset Formula $q\left(x\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $x\in A$
+\end_inset
+
+ and 
+\begin_inset Formula $h\left(x\right)=f\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $x\in A\cup B$
+\end_inset
+
+ if 
+\begin_inset Formula $\neg q\left(x\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $x\in B$
+\end_inset
+
+ and 
+\begin_inset Formula $h\left(x\right)=g\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B,C$
+\end_inset
+
+ be sets, let 
+\begin_inset Formula $q$
+\end_inset
+
+ be a predicate, let 
+\begin_inset Formula $f:A\to C$
+\end_inset
+
+, let 
+\begin_inset Formula $g:B\to C$
+\end_inset
+
+ and let 
+\begin_inset Formula $h_{1},h_{2}:A\cup B\to C$
+\end_inset
+
+ be functions defined by cases, then 
+\begin_inset Formula $h_{1}=h_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B,C$
+\end_inset
+
+ be sets, let 
+\begin_inset Formula $q$
+\end_inset
+
+ be a predicate, let 
+\begin_inset Formula $f:A\to C$
+\end_inset
+
+ and let 
+\begin_inset Formula $g:B\to C$
+\end_inset
+
+, then 
+\begin_inset Formula $\lambda x\in A\cup B.\left\{ \begin{smallmatrix}f\left(x\right) &  & q\left(x\right)\\
+g\left(x\right) &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+ is a function defined by cases.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Function defined by cases)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n},C$
+\end_inset
+
+ be sets, let 
+\begin_inset Formula $q_{1}\ldots q_{n-1}$
+\end_inset
+
+ be predicates and let 
+\begin_inset Formula $f_{1}\ldots f_{n}$
+\end_inset
+
+ be functions where 
+\begin_inset Formula $f_{i}:A_{i}\to C$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left\{ 1,\ldots,n\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $h:\bigcup_{i=1}^{n}A_{i}\to C$
+\end_inset
+
+ such that
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $x\in\bigcup_{i=1}^{n}A_{i}$
+\end_inset
+
+ if 
+\begin_inset Formula $q_{i}\left(x\right)\land\left(\forall j\in\left\{ 1,\ldots,i-1\right\} .\left(\neg q_{j}\left(x\right)\right)\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $x\in A_{i}$
+\end_inset
+
+ and 
+\begin_inset Formula $h\left(x\right)=f_{i}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $x\in\bigcup_{i=1}^{n}A_{i}$
+\end_inset
+
+ if 
+\begin_inset Formula $\forall j\in\left\{ 1,\ldots,n-1\right\} .\left(\neg q_{j}\left(x\right)\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $x\in A_{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $h\left(x\right)=f_{n}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n},C$
+\end_inset
+
+ be sets, let 
+\begin_inset Formula $q_{1}\ldots q_{n-1}$
+\end_inset
+
+ be predicates, let 
+\begin_inset Formula $f_{1}\ldots f_{n}$
+\end_inset
+
+ be functions where 
+\begin_inset Formula $f_{i}:A_{i}\to C$
+\end_inset
+
+ for all
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $i\in\left\{ 1,\ldots,n\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $h_{1},h_{2}:\bigcup_{i=1}^{n}A_{i}\to C$
+\end_inset
+
+ be functions defined by cases, then 
+\begin_inset Formula $h_{1}=h_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{n},C$
+\end_inset
+
+ be sets, let 
+\begin_inset Formula $q_{1}\ldots q_{n-1}$
+\end_inset
+
+ be predicates and let 
+\begin_inset Formula $f_{1}\ldots f_{n}$
+\end_inset
+
+ be functions where 
+\begin_inset Formula $f_{i}:A_{i}\to C$
+\end_inset
+
+ for all
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $i\in\left\{ 1,\ldots,n\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\lambda x\in \bigcup_{i=1}^{n}A_{i}.\left\{ \begin{smallmatrix}f_{1}\left(x\right) &  & q_{1}\left(x\right)\\
+\vdots &  & \vdots\\
+f_{n-1}\left(x\right) &  & q_{n-1}\left(x\right)\\
+f_{n}\left(x\right) &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+ is a function defined by cases.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\left|A\right|=\left|B\right|$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists an invertible 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\left|A\right|\le\left|B\right|$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists an injective 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+Notation: let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\left|A\right|\ne\left|B\right|\right)\iff\left(\neg\left(\left|A\right|=\left|B\right|\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\left|A\right|<\left|B\right|\right)\iff\left(\left(\left|A\right|\le\left|B\right|\right)\land\left(\left|A\right|\ne\left|B\right|\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\left|A\right|=\left|A\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets such that 
+\begin_inset Formula $A\subseteq B$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|A\right|\le\left|B\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\left(\left|A\right|=\left|B\right|\right)\iff\left(\left|B\right|=\left|A\right|\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B,C$
+\end_inset
+
+ be sets such that 
+\begin_inset Formula $\left|A\right|\le\left|B\right|$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|B\right|\le\left|C\right|$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|A\right|\le\left|C\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets where 
+\begin_inset Formula $A\ne\emptyset$
+\end_inset
+
+, then (
+\begin_inset Formula $\left|A\right|\le\left|B\right|$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a surjective 
+\begin_inset Formula $f:B\to A$
+\end_inset
+
+). 
+\begin_inset Note Greyedout
+status open
+
+\begin_layout Plain Layout
+requires the axiom of choice
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,A^{\prime},B,B^{\prime}$
+\end_inset
+
+ be sets such that 
+\begin_inset Formula $\left|A\right|=\left|A^{\prime}\right|$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|B\right|=\left|B^{\prime}\right|$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|A\times B\right|=\left|A^{\prime}\times B^{\prime}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|\P A{}\right|=\left|\P{A^{\prime}}{}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|A^{B}\right|=\left|\left(A^{\prime}\right)^{B^{\prime}}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|A\uplus B\right|=\left|A^{\prime}\uplus B^{\prime}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem [Cantor 1887, Schröder 1896, Bernstein 1897]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets such that 
+\begin_inset Formula $\left|A\right|\le\left|B\right|$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|B\right|\le\left|A\right|$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|A\right|=\left|B\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left|\bbn\right|=\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Countable set)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $A$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|A\right|=\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Finite set)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $A$
+\end_inset
+
+ such that 
+\begin_inset Formula $\exists n\in\bbn.\left|A\right|=n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\bbq\right|=\left|\bbz\right|=\left|\bbn^{n}\right|=\left|\bbn_{even}\right|=\left|\bbn_{odd}\right|=\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $A$
+\end_inset
+
+ is finite)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left|A\right|<\aleph_{0}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $A$
+\end_inset
+
+ is infinite)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\aleph_{0}\le\left|A\right|$
+\end_inset
+
+). 
+\begin_inset Note Greyedout
+status open
+
+\begin_layout Plain Layout
+requires the axiom of choice
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $A$
+\end_inset
+
+ is infinite)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\exists B\subset A.\left|A\right|=\left|B\right|$
+\end_inset
+
+). 
+\begin_inset Note Greyedout
+status open
+
+\begin_layout Plain Layout
+requires the axiom of choice
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,m\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets such that 
+\begin_inset Formula $\left|A\right|=n$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|B\right|=m$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\left|A\right|\le\left|B\right|\right)\iff\left(n\le_{\bbn}m\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\left|A\right|=\left|B\right|\right)\iff\left(n=_{\bbn}m\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\left|A\right|<\left|B\right|\right)\iff\left(n<_{\bbn}m\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem (At most countable union of at most countable sets is at most countable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a set such that 
+\begin_inset Formula $\left|\mathcal{A}\right|\le\aleph_{0}$
+\end_inset
+
+ and 
+\begin_inset Formula $\forall X\in\mathcal{A}.\left|X\right|\le\aleph_{0}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\bigcup\mathcal{A}\right|\le\aleph_{0}$
+\end_inset
+
+. 
+\begin_inset Note Greyedout
+status open
+
+\begin_layout Plain Layout
+requires the axiom of choice
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf\subseteq\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbf_{n}\left[x\right]=\left\{ \sum_{i=0}^{n}\a_{i}x^{i}\mid\forall i\in\bbn.\a_{i}\in\bbf\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf\subseteq\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbf\left[x\right]=\bigcup_{n=0}^{\infty}\bbf_{n}\left[x\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Algebraic number)
+\series default
+\color inherit
+: A number 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\exists p\in\bbz\left[x\right].p\left(a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $q\in\bbq$
+\end_inset
+
+, then 
+\begin_inset Formula $q$
+\end_inset
+
+ is an algebraic number.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbr\left[x\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $\exists a\in\bbr.p\left(a\right)\ne0$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\left\{ x\in\bbr\mid p\left(x\right)=0\right\} \right|\le\deg\left(p\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left|\bbz\left[x\right]\right|=\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem (Cantor's diagonal argument) [Cantor 1891]
+\series default
+\color inherit
+: 
+\begin_inset Formula $\aleph_{0}<\left|\bbn\to\left\{ 0,1\right\} \right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $2^{\left|A\right|}=\left|A\to\left\{ 0,1\right\} \right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $2^{\left|A\right|}=\left|\P A{}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Cardinality of the continuum)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left|\bbr\right|=\aleph=\mathfrak{c}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Set of the cardinality of the continuum)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $A$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|A\right|=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\bbn\to\left\{ 0,1\right\} \right|=\left|\bbr^{n}\right|=\left|\P{\bbn}{}\right|=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $2^{\aleph_{0}}=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Indicator function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\chi=\lambda B\in\P A{}.\lambda a\in A.\left\{ \begin{smallmatrix}1 &  & a\in B\\
+0 &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $B\in\P A{}$
+\end_inset
+
+, then 
+\begin_inset Formula $\chi_{B}^{A}=\chi\left(A\right)\left(B\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\mathds{1}=\chi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem [Cantor 1891]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\left|A\right|<\left|\P A{}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: There exist infinitely many infinite cardinalities.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set where 
+\begin_inset Formula $\aleph_{0}\le\left|A\right|$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|A^{n}\right|=\left|A\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $a<b$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\left(a,b\right)\right|=\left|\left[a,b\right)\right|=\left|\left(a,b\right]\right|=\left|\left[a,b\right]\right|=2^{\aleph_{0}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Conjecture (Continuum hypothesis) [Cantor 1878]
+\series default
+\color inherit
+: 
+\begin_inset Formula $\neg\left(\exists a.\aleph_{0}<a<\aleph\right)$
+\end_inset
+
+. 
+\begin_inset Note Greyedout
+status open
+
+\begin_layout Plain Layout
+this is not a claim
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Independence of the continuum hypothesis) [Gödel 1940, Cohen 1963]
+\series default
+\color inherit
+: In 
+\begin_inset Formula $\text{ZFC}$
+\end_inset
+
+ the continuum hypothesis can neither be proved nor be refuted.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Gödel's first incompleteness theorem) [Gödel 1931]
+\series default
+\color inherit
+: In every axiom system 
+\begin_inset Formula $T$
+\end_inset
+
+, if 
+\begin_inset Formula $T$
+\end_inset
+
+ is strong enough to describe 
+\begin_inset Formula $\bbn$
+\end_inset
+
+, then there exists a statement 
+\begin_inset Formula $\a$
+\end_inset
+
+ such that 
+\begin_inset Formula $T$
+\end_inset
+
+ does not prove 
+\begin_inset Formula $\a$
+\end_inset
+
+ and 
+\begin_inset Formula $T$
+\end_inset
+
+ does not prove 
+\begin_inset Formula $\neg\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Cardinal arithmetic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|A\right|+\left|B\right|=\left|A\times\left\{ 0\right\} \uplus B\times\left\{ 1\right\} \right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|A\right|\cdot\left|B\right|=\left|A\times B\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|A\right|^{\left|B\right|}=\left|B\to A\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\kappa,\lambda,\mu$
+\end_inset
+
+ be cardinalities, then
+\end_layout
+
+\begin_layout Itemize
+Associativity: 
+\begin_inset Formula $\kappa+\left(\lambda+\mu\right)=\left(\kappa+\lambda\right)+\mu$
+\end_inset
+
+ and 
+\begin_inset Formula $\left(\kappa\cdot\lambda\right)\cdot\mu=\kappa\cdot\left(\lambda\cdot\mu\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Commutativity: 
+\begin_inset Formula $\kappa+\lambda=\lambda+\kappa$
+\end_inset
+
+ and 
+\begin_inset Formula $\kappa\cdot\lambda=\lambda\cdot\kappa$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Distributive law: 
+\begin_inset Formula $\kappa\cdot\left(\lambda+\mu\right)=\kappa\cdot\lambda+\kappa\cdot\mu$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\kappa\cdot n=\sum_{i=1}^{n}\kappa$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\kappa,\lambda,\mu,\nu$
+\end_inset
+
+ be cardinalities such that 
+\begin_inset Formula $\kappa\le\lambda$
+\end_inset
+
+ and 
+\begin_inset Formula $\mu\le\nu$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\kappa+\mu\le\lambda+\nu$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\kappa\cdot\mu\le\lambda\cdot\nu$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\kappa^{\mu}\le\lambda^{\nu}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\aleph_{0}+n=\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\aleph_{0}\cdot n=\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\aleph+n=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\aleph\cdot n=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\kappa,\lambda$
+\end_inset
+
+ be infinite cardinalities, then 
+\begin_inset Formula $\kappa\cdot\lambda=\max\left(\kappa,\lambda\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\kappa,\lambda$
+\end_inset
+
+ be infinite cardinalities, then 
+\begin_inset Formula $\kappa+\lambda=\max\left(\kappa,\lambda\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+:
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\aleph_{0}+\aleph_{0}=\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\aleph_{0}\cdot\aleph_{0}=\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\aleph+\aleph=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\aleph\cdot\aleph=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\aleph_{0}+\aleph=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\aleph_{0}\cdot\aleph=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\kappa,\lambda,\mu$
+\end_inset
+
+ be cardinalities, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\kappa^{\lambda+\mu}=\kappa^{\lambda}\cdot\kappa^{\mu}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\kappa^{\lambda}\right)^{\mu}=\kappa^{\lambda\cdot\mu}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\kappa\cdot\lambda\right)^{\mu}=\kappa^{\mu}\cdot\lambda^{\mu}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\kappa$
+\end_inset
+
+ be a cardinality where 
+\begin_inset Formula $\kappa\ge\aleph_{0}$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\kappa+n=\kappa$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left|\bbr\backslash\bbq\right|=\aleph$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr\backslash\bbq$
+\end_inset
+
+ is dense in 
+\begin_inset Formula $\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Antisymmetric relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a,b\in A.\left(\left(aRb\land bRa\right)\implies\left(a=b\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Asymmetric relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a,b\in A.\left(aRb\implies\left(\neg bRa\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Antireflexive relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a\in A.\left(\neg aRa\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Partial order relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ where 
+\begin_inset Formula $R$
+\end_inset
+
+ is reflexive, antisymmetric and transitive.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Strict order relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ where 
+\begin_inset Formula $R$
+\end_inset
+
+ is antireflexive, asymmetric and transitive.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation, then (
+\begin_inset Formula $R$
+\end_inset
+
+ is asymmetric)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $R$
+\end_inset
+
+ is antisymmetric and antireflexive).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a strict order relation, then 
+\begin_inset Formula $R\cup\id_{A}$
+\end_inset
+
+ is a partial order relation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a partial order relation, then 
+\begin_inset Formula $R\backslash\id_{A}$
+\end_inset
+
+ is a strict order relation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation, then 
+\begin_inset Formula $\left<A,R\right>$
+\end_inset
+
+ denotes the relation 
+\begin_inset Formula $R$
+\end_inset
+
+ on 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Lexicographic order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\prec$
+\end_inset
+
+ be a strict order relation on 
+\begin_inset Formula $A$
+\end_inset
+
+ and let 
+\begin_inset Formula $x,y,z,w\in A$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(\left<x,y\right>\prec_{\text{Lex}}\left<z,w\right>\right)\iff\left(\left(x\prec z\right)\lor\left(\left(x=z\right)\land\left(y\prec w\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\prec$
+\end_inset
+
+ be a strict order relation on 
+\begin_inset Formula $A$
+\end_inset
+
+, then 
+\begin_inset Formula $\prec_{\text{Lex}}$
+\end_inset
+
+ is a strict order relation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Pointwise order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f,g:\bbn\to\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f\le g\right)\iff\left(\forall n\in\bbn.f\left(n\right)\le g\left(n\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left<\bbn\to\bbn,\le\right>$
+\end_inset
+
+ is a partial order relation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Eventual domination relation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f,g:\bbn\to\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f<^{*}g\right)\iff\left(\exists N\in\bbn.\forall n\ge N.f\left(n\right)<g\left(n\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left<\bbn\to\bbn,<^{*}\right>$
+\end_inset
+
+ is a strict order relation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Linear/total relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a,b\in A.\left(\left(aRb\right)\lor\left(bRa\right)\lor\left(a=b\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Maximal element)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation and let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall y\in X.\left(\left(\neg\left(xRy\right)\right)\lor\left(y=x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Maximum)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation and let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall y\in X.\left(\left(yRx\right)\lor\left(y=x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation, let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+ and let 
+\begin_inset Formula $x,y\in X$
+\end_inset
+
+ be maxima of 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $x=y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation, let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ be the maximum of 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $\max_{R}\left(X\right)=x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Minimal element)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation and let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall y\in X.\left(\left(\neg\left(yRx\right)\right)\lor\left(y=x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Minimum)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation and let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall y\in X.\left(\left(xRy\right)\lor\left(y=x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation, let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+ and let 
+\begin_inset Formula $x,y\in X$
+\end_inset
+
+ be minima of 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $x=y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation, let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ be the minimum of 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $\min_{R}\left(X\right)=x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Upper bound)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation and let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall x\in X.\left(\left(xRa\right)\lor\left(x=a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Supremum)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation and let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+, then an upper bound 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ of 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for every upper bound 
+\begin_inset Formula $b\in A$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(aRb\right)\lor\left(a=b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation, let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+ and let 
+\begin_inset Formula $x,y\in A$
+\end_inset
+
+ be suprema of 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $x=y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation, let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ be the supremum of 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $\sup_{R}\left(X\right)=x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Lower bound)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation and let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall x\in X.\left(\left(aRx\right)\lor\left(x=a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Infimum)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation and let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+, then a lower bound 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ of 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for every lower bound 
+\begin_inset Formula $b\in A$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(bRa\right)\lor\left(a=b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation, let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+ and let 
+\begin_inset Formula $x,y\in A$
+\end_inset
+
+ be infima of 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $x=y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $R\subseteq A^{2}$
+\end_inset
+
+ be a relation, let 
+\begin_inset Formula $X\subseteq A$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ be the infimum of 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $\inf_{R}\left(X\right)=x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Completeness of the real numbers)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X\subseteq\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $X\ne\emptyset$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(There exists a supremum for 
+\begin_inset Formula $X$
+\end_inset
+
+)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(there exists an upper bound for 
+\begin_inset Formula $X$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(There exists an infimum for 
+\begin_inset Formula $X$
+\end_inset
+
+)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(there exists a lower bound for 
+\begin_inset Formula $X$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Strong homomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<A,R\right>,\left<B,S\right>$
+\end_inset
+
+ be relations, then a function 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\forall a,b\in A.\left(\left(aRb\right)\iff\left(f\left(a\right)Sf\left(b\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<A,R\right>,\left<B,S\right>,\left<C,T\right>$
+\end_inset
+
+ be relations, let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ be a strong homomorphism and let 
+\begin_inset Formula $g:B\to C$
+\end_inset
+
+ be a strong homomorphism, then 
+\begin_inset Formula $g\circ f$
+\end_inset
+
+ is a strong homomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Isomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<A,R\right>,\left<B,S\right>$
+\end_inset
+
+ be relations, then a function 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ where 
+\begin_inset Formula $f$
+\end_inset
+
+ is a strong homomorphism and a bijection.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<A,R\right>,\left<B,S\right>$
+\end_inset
+
+ be relations such that there exists an isomorphism 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<A,R\right>\cong\left<B,S\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Well-order relation)
+\series default
+\color inherit
+: A relation 
+\begin_inset Formula $\left<A,R\right>$
+\end_inset
+
+ such that 
+\begin_inset Formula $R$
+\end_inset
+
+ is a strict linear order relation and for all 
+\begin_inset Formula $\emptyset\ne X\subseteq A$
+\end_inset
+
+ there exists a minimum.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim (Transfinite induction)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<A,R\right>$
+\end_inset
+
+ be a well-order relation and let 
+\begin_inset Formula $P\left(x\right)$
+\end_inset
+
+ be a predicate, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(P\left(\min\left(A\right)\right)\land\left(\forall a,b\in A.\left(P\left(a\right)\land aRb\right)\implies P\left(b\right)\right)\right)\implies\left(\forall a\in A.P\left(a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Transitive set)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $A$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall B\in A.\forall x\in B.x\in A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Ordinal)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $\a$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a$
+\end_inset
+
+ is transitive and 
+\begin_inset Formula $\left<\a,\in\right>$
+\end_inset
+
+ is a well-order relation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Successor ordinal)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be an ordinal, then 
+\begin_inset Formula $S\left(\a\right)=\a\cup\left\{ \a\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be an ordinal, then 
+\begin_inset Formula $S\left(\a\right)$
+\end_inset
+
+ is an ordinal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be an ordinal, then 
+\begin_inset Formula $\a\in S\left(\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Limit ordinal)
+\series default
+\color inherit
+: An ordinal 
+\begin_inset Formula $\a$
+\end_inset
+
+ such that for every ordinal 
+\begin_inset Formula $\b$
+\end_inset
+
+ we have 
+\begin_inset Formula $S\left(\b\right)\ne\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $0=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $n+1=S\left(n\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Finite ordinal)
+\series default
+\color inherit
+: An ordinal 
+\begin_inset Formula $\a$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\a=n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\omega=\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\omega$
+\end_inset
+
+ is a limit ordinal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Order type)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<A,R\right>$
+\end_inset
+
+ be a well-order relation, then an ordinal 
+\begin_inset Formula $\a$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left<\a,\in\right>\cong\left<A,R\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<A,R\right>$
+\end_inset
+
+ be a well-order relation and let 
+\begin_inset Formula $\a,\b$
+\end_inset
+
+ be order types of 
+\begin_inset Formula $\left<A,R\right>$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<\a,\in\right>\cong\left<\b,\in\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<A,R\right>$
+\end_inset
+
+ be a well-order relation, then the order type of 
+\begin_inset Formula $\left<A,R\right>$
+\end_inset
+
+ is 
+\begin_inset Formula $\ord\left(A,R\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set of ordinals, then 
+\begin_inset Formula $\bigcap A$
+\end_inset
+
+ is an ordinal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set of ordinals, then 
+\begin_inset Formula $\min_{\subseteq}\left(A\right)=\bigcap A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Cardinality)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\left|A\right|=\min_{\subseteq}\left\{ \ord\left(A,R\right)\mid R\text{ is a well-order relation on }A\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Axiom (Axiom of choice)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\forall A.\left(\forall X\in A.X\ne\emptyset\right)\implies\left(\exists F:A\to\bigcup A.\forall X\in A.F\left(X\right)\in X\right)$
+\end_inset
+
+. 
+\begin_inset Note Greyedout
+status open
+
+\begin_layout Plain Layout
+this is not a claim
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Well-ordering principle)
+\series default
+\color inherit
+: For every set 
+\begin_inset Formula $A$
+\end_inset
+
+ there exists a well-order 
+\begin_inset Formula $R$
+\end_inset
+
+ on 
+\begin_inset Formula $A$
+\end_inset
+
+. 
+\begin_inset Note Greyedout
+status open
+
+\begin_layout Plain Layout
+this is not a claim
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Equidecomposable sets)
+\series default
+\color inherit
+: Sets 
+\begin_inset Formula $X,Y\subseteq\bbr^{n}$
+\end_inset
+
+ such that there exist 
+\begin_inset Formula $X_{1},\ldots,X_{k},Y_{1},\ldots,Y_{k}\subseteq\bbr^{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $X=X_{1}\uplus\ldots\uplus X_{k}$
+\end_inset
+
+ and 
+\begin_inset Formula $Y=Y_{1}\uplus\ldots\uplus Y_{k}$
+\end_inset
+
+ and there exist isometries 
+\begin_inset Formula $\varphi_{1},\ldots,\varphi_{k}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall1\le j\le k.Y_{j}=\varphi_{j}X_{j}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Banach-Tarski paradox)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y\subseteq\bbr^{n}$
+\end_inset
+
+ be bounded such that 
+\begin_inset Formula $\text{int}\left(X\right),\text{int}\left(Y\right)\ne\emptyset$
+\end_inset
+
+, then 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ are equidecomposable. 
+\begin_inset Note Greyedout
+status open
+
+\begin_layout Plain Layout
+this is not a claim
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: (The axiom of choice)
+\begin_inset Formula $\equiv$
+\end_inset
+
+(the well-ordering principle)
+\begin_inset Formula $\equiv$
+\end_inset
+
+(the Banach-Tarski paradox).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Ball)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $r>0$
+\end_inset
+
+, then 
+\begin_inset Formula $B_{r}^{n}\left(a\right)=\left\{ x\in\bbr^{n}\mid\sum_{i=1}^{n}\left(x_{i}-a_{i}\right)^{2}<r^{2}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: (
+\begin_inset Formula $B_{1}^{3}\left(0\right),B_{2}^{3}\left(0\right)$
+\end_inset
+
+ are equidecomposable)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(the axiom of choice).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Chain)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<\Sigma,R\right>$
+\end_inset
+
+ be a relation, then 
+\begin_inset Formula $C\subseteq\Sigma$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left<C,R\right>$
+\end_inset
+
+ is a linear relation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Zorn's lemma)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left<\Sigma,R\right>$
+\end_inset
+
+ be an order relation where 
+\begin_inset Formula $\Sigma\ne\emptyset$
+\end_inset
+
+ and every chain 
+\begin_inset Formula $X\subseteq\Sigma$
+\end_inset
+
+ has an upper bound, then there exists a maximal element in 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+. 
+\begin_inset Note Greyedout
+status open
+
+\begin_layout Plain Layout
+this is not a claim
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: (The axiom of choice)
+\begin_inset Formula $\equiv$
+\end_inset
+
+(Zorn's lemma).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: (
+\begin_inset Formula $\forall A,B.\left(\left(\left|A\right|\le\left|B\right|\right)\lor\left(\left|B\right|\le\left|A\right|\right)\right)$
+\end_inset
+
+)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(the axiom of choice).
+\end_layout
+
+\end_body
+\end_document

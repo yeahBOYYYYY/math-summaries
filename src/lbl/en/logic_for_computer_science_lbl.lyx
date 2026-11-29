@@ -1,0 +1,10779 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{centernot}
+\usepackage{enumitem}
+\usepackage{chngcntr}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usepackage{wrapfig}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usepackage{xcolor}
+% \usepackage[cm]{fullpage}
+\usepackage{polynom}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+
+% it's here?
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+
+% tikz
+\usetikzlibrary{math}
+\usetikzlibrary{shadows,trees}
+\tikzset{edge from parent fork down, level distance=2cm, every node/.style= {rectangle,rounded corners, minimum height=8mm, very thick, align=center}}
+
+% enumarte
+\counterwithin*{section}{part}
+\setlist{nosep, noitemsep}
+\setlist[enumerate,1]{label = \arabic*., ref = \arabic*}
+\setlist[enumerate,2]{label = \alph*), ref = \theenumi.\emph{\alph*}}
+\setlist[enumerate,3]{label = .\roman*, ref = \theenumii.\roman*}
+\setlist[itemize,1]{label={\textbullet}}
+
+% colors
+\definecolor{blue}{RGB}{14,107,217}
+\definecolor{green}{RGB}{0,158,40}
+\definecolor{red}{RGB}{235,16,16}
+\definecolor{brown}{RGB}{164,66,0}
+\definecolor{orange}{RGB}{231,135,26}
+\definecolor{purple}{RGB}{94,53,177}
+\definecolor{keywordcolor}{RGB}{255,117,0}
+\definecolor{commentcolor}{RGB}{128,128,128}
+\definecolor{stringcolor}{RGB}{0,168,0}
+\definecolor{remarkcolor}{RGB}{150,145,91} % 255,225,88
+
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{gray}{#1}}
+\SetCommentSty{mycommfont}
+
+% hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+\newcommand\colorAutoref[1]{{\hypersetup{linkcolor=blue}\autoref{#1}}}  %% allows for calls to \autoref{} that have a different color from other links.
+
+% math font and implies arrow
+% \setmathfont{NewCMMath-Regular.otf}
+\let\RonMikhelmanLol\implies
+\renewcommand{\implies}{\negthickspace\RonMikhelmanLol\negthickspace}
+\let\RonMikhelmanLoll\iff
+\renewcommand{\iff}{\negthickspace\RonMikhelmanLoll\negthickspace}
+\let\RonMikhelmanLolll\impliedby
+\renewcommand{\impliedby}{\negthickspace\RonMikhelmanLolll\negthickspace}
+
+%for defnos
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{1pt}
+\def\columnseprulecolor{\color{black}}
+\AtBeginDocument{\newfontfamily\hebrewfont{David CLM}}
+\end_preamble
+\options no-math
+\use_default_options true
+\begin_modules
+algorithm2e
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 66
+PackageOptions algorithm2e vlined
+\end_local_layout
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Logic for Computer Science lbl"
+\pdf_author "Ron Mikhelman"
+\pdf_subject "Math Summeries"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 2
+\use_package mathdots 2
+\use_package mathtools 2
+\use_package mhchem 2
+\use_package stackrel 2
+\use_package stmaryrd 2
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle empty
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand include
+filename "../../macros.lyx"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\renewcommand{\re}{\mathcal{RE}}
+{\mathcal{RE}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\r}{\mathcal{R}}
+{\mathcal{R}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\core}{\text{co}\mathcal{RE}}
+{\text{co}\mathcal{RE}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Writing a set using a list of elements)
+\series default
+\color inherit
+: For 
+\begin_inset Formula $\left\{ a_{1},\ldots,a_{n}\right\} $
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(a\in\left\{ a_{1},\ldots,a_{n}\right\} \right)\iff\left(\left(a=a_{1}\right)\lor\ldots\lor\left(a=a_{n}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\Sigma^{*}=\bigcup_{i=0}^{\infty}\Sigma^{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $B\subseteq\Sigma^{*}$
+\end_inset
+
+ and let 
+\begin_inset Formula $F=\left\{ f_{i}:\left(\Sigma^{*}\right)^{n_{i}}\to\Sigma^{*}\mid i\in I\right\} $
+\end_inset
+
+, then there exists a unique 
+\begin_inset Formula $S\subseteq\Sigma^{*}$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $B\subseteq S$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $S$
+\end_inset
+
+ is closed under application of 
+\begin_inset Formula $F$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Minimality: let 
+\begin_inset Formula $A\subseteq\Sigma^{*}$
+\end_inset
+
+ such that 
+\begin_inset Formula $B\subseteq A$
+\end_inset
+
+ and 
+\begin_inset Formula $A$
+\end_inset
+
+ is closed under application of 
+\begin_inset Formula $F$
+\end_inset
+
+, then 
+\begin_inset Formula $S\subseteq A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Inductively defined set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $B\subseteq\Sigma^{*}$
+\end_inset
+
+ and let 
+\begin_inset Formula $F=\left\{ f_{i}:\left(\Sigma^{*}\right)^{n_{i}}\to\Sigma^{*}\mid i\in I\right\} $
+\end_inset
+
+, then a minimal 
+\begin_inset Formula $X_{B,F}\subseteq\Sigma^{*}$
+\end_inset
+
+ closed under application of 
+\begin_inset Formula $F$
+\end_inset
+
+ such that 
+\begin_inset Formula $B\subseteq X_{B,F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Alphabet of an inductively defined set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $B\subseteq\Sigma^{*}$
+\end_inset
+
+ and let 
+\begin_inset Formula $F=\left\{ f_{i}:\left(\Sigma^{*}\right)^{n_{i}}\to\Sigma^{*}\mid i\in I\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Basis of an inductively defined set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $B\subseteq\Sigma^{*}$
+\end_inset
+
+ and let 
+\begin_inset Formula $F=\left\{ f_{i}:\left(\Sigma^{*}\right)^{n_{i}}\to\Sigma^{*}\mid i\in I\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $B\subseteq\Sigma^{*}$
+\end_inset
+
+ and let 
+\begin_inset Formula $F=\left\{ f_{i}:\left(\Sigma^{*}\right)^{n_{i}}\to\Sigma^{*}\mid i\in I\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $X_{B,F}=\bigcap\left\{ Y\subseteq\Sigma^{*}\mid\left(B\subseteq Y\right)\land\left(Y\text{ is closed under application of }F\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Inductive set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $B\subseteq\Sigma^{*}$
+\end_inset
+
+ and let 
+\begin_inset Formula $F=\left\{ f_{i}:\left(\Sigma^{*}\right)^{n_{i}}\to\Sigma^{*}\mid i\in I\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $Y\subseteq\Sigma^{*}$
+\end_inset
+
+ closed under application of 
+\begin_inset Formula $F$
+\end_inset
+
+ such that 
+\begin_inset Formula $B\subseteq Y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary (Proof by structural induction)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $Y\subseteq\Sigma^{*}$
+\end_inset
+
+ be an inductive set, then 
+\begin_inset Formula $X_{B,F}\subseteq Y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary (Principle of mathematical induction)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p$
+\end_inset
+
+ be a claim about 
+\begin_inset Formula $\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(p\left(0\right)\land\left(\forall n\in\bbn.p\left(n\right)\implies p\left(n+1\right)\right)\right)\implies\left(\forall n\in\bbn.p\left(n\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Formation sequence)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in X_{B,F}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(a_{1},\ldots,a_{n}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $a_{n}=a$
+\end_inset
+
+ and for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ we have (
+\begin_inset Formula $a_{i}\in B$
+\end_inset
+
+)
+\begin_inset Formula $\lor$
+\end_inset
+
+(
+\begin_inset Formula $a_{i}$
+\end_inset
+
+ is obtained by applying 
+\begin_inset Formula $F$
+\end_inset
+
+ to part of 
+\begin_inset Formula $\left\{ a_{1},\ldots,a_{i-1}\right\} $
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\Sigma^{*}$
+\end_inset
+
+, then (
+\begin_inset Formula $a\in X_{B,F}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a formation sequence for 
+\begin_inset Formula $a$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $X_{B,F}=\bigcup_{n=1}^{\infty}\left\{ a\in\Sigma^{*}\mid a\text{ has a formation sequence of length }n\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Alphabet of the propositional calculus)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\Sigma=\left\{ \land,\lor,\neg,\implies,(,)\right\} \cup\left\{ p_{i}\mid i\in\bbn\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Expression)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be the propositional calculus, then 
+\begin_inset Formula $a\in\Sigma^{*}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\omega_{1},\omega_{2}\in\left\{ p_{i}\mid i\in\bbn\right\} $
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\land\left(\omega_{1},\omega_{2}\right)="\left(\omega_{1}\land\omega_{2}\right)"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lor\left(\omega_{1},\omega_{2}\right)="\left(\omega_{1}\lor\omega_{2}\right)"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\implies\left(\omega_{1},\omega_{2}\right)="\left(\omega_{1}\implies\omega_{2}\right)"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\neg\left(\omega_{1}\right)="\left(\neg\omega_{1}\right)"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Set of well-formed formulas/propositions)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\wff=X_{\left\{ p_{i}\mid i\in\bbn\right\} ,\left\{ \land,\lor,\neg,\implies\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Atomic/elementary proposition)
+\series default
+\color inherit
+: 
+\begin_inset Formula $p\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $p\in\left\{ p_{i}\mid i\in\bbn\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\wff$
+\end_inset
+
+, then (
+\begin_inset Formula $p$
+\end_inset
+
+ is an atomic proposition)
+\begin_inset Formula $\lor$
+\end_inset
+
+(the proposition 
+\begin_inset Formula $p$
+\end_inset
+
+ begins with 
+\begin_inset Formula $"("$
+\end_inset
+
+ and ends with 
+\begin_inset Formula $")"$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $q_{1},q_{2}\in\wff$
+\end_inset
+
+, then 
+\begin_inset Formula $q_{1}(q_{2}\notin\wff$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem (Unique readability theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+, then exactly one of the following holds
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\a$
+\end_inset
+
+ is an atomic proposition.
+\end_layout
+
+\begin_layout Itemize
+There exist unique 
+\begin_inset Formula $\b,\g\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a=\left(\b\land\g\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exist unique 
+\begin_inset Formula $\b,\g\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a=\left(\b\lor\g\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exist unique 
+\begin_inset Formula $\b,\g\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a=\left(\b\implies\g\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists a unique 
+\begin_inset Formula $\b\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a=\left(\neg\b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\len}{\text{length}}
+{\text{length}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary (Algorithm for checking well-formedness)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be the propositional calculus and let 
+\begin_inset Formula $\a\in\Sigma^{*}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{algorithm}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetAlgoLined
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+DontPrintSemicolon
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetKwFunction{Name}{wffValidity}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+SetKwProg{Fn}{function}{:}{}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+Fn{
+\backslash
+Name{$
+\backslash
+alpha$}}{
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+uIf{$
+\backslash
+len(
+\backslash
+alpha) 
+\backslash
+le 3$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+        
+\backslash
+lIf{$
+\backslash
+alpha 
+\backslash
+in 
+\backslash
+{p_i
+\backslash
+mid i
+\backslash
+in
+\backslash
+mathbb{N} 
+\backslash
+}$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+            
+\backslash
+Return True
+\end_layout
+
+\begin_layout Plain Layout
+
+        } 
+\backslash
+lElse {
+\end_layout
+
+\begin_layout Plain Layout
+
+            
+\backslash
+Return False
+\end_layout
+
+\begin_layout Plain Layout
+
+        }
+\end_layout
+
+\begin_layout Plain Layout
+
+    }
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+lIf{$(
+\backslash
+alpha_1 
+\backslash
+ne "(") 
+\backslash
+lor (
+\backslash
+alpha_{
+\backslash
+len(
+\backslash
+alpha)} 
+\backslash
+ne ")") $}{
+\end_layout
+
+\begin_layout Plain Layout
+
+        
+\backslash
+Return False
+\end_layout
+
+\begin_layout Plain Layout
+
+    }
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+lIf{$
+\backslash
+alpha_2 = "
+\backslash
+neg"$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+        
+\backslash
+Return 
+\backslash
+Name{$(
+\backslash
+alpha_3 
+\backslash
+ldots 
+\backslash
+alpha_{
+\backslash
+len(
+\backslash
+alpha) - 1})$}
+\end_layout
+
+\begin_layout Plain Layout
+
+    }
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    $
+\backslash
+text{parenthesisCount} 
+\backslash
+gets 0$
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+For{$i 
+\backslash
+gets [2,
+ 
+\backslash
+ldots,
+ 
+\backslash
+len(
+\backslash
+alpha) - 1]$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+        
+\backslash
+lIf{$
+\backslash
+alpha_i = "("$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+            $
+\backslash
+text{parenthesisCount} 
+\backslash
+gets 
+\backslash
+text{parenthesisCount} + 1$
+\end_layout
+
+\begin_layout Plain Layout
+
+        } 
+\backslash
+lIf{$
+\backslash
+alpha_i = ")"$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+            $
+\backslash
+text{parenthesisCount} 
+\backslash
+gets 
+\backslash
+text{parenthesisCount} - 1$
+\end_layout
+
+\begin_layout Plain Layout
+
+        }
+\end_layout
+
+\begin_layout Plain Layout
+
+        
+\backslash
+uIf{$
+\backslash
+text{parenthesisCount} = 0$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+            
+\backslash
+uIf{$
+\backslash
+alpha_{i + 1} 
+\backslash
+in 
+\backslash
+{
+\backslash
+neg,
+ 
+\backslash
+land,
+ 
+\backslash
+lor,
+ 
+\backslash
+implies
+\backslash
+}$}{
+\end_layout
+
+\begin_layout Plain Layout
+
+                
+\backslash
+Return (
+\backslash
+Name{$(
+\backslash
+alpha_2 
+\backslash
+ldots 
+\backslash
+alpha_{i})$}) $
+\backslash
+land$ (
+\backslash
+Name{$(
+\backslash
+alpha_{i + 2} 
+\backslash
+ldots 
+\backslash
+alpha_{
+\backslash
+len(
+\backslash
+alpha) - 1})$})
+\end_layout
+
+\begin_layout Plain Layout
+
+            }
+\end_layout
+
+\begin_layout Plain Layout
+
+        }
+\end_layout
+
+\begin_layout Plain Layout
+
+    }
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+Return False
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\end_layout
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{algorithm}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be the propositional calculus and let 
+\begin_inset Formula $\a\in\Sigma^{*}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\text{wffValidity}\left(\a\right)\right)\iff\left(\a\in\wff\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be the propositional calculus and let 
+\begin_inset Formula $\a\in\Sigma^{*}$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{wffValidity}\left(\a\right)$
+\end_inset
+
+ runs in time complexity 
+\begin_inset Formula $\O\left(\len\left(\a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Remark (Precedence of connectives)
+\series default
+\color inherit
+: Define an order of operations
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\neg$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\land,\lor$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\implies$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation (True)
+\series default
+\color inherit
+: 
+\begin_inset Formula $T,\text{true}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation (False)
+\series default
+\color inherit
+: 
+\begin_inset Formula $F,\text{false}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Truth table)
+\series default
+\color inherit
+: A table that summarizes the truth of a proposition as the values of its elementary propositions change.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p,q$
+\end_inset
+
+ be propositions, then
+\begin_inset Float table
+placement document
+alignment document
+wide false
+sideways false
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "27text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $q$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\begin_inset Formula $p$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $q\lor p$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "27text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $q$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\begin_inset Formula $p$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $q\land p$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "27text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $q$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\begin_inset Formula $p$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $q\implies p$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "19text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="35pt">
+<column alignment="center" valignment="top" width="35pt">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $q$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\neg q$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{false}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\text{true}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\circ\in\left\{ \land,\lor,\neg,\implies\right\} $
+\end_inset
+
+, then the truth table of 
+\begin_inset Formula $\circ$
+\end_inset
+
+ is 
+\begin_inset Formula $TT_{\circ}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Assignment)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $v:\left\{ p_{i}\right\} \to\left\{ F,T\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Truth value assignment to a proposition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then a function 
+\begin_inset Formula $\overline{v}:\wff\to\left\{ F,T\right\} $
+\end_inset
+
+ defined by
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an atomic proposition, then 
+\begin_inset Formula $\overline{v}\left(p\right)=v\left(p\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a proposition, then 
+\begin_inset Formula $\overline{v}\left(\neg\a\right)=TT_{\neg}\left(\overline{v}\left(\a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\b,\g$
+\end_inset
+
+ be propositions and let 
+\begin_inset Formula $\circ$
+\end_inset
+
+ be a binary operation, then 
+\begin_inset Formula $\overline{v}\left(\b\circ\g\right)=TT_{\circ}\left(\overline{v}\left(\b\right),\overline{v}\left(\g\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Assignment satisfying a proposition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\overline{v}\left(\a\right)=T$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment and let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ be satisfied by 
+\begin_inset Formula $v$
+\end_inset
+
+, then 
+\begin_inset Formula $v\models\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment and let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ be not satisfied by 
+\begin_inset Formula $v$
+\end_inset
+
+, then 
+\begin_inset Formula $v\not\models\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Atomic propositions in a proposition)
+\series default
+\color inherit
+: A function 
+\begin_inset Formula $\var:\wff\to\P\left(\left\{ p_{i}\right\} \right)$
+\end_inset
+
+ defined by
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an atomic proposition, then 
+\begin_inset Formula $\var\left(p\right)=\left\{ p\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a proposition, then 
+\begin_inset Formula $\var\left(\neg\a\right)=\var\left(\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\b,\g$
+\end_inset
+
+ be propositions and let 
+\begin_inset Formula $\circ$
+\end_inset
+
+ be a binary operation, then 
+\begin_inset Formula $\var\left(\b\circ\g\right)=\var\left(\b\right)\cup\var\left(\g\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Coincidence lemma)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $v_{1},v_{2}$
+\end_inset
+
+ be assignments and let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall p\in\var\left(\a\right).v_{1}\left(p\right)=v_{2}\left(p\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{v_{1}}\left(\a\right)=\overline{v_{2}}\left(\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+, then 
+\begin_inset Formula $\a$
+\end_inset
+
+ can be represented by 
+\begin_inset Formula $TT_{\a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Functionally complete system of connectives)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $K\subseteq\left\{ \land,\lor,\neg,\implies\right\} $
+\end_inset
+
+ such that for every truth table 
+\begin_inset Formula $TT$
+\end_inset
+
+ there exists 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $TT=TT_{\a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left\{ \land,\lor,\neg,\implies\right\} $
+\end_inset
+
+ is functionally complete.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $K$
+\end_inset
+
+ be a system of connectives such that 
+\begin_inset Formula $\neg,\land,\lor\in K$
+\end_inset
+
+, then 
+\begin_inset Formula $K$
+\end_inset
+
+ is functionally complete.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Satisfiable proposition)
+\series default
+\color inherit
+: A proposition 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ such that there exists an assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $v\models\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Tautology)
+\series default
+\color inherit
+: A proposition 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ such that for every assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ we have 
+\begin_inset Formula $v\models\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ be a tautology, then 
+\begin_inset Formula $\models\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Contradiction)
+\series default
+\color inherit
+: A proposition 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\models\left(\neg\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Equivalent propositions)
+\series default
+\color inherit
+: Propositions 
+\begin_inset Formula $\a,\b\in\wff$
+\end_inset
+
+ such that for every assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ we have 
+\begin_inset Formula $\overline{v}\left(\a\right)=\overline{v}\left(\b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\b\in\wff$
+\end_inset
+
+ be equivalent, then 
+\begin_inset Formula $\a\equiv\b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Satisfiable set)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $\Gamma\subseteq\wff$
+\end_inset
+
+ such that there exists an assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\a\in\Gamma$
+\end_inset
+
+ we have 
+\begin_inset Formula $v\models\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma\subseteq\wff$
+\end_inset
+
+ be a set satisfiable by an assignment 
+\begin_inset Formula $v$
+\end_inset
+
+, then 
+\begin_inset Formula $v\models\Gamma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Semantically entailed proposition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma\subseteq\wff$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ such that for every assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $v\models\Gamma$
+\end_inset
+
+ we have 
+\begin_inset Formula $v\models\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma\subseteq\wff$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ be a proposition semantically entailed by 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\models\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\b,\g\in\wff$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\a\land\b\right)\lor\g\equiv\left(\a\lor\g\right)\land\left(\b\lor\g\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\a\lor\b\right)\land\g\equiv\left(\a\land\g\right)\lor\left(\b\land\g\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\a\land\b\right)\equiv\left(\b\land\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\a\lor\b\right)\equiv\left(\b\lor\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\a\land\b\right)\land\g\equiv\a\land\left(\b\land\g\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\a\lor\b\right)\lor\g\equiv\a\lor\left(\b\lor\g\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\neg\left(\neg\a\right)\equiv\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+De Morgan's law for conjunctions: 
+\begin_inset Formula $\neg\left(\a\land\b\right)\equiv\left(\neg\a\right)\lor\left(\neg\b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+De Morgan's law for disjunctions: 
+\begin_inset Formula $\neg\left(\a\lor\b\right)\equiv\left(\neg\a\right)\land\left(\neg\b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\a\implies\b\right)\equiv\left(\neg\a\right)\lor\b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\g\in\wff$
+\end_inset
+
+ be a contradiction, then for all 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ we have 
+\begin_inset Formula $\g\models\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim (Proof by cases)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma\subseteq\wff$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a,\b\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Gamma\cup\left\{ \a\right\} \models\b$
+\end_inset
+
+ and 
+\begin_inset Formula $\Gamma\cup\left\{ \neg\a\right\} \models\b$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\models\b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma\subseteq\wff$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a,\b\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Gamma\cup\left\{ \a\right\} \models\b$
+\end_inset
+
+ and 
+\begin_inset Formula $\Gamma\cup\left\{ \a\right\} \models\left(\neg\b\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\models\left(\neg\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\b\in\wff$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\a\models\b\right)\iff\left(\models\left(\a\implies\b\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Substitution of a proposition in a proposition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\varphi\in\wff$
+\end_inset
+
+ and let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an atomic proposition, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\a=p$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\left[\nicefrac{\varphi}{p}\right]=\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\a$
+\end_inset
+
+ is an atomic proposition and 
+\begin_inset Formula $\a\ne p$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\left[\nicefrac{\varphi}{p}\right]=\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If there exists 
+\begin_inset Formula $\b\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a=\neg\b$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\left[\nicefrac{\varphi}{p}\right]=\neg\b\left[\nicefrac{\varphi}{p}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If there exist 
+\begin_inset Formula $\b,\g\in\wff$
+\end_inset
+
+ and there exists a binary operation 
+\begin_inset Formula $\circ$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a=\b\circ\g$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\left[\nicefrac{\varphi}{p}\right]=\b\left[\nicefrac{\varphi}{p}\right]\circ\g\left[\nicefrac{\varphi}{p}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\varphi\in\wff$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\var\left(\a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\left[\nicefrac{\varphi}{p}\right]\in\wff$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Substitution of propositions in a proposition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\varphi_{1}\ldots\varphi_{n}\in\wff$
+\end_inset
+
+ and let 
+\begin_inset Formula $p_{1}\ldots p_{n}$
+\end_inset
+
+ be atomic propositions, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\a=p_{i}$
+\end_inset
+
+ for 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\left[\nicefrac{\varphi_{1}}{p_{1}}\ldots\nicefrac{\varphi_{n}}{p_{n}}\right]=\varphi_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\a$
+\end_inset
+
+ is an atomic proposition and 
+\begin_inset Formula $\a\ne p_{i}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\left[\nicefrac{\varphi_{1}}{p_{1}}\ldots\nicefrac{\varphi_{n}}{p_{n}}\right]=\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If there exists 
+\begin_inset Formula $\b\in\wff$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a=\neg\b$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\left[\nicefrac{\varphi_{1}}{p_{1}}\ldots\nicefrac{\varphi_{n}}{p_{n}}\right]=\neg\b\left[\nicefrac{\varphi_{1}}{p_{1}}\ldots\nicefrac{\varphi_{n}}{p_{n}}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If there exist 
+\begin_inset Formula $\b,\g\in\wff$
+\end_inset
+
+ and there exists a binary operation 
+\begin_inset Formula $\circ$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a=\b\circ\g$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\a\left[\nicefrac{\varphi_{1}}{p_{1}}\ldots\nicefrac{\varphi_{n}}{p_{n}}\right]=\b\left[\nicefrac{\varphi_{1}}{p_{1}}\ldots\nicefrac{\varphi_{n}}{p_{n}}\right]\circ\g\left[\nicefrac{\varphi_{1}}{p_{1}}\ldots\nicefrac{\varphi_{n}}{p_{n}}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\varphi\in\wff$
+\end_inset
+
+, let 
+\begin_inset Formula $p_{i}$
+\end_inset
+
+ be an atomic proposition and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then the assignment 
+\begin_inset Formula $v\left[\nicefrac{\overline{v}\left(\varphi\right)}{p_{i}}\right]\left(p_{j}\right)=\left\{ \begin{smallmatrix}v\left(p_{j}\right) &  & i\ne j\\
+\overline{v}\left(\varphi\right) &  & i=j
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\varphi\in\wff$
+\end_inset
+
+, let 
+\begin_inset Formula $p$
+\end_inset
+
+ be an atomic proposition and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then 
+\begin_inset Formula $\overline{v}\left(\a\left[\nicefrac{\varphi}{p}\right]\right)=\overline{v\left[\nicefrac{\overline{v}\left(\varphi\right)}{p}\right]}\left(\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\varphi_{1}\ldots\varphi_{n}\in\wff$
+\end_inset
+
+, let 
+\begin_inset Formula $p_{1}\ldots p_{n}$
+\end_inset
+
+ be atomic propositions and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then the assignment 
+\begin_inset Formula $v\left[\nicefrac{\overline{v}\left(\varphi_{1}\right)}{p_{1}},\ldots,\nicefrac{\overline{v}\left(\varphi_{n}\right)}{p_{n}}\right]\left(p_{j}\right)=\left\{ \begin{smallmatrix}v\left(p_{j}\right) &  & j\notin\left[n\right]\\
+\overline{v}\left(\varphi_{j}\right) &  & j\in\left[n\right]
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary (Substitution lemma)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\varphi_{1}\ldots\varphi_{n}\in\wff$
+\end_inset
+
+, let 
+\begin_inset Formula $p_{1}\ldots p_{n}$
+\end_inset
+
+ be atomic propositions and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\overline{v}\left(\a\left[\nicefrac{\varphi_{1}}{p_{1}}\ldots\nicefrac{\varphi_{n}}{p_{n}}\right]\right)=\overline{v\left[\nicefrac{\overline{v}\left(\varphi_{1}\right)}{p_{1}},\ldots,\nicefrac{\overline{v}\left(\varphi_{n}\right)}{p_{n}}\right]}\left(\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ be a tautology, let 
+\begin_inset Formula $\varphi_{1}\ldots\varphi_{n}\in\wff$
+\end_inset
+
+ and let 
+\begin_inset Formula $p_{1}\ldots p_{n}$
+\end_inset
+
+ be atomic propositions, then 
+\begin_inset Formula $\a\left[\nicefrac{\varphi_{1}}{p_{1}}\ldots\nicefrac{\varphi_{n}}{p_{n}}\right]$
+\end_inset
+
+ is a tautology.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Negation normal form, 
+\begin_inset Formula $\nnf$
+\end_inset
+
+)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\nnf=X_{\left\{ p_{i}\mid i\in\bbn\right\} \cup\left\{ \left(\neg p_{i}\right)\mid i\in\bbn\right\} ,\left\{ \land,\lor\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\b\in\nnf$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a\equiv\b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\text{Conj}=X_{\left\{ p_{i}\mid i\in\bbn\right\} \cup\left\{ \left(\neg p_{i}\right)\mid i\in\bbn\right\} ,\left\{ \land\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Disjunctive normal form, 
+\begin_inset Formula $\dnf$
+\end_inset
+
+)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\dnf=X_{\text{Conj},\left\{ \lor\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\b\in\dnf$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a\equiv\b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\text{Disj}=X_{\left\{ p_{i}\mid i\in\bbn\right\} \cup\left\{ \left(\neg p_{i}\right)\mid i\in\bbn\right\} ,\left\{ \lor\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Conjunctive normal form, 
+\begin_inset Formula $\cnf$
+\end_inset
+
+)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\cnf=X_{\text{Disj},\left\{ \land\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\b\in\cnf$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a\equiv\b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Proof system)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $N\subseteq\Sigma^{*}$
+\end_inset
+
+, let 
+\begin_inset Formula $A\subseteq N$
+\end_inset
+
+ and let 
+\begin_inset Formula $F\subseteq\bigcup_{n=1}^{\infty}\left(N^{n}\to N\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\Sigma,N,A,F\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: In this course all proof systems are over the alphabet of the propositional calculus.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Formulas of a proof system)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Sigma,N,A,F\right)$
+\end_inset
+
+ be a proof system, then 
+\begin_inset Formula $N$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Axioms of a proof system)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Sigma,N,A,F\right)$
+\end_inset
+
+ be a proof system, then 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Inference rules of a proof system)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Sigma,N,A,F\right)$
+\end_inset
+
+ be a proof system, then 
+\begin_inset Formula $F$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Set of theorems)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Sigma,N,A,F\right)$
+\end_inset
+
+ be a proof system, then 
+\begin_inset Formula $X_{A,F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S$
+\end_inset
+
+ be a proof system and let 
+\begin_inset Formula $\varphi\in N$
+\end_inset
+
+ be a theorem, then 
+\begin_inset Formula $\underset{S}{\vdash}\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Proof system with assumptions)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Sigma,N,A,F\right)$
+\end_inset
+
+ be a proof system and let 
+\begin_inset Formula $\Gamma\subseteq N$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\Sigma,N,A,F,\Gamma\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Set of claims provable from assumptions)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Sigma,N,A,F,\Gamma\right)$
+\end_inset
+
+ be a proof system with assumptions, then 
+\begin_inset Formula $X_{A\cup\Gamma,F}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Proof)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Sigma,N,A,F,\Gamma\right)$
+\end_inset
+
+ be a proof system with assumptions and let 
+\begin_inset Formula $\varphi\in N$
+\end_inset
+
+ be provable, then a formation sequence of 
+\begin_inset Formula $\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S$
+\end_inset
+
+ be a proof system, let 
+\begin_inset Formula $\Gamma\subseteq N$
+\end_inset
+
+ be assumptions and let 
+\begin_inset Formula $\varphi\in N$
+\end_inset
+
+ be provable, then 
+\begin_inset Formula $\Gamma\underset{S}{\vdash}\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S$
+\end_inset
+
+ be a proof system and let 
+\begin_inset Formula $\varphi\in N$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Monotonicity: let 
+\begin_inset Formula $\Delta\subseteq N$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Delta\underset{S}{\vdash}\varphi$
+\end_inset
+
+ and let 
+\begin_inset Formula $\Delta\subseteq\Gamma$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\underset{S}{\vdash}\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Compactness: let 
+\begin_inset Formula $\Gamma\subseteq N$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Gamma\underset{S}{\vdash}\varphi$
+\end_inset
+
+, then there exists a finite 
+\begin_inset Formula $\Delta\subseteq\Gamma$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Delta\underset{S}{\vdash}\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Transitivity: let 
+\begin_inset Formula $\Delta,\Gamma\subseteq N$
+\end_inset
+
+ where 
+\begin_inset Formula $\Delta\underset{S}{\vdash}\varphi$
+\end_inset
+
+ and for all 
+\begin_inset Formula $\a\in\Delta$
+\end_inset
+
+ we have 
+\begin_inset Formula $\Gamma\underset{S}{\vdash}\a$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\underset{S}{\vdash}\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S$
+\end_inset
+
+ be a proof system and let 
+\begin_inset Formula $f\in F$
+\end_inset
+
+ be an inference rule satisfying 
+\begin_inset Formula $f\left(x_{1},\ldots,x_{n}\right)=y$
+\end_inset
+
+, then 
+\begin_inset Formula $f:\frac{x_{1}\ldots x_{n}}{y}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Rule of detachment/
+\begin_inset Formula $\text{Modus Ponens}$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\Sigma,N,A,F\right)$
+\end_inset
+
+ be a proof system, then 
+\begin_inset Formula $\text{MP}:\frac{\left(\a\implies\b\right),\a}{\b}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Hilbert's proof system, 
+\begin_inset Formula $\hpc$
+\end_inset
+
+)
+\series default
+\color inherit
+: Define a proof system by
+\end_layout
+
+\begin_layout Itemize
+Alphabet: 
+\begin_inset Formula $\Sigma=\left\{ p_{i}\mid i\in\bbn\right\} \cup\left\{ \neg,\implies,(,)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Formulas: 
+\begin_inset Formula $N=X_{\left\{ p_{i}\mid i\in\bbn\right\} ,\left\{ \neg,\implies\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Axioms:
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+\begin_inset Formula $A_{1}=\left(\a\implies\left(\b\implies\a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A_{2}=\left(\left(\a\implies\left(\b\implies\g\right)\right)\implies\left(\left(\a\implies\b\right)\implies\left(\a\implies\g\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A_{3}=\left(\left(\left(\neg\a\right)\implies\left(\neg\b\right)\right)\implies\left(\b\implies\a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+Inference rules: 
+\begin_inset Formula $F=\left\{ \text{MP}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\b$
+\end_inset
+
+ be formulas in 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\underset{\hpc}{\vdash}\left(\a\implies\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\underset{\hpc}{\vdash}\left(\left(\neg\a\right)\implies\left(\a\implies\b\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left\{ \neg\a\right\} \underset{\hpc}{\vdash}\left(\a\implies\b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a,\b$
+\end_inset
+
+ be formulas in 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ where 
+\begin_inset Formula $\underset{\hpc}{\vdash}\left(\neg\a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ \a\right\} \underset{\hpc}{\vdash}\b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: In this course we may assume that the notation 
+\begin_inset Formula $\vdash$
+\end_inset
+
+ is in the system 
+\begin_inset Formula $\hpc$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Deduction theorem) [Herbrand 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a,\b$
+\end_inset
+
+ be formulas over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\Gamma\vdash\left(\a\implies\b\right)\right)\iff\left(\Gamma\cup\left\{ \a\right\} \vdash\b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S$
+\end_inset
+
+ be a proof system and let 
+\begin_inset Formula $\Gamma\subseteq N$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{Ded}\left(\Gamma\right)=\left\{ \a\in N\mid\Gamma\vdash\a\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then 
+\begin_inset Formula $\vdash\left(\left(\neg\left(\neg\a\right)\right)\implies\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Lemma
+\series default
+\color inherit
+: The axioms of 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ are tautologies.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Soundness theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\Gamma\underset{\hpc}{\vdash}\a\right)\implies\left(\Gamma\models\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a,\b,\g$
+\end_inset
+
+ be formulas over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(\left(\Gamma\vdash\left(\a\implies\b\right)\right)\land\left(\Gamma\vdash\left(\b\implies\g\right)\right)\right)\implies\left(\Gamma\vdash\left(\a\implies\g\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Proof by cases)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a,\b$
+\end_inset
+
+ be formulas over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(\left(\Gamma\cup\left\{ \a\right\} \vdash\b\right)\land\left(\Gamma\cup\left\{ \neg\a\right\} \vdash\b\right)\right)\implies\left(\Gamma\vdash\b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Consistent set of assumptions)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S$
+\end_inset
+
+ be a proof system, then a set of assumptions 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ over 
+\begin_inset Formula $S$
+\end_inset
+
+ such that there exists a formula 
+\begin_inset Formula $\a$
+\end_inset
+
+ over 
+\begin_inset Formula $S$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\Gamma\not\underset{S}{\vdash}\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S$
+\end_inset
+
+ be a proof system and let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $S$
+\end_inset
+
+, then (
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is not consistent)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a formula 
+\begin_inset Formula $\a$
+\end_inset
+
+ over 
+\begin_inset Formula $S$
+\end_inset
+
+ satisfying
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(\Gamma\underset{S}{\vdash}\left(\neg\a\right)\right)\land\left(\Gamma\underset{S}{\vdash}\a\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S$
+\end_inset
+
+ be a proof system and let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $S$
+\end_inset
+
+, then (
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is consistent)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every finite 
+\begin_inset Formula $\Delta\subseteq\Gamma$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ is consistent).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Maximal consistent set of assumptions)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S$
+\end_inset
+
+ be a proof system, then a consistent set of assumptions 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ over 
+\begin_inset Formula $S$
+\end_inset
+
+ such that for every consistent set of assumptions 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ over 
+\begin_inset Formula $S$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\Gamma\subseteq\Delta$
+\end_inset
+
+ we have 
+\begin_inset Formula $\Gamma=\Delta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a maximal consistent set of assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Gamma\vdash\a$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\in\Gamma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a maximal consistent set of assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\a\in\Gamma\right)\lor\left(\neg\a\in\Gamma\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a maximal consistent set of assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a,\b$
+\end_inset
+
+ be formulas over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(\Gamma\vdash\left(\a\implies\b\right)\right)\iff\left(\left(\neg\a\in\Gamma\right)\lor\left(\b\in\Gamma\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a maximal consistent set of assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim (Lindenbaum's lemma) [Lindenbaum 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a consistent set of assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then there exists a maximal consistent set of assumptions 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Gamma\subseteq\Delta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a consistent set of assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then (
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is consistent)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem (Completeness theorem) [Post 1921]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\Gamma\underset{\hpc}{\vdash}\a\right)\impliedby\left(\Gamma\models\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\Gamma\vdash\a\right)\iff\left(\Gamma\models\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem (Compactness theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of assumptions over 
+\begin_inset Formula $\hpc$
+\end_inset
+
+, then (
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every finite 
+\begin_inset Formula $\Delta\subseteq\Gamma$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\ass}{\text{Ass}}
+{\text{Ass}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma\subseteq\wff$
+\end_inset
+
+, then 
+\begin_inset Formula $\ass\left(\Gamma\right)=\left\{ v\in\left\{ p_{i}\right\} \to\left\{ F,T\right\} \mid v\models\Gamma\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: The set 
+\begin_inset Formula $\left\{ \left(\left\{ p_{i}\right\} \to\left\{ F,T\right\} \right)\backslash\ass\left(\Gamma\right)\mid\Gamma\subseteq\wff\right\} $
+\end_inset
+
+ is a topology on 
+\begin_inset Formula $\left\{ p_{i}\right\} \to\left\{ F,T\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: The topology 
+\begin_inset Formula $\left\{ \left(\left\{ p_{i}\right\} \to\left\{ F,T\right\} \right)\backslash\ass\left(\Gamma\right)\mid\Gamma\subseteq\wff\right\} $
+\end_inset
+
+ is compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a simple undirected graph, let 
+\begin_inset Formula $f:V\to\wff$
+\end_inset
+
+ be injective and let 
+\begin_inset Formula $\left(v,u\right)\in E$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi_{G}:E\to\wff$
+\end_inset
+
+ defined by
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\varphi_{G}\left(\left(v,u\right)\right)="f\left(v\right)\implies f\left(u\right)"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a simple undirected graph and let 
+\begin_inset Formula $f:V\to\wff$
+\end_inset
+
+ be injective, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is 
+\begin_inset Formula $2$
+\end_inset
+
+-colorable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left\{ \varphi_{G}\left(e\right)\mid e\in E\right\} $
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a countable simple undirected graph, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is 
+\begin_inset Formula $2$
+\end_inset
+
+-colorable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every finite 
+\begin_inset Formula $G^{\prime}\le G$
+\end_inset
+
+ we have that 
+\begin_inset Formula $G^{\prime}$
+\end_inset
+
+ is 
+\begin_inset Formula $2$
+\end_inset
+
+-colorable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a countable simple undirected graph, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is 
+\begin_inset Formula $k$
+\end_inset
+
+-colorable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every finite 
+\begin_inset Formula $G^{\prime}\le G$
+\end_inset
+
+ we have that 
+\begin_inset Formula $G^{\prime}$
+\end_inset
+
+ is 
+\begin_inset Formula $k$
+\end_inset
+
+-colorable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Definable set of assignments)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $K\subseteq\left\{ p_{i}\right\} \to\left\{ F,T\right\} $
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $\Gamma\subseteq\wff$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $K=\ass\left(\Gamma\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\emptyset$
+\end_inset
+
+ is definable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left\{ p_{i}\right\} \to\left\{ F,T\right\} $
+\end_inset
+
+ is definable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: For every assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\left\{ v\right\} $
+\end_inset
+
+ is definable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: There exists 
+\begin_inset Formula $K\subseteq\left\{ p_{i}\right\} \to\left\{ F,T\right\} $
+\end_inset
+
+ that is not definable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $K_{\text{finite}}=\left\{ v\in\left\{ p_{i}\right\} \to\left\{ F,T\right\} \mid\left|v^{-1}\left(\left\{ T\right\} \right)\right|<\aleph_{0}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $K_{\text{finite}}$
+\end_inset
+
+ is not definable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Finitely definable set of assignments)
+\series default
+\color inherit
+: A set 
+\begin_inset Formula $K\subseteq\left\{ p_{i}\right\} \to\left\{ F,T\right\} $
+\end_inset
+
+ such that there exists a finite 
+\begin_inset Formula $\Gamma\subseteq\wff$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $K=\ass\left(\Gamma\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $K\subseteq\left\{ p_{i}\right\} \to\left\{ F,T\right\} $
+\end_inset
+
+, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $K$
+\end_inset
+
+ is definable and 
+\begin_inset Formula $K^{\mathcal{C}}$
+\end_inset
+
+ is definable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $K$
+\end_inset
+
+ is finitely definable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $K$
+\end_inset
+
+ is definable by a single proposition.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $C\subseteq\Sigma$
+\end_inset
+
+, let 
+\begin_inset Formula $R\subseteq\bigcup_{n=0}^{\infty}\P\left(\Sigma^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $F\subseteq\bigcup_{n=0}^{\infty}\left(\Sigma^{n}\to\Sigma\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(C,R,F\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Constant symbols in a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(C,R,F\right)$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $C$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Relation symbols in a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(C,R,F\right)$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Function symbols in a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(C,R,F\right)$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $F$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Finite vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ with a finite number of symbols.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Relational vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ without function symbols.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (First-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $\left(\left\{ x_{i}\mid i\in\bbn\right\} ,\left\{ "(",")"\right\} ,\left\{ \neg,\lor,\land,\implies\right\} ,\left\{ \forall,\exists\right\} ,\sigma\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Variables in first-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,P,C,A,\sigma\right)$
+\end_inset
+
+ be a first-order logic, then 
+\begin_inset Formula $X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Auxiliary symbols in first-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,P,C,A,\sigma\right)$
+\end_inset
+
+ be a first-order logic, then 
+\begin_inset Formula $P$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Boolean connectives in first-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,P,C,A,\sigma\right)$
+\end_inset
+
+ be a first-order logic, then 
+\begin_inset Formula $C$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Quantifiers in first-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,P,C,A,\sigma\right)$
+\end_inset
+
+ be a first-order logic, then 
+\begin_inset Formula $A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Signature of a first-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,P,C,A,\sigma\right)$
+\end_inset
+
+ be a first-order logic, then 
+\begin_inset Formula $\sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Terms over a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $X_{\left\{ x_{i}\mid i\in\bbn\right\} \cup\left\{ c_{i}\mid i\in\bbn\right\} ,\left\{ f_{i,n}\mid i,n\in\bbn\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem (Unique readability theorem for terms)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $t$
+\end_inset
+
+ be a term, then exactly one of the following holds
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $t$
+\end_inset
+
+ is a variable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $t$
+\end_inset
+
+ is a constant symbol.
+\end_layout
+
+\begin_layout Itemize
+There exists a unique function symbol 
+\begin_inset Formula $f_{i,n}$
+\end_inset
+
+ and terms 
+\begin_inset Formula $t_{1}\ldots t_{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $t=f\left(t_{1}\ldots t_{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $x$
+\end_inset
+
+ be a variable and let 
+\begin_inset Formula $\a\in\sigma$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall\left(\a,x\right)="\forall x\a"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\exists\left(\a,x\right)="\exists x\a"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Atomic formulas)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $\left\{ R_{n,i}\left(t_{1}\ldots t_{n}\right)\mid\left(i,n\in\bbn\right)\land\left(t_{1}\ldots t_{n}\text{ are terms}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Formulas over a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $X_{\left\{ R_{n,i}\left(t_{1}\ldots t_{n}\right)\mid\left(i,n\in\bbn\right)\land\left(t_{1}\ldots t_{n}\text{ are terms}\right)\right\} ,\left\{ \land,\lor,\neg,\implies,\forall,\exists\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem (Unique readability theorem for formulas)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula, then exactly one of the following holds
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\a$
+\end_inset
+
+ is an atomic formula.
+\end_layout
+
+\begin_layout Itemize
+There exists a unique formula 
+\begin_inset Formula $\b$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a="\left(\neg\b\right)"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exist unique formulas 
+\begin_inset Formula $\b,\g$
+\end_inset
+
+ and a Boolean operation 
+\begin_inset Formula $\circ$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a="\left(\b\circ\g\right)"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists a unique formula 
+\begin_inset Formula $\b$
+\end_inset
+
+ and a variable 
+\begin_inset Formula $x$
+\end_inset
+
+ and a quantifier 
+\begin_inset Formula $Q$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a="Qx\b"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\fv}{\text{FV}}
+{\text{FV}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Free variable in a term)
+\series default
+\color inherit
+: Define 
+\begin_inset Formula $\fv:\left\{ t\mid t\text{ is a term in the vocabulary }\sigma\right\} \to\P\left(\left\{ x_{i}\mid i\in\bbn\right\} \right)$
+\end_inset
+
+ by
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $c\in\sigma$
+\end_inset
+
+ be a constant symbol, then 
+\begin_inset Formula $\fv\left(c\right)=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $x\in\sigma$
+\end_inset
+
+ be a variable, then 
+\begin_inset Formula $\fv\left(x\right)=\left\{ x\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $t_{1}\ldots t_{n}$
+\end_inset
+
+ be terms and let 
+\begin_inset Formula $f\in\sigma$
+\end_inset
+
+ be a function symbol, then 
+\begin_inset Formula $\fv\left(f\left(t_{1}\ldots t_{n}\right)\right)=\bigcup\fv\left(t_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Free variable in a formula)
+\series default
+\color inherit
+: Define 
+\begin_inset Formula $\fv:\left\{ \varphi\mid\varphi\text{ is a formula in the vocabulary }\sigma\right\} \to\P\left(\left\{ x_{i}\mid i\in\bbn\right\} \right)$
+\end_inset
+
+ by
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $t_{1}\ldots t_{n}$
+\end_inset
+
+ be terms and let 
+\begin_inset Formula $R\in\sigma$
+\end_inset
+
+ be a relation symbol, then 
+\begin_inset Formula $\fv\left(R\left(t_{1}\ldots t_{n}\right)\right)=\bigcup\fv\left(t_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then 
+\begin_inset Formula $\fv\left(\neg\varphi\right)=\fv\left(\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\varphi,\psi$
+\end_inset
+
+ be formulas and let 
+\begin_inset Formula $\circ$
+\end_inset
+
+ be a Boolean operation, then 
+\begin_inset Formula $\fv\left(\varphi\circ\psi\right)=\fv\left(\varphi\right)\cup\fv\left(\psi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, let 
+\begin_inset Formula $x$
+\end_inset
+
+ be a variable and let 
+\begin_inset Formula $Q$
+\end_inset
+
+ be a quantifier, then 
+\begin_inset Formula $\fv\left(Qx\varphi\right)=\fv\left(\varphi\right)\backslash\left\{ x\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Closed formula)
+\series default
+\color inherit
+: A formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ such that 
+\begin_inset Formula $\fv\left(\varphi\right)=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Remark (Precedence of operations in first-order logic)
+\series default
+\color inherit
+: Define an order of operations
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\forall,\exists$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\neg$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\land,\lor$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\implies$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+\series bold
+\color purple
+Definition (Structure for a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $D\ne\emptyset$
+\end_inset
+
+, let 
+\begin_inset Formula $C:\left\{ c_{i}\right\} \to D$
+\end_inset
+
+, let 
+\begin_inset Formula $R:\left\{ R_{n,i}\right\} \to D^{n}$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $F:\left\{ f_{n,i}\right\} \to\left(D^{n}\to D\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(D,C\left(c_{0}\right),\ldots,R\left(R_{1,0}\right),\ldots,f\left(f_{0,0}\right)\ldots\right)$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Structure for a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(C,R,F\right)$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $D\ne\emptyset$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\mathcal{C}:C\to D$
+\end_inset
+
+, let 
+\begin_inset Formula $\mathcal{R}:R\to\P\left(D^{*}\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\mathcal{R}\left(r\right)\subseteq D^{n}$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and for all 
+\begin_inset Formula $r\subseteq\Sigma^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $\mathcal{F}:F\to\bigcup_{n=1}^{\infty}\left(D^{n}\to D\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\mathcal{F}\left(f\right)\in D^{n}\to D$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and for all 
+\begin_inset Formula $f\in\Sigma^{n}\to\Sigma$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(D,\mathcal{C}\left(C\right),\mathcal{R}\left(R\right),\mathcal{F}\left(F\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Domain of a structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\left(D,\mathcal{C}\left(C\right),\mathcal{R}\left(R\right),\mathcal{F}\left(F\right)\right)$
+\end_inset
+
+ be a structure, then 
+\begin_inset Formula $D$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ with domain 
+\begin_inset Formula $D$
+\end_inset
+
+, then 
+\begin_inset Formula $D^{M}=D$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Interpretation of the symbols in a vocabulary by a structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\left(D,\mathcal{C}\left(C\right),\mathcal{R}\left(R\right),\mathcal{F}\left(F\right)\right)$
+\end_inset
+
+ be a structure, then 
+\begin_inset Formula $\left(\mathcal{C}\left(C\right),\mathcal{R}\left(R\right),\mathcal{F}\left(F\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then 
+\begin_inset Formula $c^{M}=\mathcal{C}\left(c\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $r^{M}=\mathcal{R}\left(r\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $f^{M}=\mathcal{F}\left(f\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Assignment)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then 
+\begin_inset Formula $v:\left\{ x_{i}\mid i\in\bbn\right\} \to D^{M}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Value assignment to a term)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $c_{i}\in\sigma$
+\end_inset
+
+ be a constant symbol, then 
+\begin_inset Formula $\overline{v}\left(c_{i}\right)=c_{i}^{M}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $x_{i}\in\sigma$
+\end_inset
+
+ be a variable, then 
+\begin_inset Formula $\overline{v}\left(x_{i}\right)=v\left(x_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $t_{1}\ldots t_{n}$
+\end_inset
+
+ be terms and let 
+\begin_inset Formula $f\in\sigma$
+\end_inset
+
+ be a function symbol, then 
+\begin_inset Formula $\overline{v}\left(f\left(t_{1}\ldots t_{n}\right)\right)=f^{M}\left(\overline{v}\left(t_{1}\right)\ldots\overline{v}\left(t_{n}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (Coincidence lemma)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, let 
+\begin_inset Formula $v_{1},v_{2}$
+\end_inset
+
+ be assignments and let 
+\begin_inset Formula $t$
+\end_inset
+
+ be a term such that 
+\begin_inset Formula $\forall x\in\fv\left(t\right).v_{1}\left(x\right)=v_{2}\left(x\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{v_{1}}\left(t\right)=\overline{v_{2}}\left(t\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Modified assignment)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, let 
+\begin_inset Formula $x_{j}\in\sigma$
+\end_inset
+
+ be a variable and let 
+\begin_inset Formula $d\in D^{M}$
+\end_inset
+
+, then define the assignment
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $v\left[\nicefrac{d}{x_{j}}\right]\left(x_{i}\right)=\left\{ \begin{smallmatrix}v\left(x_{i}\right) &  & i\ne j\\
+d &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Truth value of a formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $t_{1}\ldots t_{n}$
+\end_inset
+
+ be terms and let 
+\begin_inset Formula $R\in\sigma$
+\end_inset
+
+ be a relation symbol, then 
+\begin_inset Formula $\left(\overline{v}\left(R\left(t_{1}\ldots t_{n}\right)\right)=T\right)\iff\left(\left(\overline{v}\left(t_{1}\right),\ldots,\overline{v}\left(t_{n}\right)\right)\in R^{M}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula, then 
+\begin_inset Formula $\overline{v}\left(\neg\a\right)=TT_{\neg}\left(\overline{v}\left(\a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\a,\b$
+\end_inset
+
+ be formulas and let 
+\begin_inset Formula $\circ$
+\end_inset
+
+ be a binary connective, then 
+\begin_inset Formula $\overline{v}\left(\a\circ\b\right)=TT_{\circ}\left(\overline{v}\left(\a\right),\overline{v}\left(\b\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then 
+\begin_inset Formula $\left(\overline{v}\left(\exists x\varphi\right)=T\right)\iff\left(\exists d\in D^{M}\left(\overline{v\left[\nicefrac{d}{x}\right]}\left(\varphi\right)=T\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then 
+\begin_inset Formula $\left(\overline{v}\left(\forall x\varphi\right)=T\right)\iff\left(\forall d\in D^{M}\left(\overline{v\left[\nicefrac{d}{x}\right]}\left(\varphi\right)=T\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (Coincidence lemma)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, let 
+\begin_inset Formula $v_{1},v_{2}$
+\end_inset
+
+ be assignments and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula such that 
+\begin_inset Formula $\forall x\in\fv\left(\varphi\right).v_{1}\left(x\right)=v_{2}\left(x\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{v_{1}}\left(\varphi\right)=\overline{v_{2}}\left(\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Formula satisfied in a structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ such that 
+\begin_inset Formula $\overline{v}\left(\varphi\right)=T$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula satisfied in 
+\begin_inset Formula $M$
+\end_inset
+
+, then 
+\begin_inset Formula $M,v\models\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (
+\begin_inset Formula $t$
+\end_inset
+
+-model of a formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment such that 
+\begin_inset Formula $M,v\models\varphi$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(M,v\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Set of formulas satisfied in a structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, then a set of formulas 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\varphi\in\Gamma$
+\end_inset
+
+ we have 
+\begin_inset Formula $\overline{v}\left(\varphi\right)=T$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment and let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas satisfied in 
+\begin_inset Formula $M$
+\end_inset
+
+, then 
+\begin_inset Formula $M,v\models\Gamma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Satisfiable formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ such that there exists a structure 
+\begin_inset Formula $M$
+\end_inset
+
+ and an assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ such that 
+\begin_inset Formula $M,v\models\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\tmodels}{\stackrel{t}{\models}}
+{\stackrel{t}{\models}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula such that for every 
+\begin_inset Formula $t$
+\end_inset
+
+-model 
+\begin_inset Formula $\left(M,v\right)$
+\end_inset
+
+ of 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\left(M,v\right)$
+\end_inset
+
+ is a 
+\begin_inset Formula $t$
+\end_inset
+
+-model of 
+\begin_inset Formula $\varphi$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\tmodels\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (
+\begin_inset Formula $t$
+\end_inset
+
+-equivalent formulas)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then formulas 
+\begin_inset Formula $\varphi,\psi$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left\{ \psi\right\} \tmodels\varphi$
+\end_inset
+
+ and 
+\begin_inset Formula $\left\{ \varphi\right\} \tmodels\psi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (
+\begin_inset Formula $t$
+\end_inset
+
+-valid formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ such that for every structure 
+\begin_inset Formula $M$
+\end_inset
+
+ on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and for every assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\left(M,v\right)$
+\end_inset
+
+ is a 
+\begin_inset Formula $t$
+\end_inset
+
+-model of 
+\begin_inset Formula $\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a 
+\begin_inset Formula $t$
+\end_inset
+
+-valid formula, then 
+\begin_inset Formula $\tmodels\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Formula true in a structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ such that for every assignment 
+\begin_inset Formula $v$
+\end_inset
+
+ we have 
+\begin_inset Formula $M,v\models\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula true in 
+\begin_inset Formula $M$
+\end_inset
+
+, then 
+\begin_inset Formula $M\models\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (
+\begin_inset Formula $v$
+\end_inset
+
+-model of a formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then a structure 
+\begin_inset Formula $M$
+\end_inset
+
+ such that 
+\begin_inset Formula $M\models\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Set of formulas true in a structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then a set of formulas 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\varphi\in\Gamma$
+\end_inset
+
+ we have 
+\begin_inset Formula $M\models\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas true in 
+\begin_inset Formula $M$
+\end_inset
+
+, then 
+\begin_inset Formula $M\models\Gamma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (
+\begin_inset Formula $v$
+\end_inset
+
+-satisfiable formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ such that there exists a structure 
+\begin_inset Formula $M$
+\end_inset
+
+ such that 
+\begin_inset Formula $M\models\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\vmodels}{\stackrel{v}{\models}}
+{\stackrel{v}{\models}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula such that for every 
+\begin_inset Formula $v$
+\end_inset
+
+-model 
+\begin_inset Formula $M$
+\end_inset
+
+ of 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ we have that 
+\begin_inset Formula $M$
+\end_inset
+
+ is a 
+\begin_inset Formula $v$
+\end_inset
+
+-model of 
+\begin_inset Formula $\varphi$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\vmodels\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (
+\begin_inset Formula $v$
+\end_inset
+
+-equivalent formulas)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then formulas 
+\begin_inset Formula $\varphi,\psi$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left\{ \psi\right\} \vmodels\varphi$
+\end_inset
+
+ and 
+\begin_inset Formula $\left\{ \varphi\right\} \vmodels\psi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (
+\begin_inset Formula $v$
+\end_inset
+
+-valid formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ such that for every structure 
+\begin_inset Formula $M$
+\end_inset
+
+ on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ we have that 
+\begin_inset Formula $M$
+\end_inset
+
+ is a 
+\begin_inset Formula $v$
+\end_inset
+
+-model of 
+\begin_inset Formula $\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a 
+\begin_inset Formula $v$
+\end_inset
+
+-valid formula, then 
+\begin_inset Formula $\vmodels\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then 
+\begin_inset Formula $\left(\vmodels\varphi\right)\iff\left(\tmodels\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a valid formula, then 
+\begin_inset Formula $\exists x\varphi$
+\end_inset
+
+ is valid and 
+\begin_inset Formula $\forall x\varphi$
+\end_inset
+
+ is valid.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula such that 
+\begin_inset Formula $\forall x\varphi$
+\end_inset
+
+ is valid, then 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is valid.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then 
+\begin_inset Formula $\left(\Gamma\tmodels\varphi\right)\implies\left(\Gamma\vmodels\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Sentence)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ such that 
+\begin_inset Formula $\fv\left(\varphi\right)=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of sentences and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then 
+\begin_inset Formula $\left(\Gamma\tmodels\varphi\right)\impliedby\left(\Gamma\vmodels\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then (
+\begin_inset Formula $\Gamma\cup\left\{ \varphi\right\} $
+\end_inset
+
+ is 
+\begin_inset Formula $t$
+\end_inset
+
+-satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\Gamma\not\tmodels\neg\varphi$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi,\psi$
+\end_inset
+
+ be formulas, then (
+\begin_inset Formula $\varphi,\psi$
+\end_inset
+
+ are 
+\begin_inset Formula $t$
+\end_inset
+
+-equivalent)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\varphi\iff\psi\right)$
+\end_inset
+
+ is valid).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Universal closure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula such that 
+\begin_inset Formula $\fv\left(\varphi\right)=\left\{ x_{1}\ldots x_{n}\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi^{\forall}=\forall x_{1}\forall x_{2}\ldots\forall x_{n}\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Existential closure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula such that 
+\begin_inset Formula $\fv\left(\varphi\right)=\left\{ x_{1}\ldots x_{n}\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi^{\exists}=\exists x_{1}\exists x_{2}\ldots\exists x_{n}\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas, then 
+\begin_inset Formula $\Gamma^{\forall}=\left\{ \varphi^{\forall}\mid\varphi\in\Gamma\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula and let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure, then (
+\begin_inset Formula $\varphi^{\forall}$
+\end_inset
+
+ is satisfied in 
+\begin_inset Formula $M$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $M\models\varphi$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then 
+\begin_inset Formula $\left(\Gamma\vmodels\varphi\right)\iff\left(\Gamma^{\forall}\vmodels\varphi^{\forall}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Isomorphism between structures)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $M,N$
+\end_inset
+
+ be structures over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then an injective and surjective 
+\begin_inset Formula $G:D^{M}\to D^{N}$
+\end_inset
+
+ such that
+\end_layout
+
+\begin_layout Itemize
+For every constant symbol 
+\begin_inset Formula $c\in\sigma$
+\end_inset
+
+ we have 
+\begin_inset Formula $G\left(c^{M}\right)=c^{N}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every function symbol 
+\begin_inset Formula $f\in\sigma$
+\end_inset
+
+ and for all 
+\begin_inset Formula $a_{1}\ldots a_{n}\in D^{M}$
+\end_inset
+
+ we have 
+\begin_inset Formula $G\left(f^{M}\left(a_{1}\ldots a_{n}\right)\right)=f^{N}\left(G\left(a_{1}\right)\ldots G\left(a_{n}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every relation symbol 
+\begin_inset Formula $R\in\sigma$
+\end_inset
+
+ and for all 
+\begin_inset Formula $a_{1}\ldots a_{n}\in D^{M}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(\left(a_{1}\ldots a_{n}\right)\in R^{M}\right)\iff\left(\left(G\left(a_{1}\right)\ldots G\left(a_{n}\right)\right)\in R^{N}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Isomorphic structures)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then structures 
+\begin_inset Formula $M,N$
+\end_inset
+
+ over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ such that there exists an isomorphism 
+\begin_inset Formula $G$
+\end_inset
+
+ from 
+\begin_inset Formula $M$
+\end_inset
+
+ to 
+\begin_inset Formula $N$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $M,N$
+\end_inset
+
+ be isomorphic structures over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then 
+\begin_inset Formula $M\cong N$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $M,N$
+\end_inset
+
+ be isomorphic structures over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a sentence, then 
+\begin_inset Formula $\left(M\models\varphi\right)\iff\left(N\models\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary with a binary equality relation 
+\begin_inset Formula $\text{Id}$
+\end_inset
+
+, then for every structure 
+\begin_inset Formula $M$
+\end_inset
+
+ we define 
+\begin_inset Formula $\text{Id}^{M}=\text{Id}_{M}$
+\end_inset
+
+ and denote the relation by 
+\begin_inset Formula $=$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Remark
+\series default
+\color inherit
+: Unless stated otherwise, from here on all vocabularies are equality-free.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Substitution of a term for a variable)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $r,s$
+\end_inset
+
+ be terms and let 
+\begin_inset Formula $x$
+\end_inset
+
+ be a variable, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $s$
+\end_inset
+
+ is a constant symbol, then 
+\begin_inset Formula $s\left[\nicefrac{r}{x}\right]=s$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $s=x$
+\end_inset
+
+, then 
+\begin_inset Formula $s\left[\nicefrac{r}{x}\right]=r$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $s\ne x$
+\end_inset
+
+ is a variable, then 
+\begin_inset Formula $s\left[\nicefrac{r}{x}\right]=s$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $s=f\left(t_{1}\ldots t_{n}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $s\left[\nicefrac{r}{x}\right]=f\left(t_{1}\left[\nicefrac{r}{x}\right]\ldots t_{n}\left[\nicefrac{r}{x}\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Substitution of a term in a formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, let 
+\begin_inset Formula $r$
+\end_inset
+
+ be a term and let 
+\begin_inset Formula $x$
+\end_inset
+
+ be a variable, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=R\left(t_{1}\ldots t_{n}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi\left[\nicefrac{r}{x}\right]=R\left(t_{1}\left[\nicefrac{r}{x}\right]\ldots t_{n}\left[\nicefrac{r}{x}\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\neg\a$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi\left[\nicefrac{r}{x}\right]=\neg\left(\a\left[\nicefrac{r}{x}\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\a\circ\b$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi\left[\nicefrac{r}{x}\right]=\a\left[\nicefrac{r}{x}\right]\circ\b\left[\nicefrac{r}{x}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\forall x\a$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi\left[\nicefrac{r}{x}\right]=\forall x\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\exists x\a$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi\left[\nicefrac{r}{x}\right]=\exists x\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\forall y\a$
+\end_inset
+
+ where 
+\begin_inset Formula $x\ne y$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi\left[\nicefrac{r}{x}\right]=\forall y\left(\a\left[\nicefrac{r}{x}\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\exists y\a$
+\end_inset
+
+ where 
+\begin_inset Formula $x\ne y$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi\left[\nicefrac{r}{x}\right]=\exists y\left(\a\left[\nicefrac{r}{x}\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Term free for substitution in a formula)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula and let 
+\begin_inset Formula $x$
+\end_inset
+
+ be a variable, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=R\left(t_{1}\ldots t_{n}\right)$
+\end_inset
+
+, then a term 
+\begin_inset Formula $r$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\neg\a$
+\end_inset
+
+, then a term 
+\begin_inset Formula $r$
+\end_inset
+
+ where 
+\begin_inset Formula $r$
+\end_inset
+
+ is free for substitution in 
+\begin_inset Formula $\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\a\circ\b$
+\end_inset
+
+, then a term 
+\begin_inset Formula $r$
+\end_inset
+
+ where 
+\begin_inset Formula $r$
+\end_inset
+
+ is free for substitution in 
+\begin_inset Formula $\a$
+\end_inset
+
+ and in 
+\begin_inset Formula $\b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\forall y\a$
+\end_inset
+
+ and 
+\begin_inset Formula $x$
+\end_inset
+
+ does not occur or is not free in 
+\begin_inset Formula $\varphi$
+\end_inset
+
+, then a term 
+\begin_inset Formula $r$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\exists y\a$
+\end_inset
+
+ and 
+\begin_inset Formula $x$
+\end_inset
+
+ does not occur or is not free in 
+\begin_inset Formula $\varphi$
+\end_inset
+
+, then a term 
+\begin_inset Formula $r$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\forall y\a$
+\end_inset
+
+ and 
+\begin_inset Formula $x\in\fv\left(\varphi\right)$
+\end_inset
+
+, then a term 
+\begin_inset Formula $r$
+\end_inset
+
+ where 
+\begin_inset Formula $r$
+\end_inset
+
+ is free for substitution in 
+\begin_inset Formula $\a$
+\end_inset
+
+ and 
+\begin_inset Formula $y\notin\fv\left(r\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\exists y\a$
+\end_inset
+
+ and 
+\begin_inset Formula $x\in\fv\left(\varphi\right)$
+\end_inset
+
+, then a term 
+\begin_inset Formula $r$
+\end_inset
+
+ where 
+\begin_inset Formula $r$
+\end_inset
+
+ is free for substitution in 
+\begin_inset Formula $\a$
+\end_inset
+
+ and 
+\begin_inset Formula $y\notin\fv\left(r\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Variable with a bound occurrence)
+\series default
+\color inherit
+: Define 
+\begin_inset Formula $f:\left\{ \text{formulas}\right\} \to\P\left(\left\{ x_{i}\right\} \right)$
+\end_inset
+
+ by
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=R\left(t_{1}\ldots t_{n}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(\varphi\right)=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\neg\a$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(\varphi\right)=f\left(\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\a\circ\b$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(\varphi\right)=f\left(\a\right)\cup f\left(\b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\forall x\a$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(\varphi\right)=f\left(\a\right)\cup\left\{ x\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\varphi=\exists y\a$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(\varphi\right)=f\left(\a\right)\cup\left\{ y\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, let 
+\begin_inset Formula $x$
+\end_inset
+
+ be a variable and let 
+\begin_inset Formula $r$
+\end_inset
+
+ be a term, then (
+\begin_inset Formula $r$
+\end_inset
+
+ is free for substitution in 
+\begin_inset Formula $\varphi$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $y\in\fv\left(r\right)$
+\end_inset
+
+ no new bound occurrence of 
+\begin_inset Formula $y$
+\end_inset
+
+ is created in 
+\begin_inset Formula $\varphi\left[\nicefrac{r}{x}\right]$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $s$
+\end_inset
+
+ be a term, let 
+\begin_inset Formula $x$
+\end_inset
+
+ be a variable and let 
+\begin_inset Formula $r$
+\end_inset
+
+ be a term, then define the assignment 
+\begin_inset Formula $v\left[\nicefrac{\overline{v}\left(r\right)}{x}\right]\left(y\right)=\left\{ \begin{smallmatrix}v\left(y\right) &  & x\ne y\\
+\overline{v}\left(r\right) &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary (Substitution lemma for terms)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $s$
+\end_inset
+
+ be a term, let 
+\begin_inset Formula $x$
+\end_inset
+
+ be a variable and let 
+\begin_inset Formula $r$
+\end_inset
+
+ be a term, then 
+\begin_inset Formula $\overline{v}\left(s\left[\nicefrac{r}{x}\right]\right)=\overline{v\left[\nicefrac{\overline{v}\left(r\right)}{x}\right]}\left(s\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary (Substitution lemma for formulas)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, let 
+\begin_inset Formula $x$
+\end_inset
+
+ be a variable and let 
+\begin_inset Formula $r$
+\end_inset
+
+ be a term free for substitution in 
+\begin_inset Formula $\varphi$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{v}\left(\varphi\left[\nicefrac{r}{x}\right]\right)=\overline{v\left[\nicefrac{\overline{v}\left(r\right)}{x}\right]}\left(\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, let 
+\begin_inset Formula $x$
+\end_inset
+
+ be a variable and let 
+\begin_inset Formula $y$
+\end_inset
+
+ be a variable free for substitution in 
+\begin_inset Formula $\varphi$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{v}\left(\varphi\right)=\overline{v\left[\nicefrac{v\left(x\right)}{y}\right]}\left(\varphi\left[\nicefrac{y}{x}\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim (Renaming of bound variables)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula and let 
+\begin_inset Formula $y$
+\end_inset
+
+ be a variable that does not occur in 
+\begin_inset Formula $\varphi$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\exists x\varphi\right)\equiv^{t}\left(\exists y\left(\varphi\left[\nicefrac{y}{x}\right]\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\forall x\varphi\right)\equiv^{t}\left(\forall y\left(\varphi\left[\nicefrac{y}{x}\right]\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\pnf}{\text{PNF}}
+{\text{PNF}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Prenex normal form, 
+\begin_inset Formula $\text{\pnf}$
+\end_inset
+
+)
+\series default
+\color inherit
+: 
+\begin_inset Formula $X_{\left\{ \varphi\mid\varphi\text{ is a quantifier-free formula}\right\} ,\left\{ \forall,\exists\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then (
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is in 
+\begin_inset Formula $\pnf$
+\end_inset
+
+ form)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a quantifier-free formula 
+\begin_inset Formula $\a$
+\end_inset
+
+ and variables 
+\begin_inset Formula $x_{1}\ldots x_{n}$
+\end_inset
+
+ and quantifiers 
+\begin_inset Formula $Q_{1}\ldots Q_{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\varphi=Q_{1}x_{1}\ldots Q_{n}x_{n}\a$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi,\psi$
+\end_inset
+
+ be formulas, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\forall x\left(\varphi\land\psi\right)\right)\equiv^{t}\left(\left(\forall x\varphi\right)\land\left(\forall x\psi\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\exists x\left(\varphi\lor\psi\right)\right)\equiv^{t}\left(\left(\exists x\varphi\right)\lor\left(\exists x\psi\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $x\notin\fv\left(\psi\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\left(\forall x\varphi\right)\lor\psi\right)\equiv^{t}\left(\forall x\left(\varphi\lor\psi\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $x\notin\fv\left(\psi\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\left(\exists x\varphi\right)\land\psi\right)\equiv^{t}\left(\exists x\left(\varphi\land\psi\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\neg\left(\forall x\varphi\right)\right)\equiv^{t}\left(\exists x\left(\neg\varphi\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\neg\left(\exists x\varphi\right)\right)\equiv^{t}\left(\forall x\left(\neg\varphi\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem (Prenex normal form theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then there exists a formula 
+\begin_inset Formula $\a$
+\end_inset
+
+ in 
+\begin_inset Formula $\pnf$
+\end_inset
+
+ form such that 
+\begin_inset Formula $\varphi\equiv^{t}\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Universal sentence)
+\series default
+\color inherit
+: A sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ such that there exists a quantifier-free formula 
+\begin_inset Formula $\a$
+\end_inset
+
+ where 
+\begin_inset Formula $\fv\left(\a\right)=\left\{ x_{1}\ldots x_{n}\right\} $
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\varphi=\forall x_{1}\ldots\forall x_{n}\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Existential sentence)
+\series default
+\color inherit
+: A sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ such that there exists a quantifier-free formula 
+\begin_inset Formula $\a$
+\end_inset
+
+ where 
+\begin_inset Formula $\fv\left(\a\right)=\left\{ x_{1}\ldots x_{n}\right\} $
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\varphi=\exists x_{1}\ldots\exists x_{n}\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and let 
+\begin_inset Formula $c\notin\sigma$
+\end_inset
+
+ be a constant symbol, then (
+\begin_inset Formula $\exists x\varphi$
+\end_inset
+
+ is satisfiable over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\varphi\left[\nicefrac{c}{x}\right]$
+\end_inset
+
+ is satisfiable over 
+\begin_inset Formula $\sigma\cup\left\{ c\right\} $
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula over a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then (
+\begin_inset Formula $\forall y_{1}\ldots\forall y_{n}\exists x\varphi$
+\end_inset
+
+ is satisfiable over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\forall y_{1}\ldots\forall y_{n}\left(\varphi\left[\nicefrac{f\left(y_{1}\ldots y_{n}\right)}{x}\right]\right)$
+\end_inset
+
+ is satisfiable over the vocabulary 
+\begin_inset Formula $\sigma\cup\left\{ f\right\} $
+\end_inset
+
+ where 
+\begin_inset Formula $f$
+\end_inset
+
+ is an 
+\begin_inset Formula $n$
+\end_inset
+
+-ary function).
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\sk}{\text{sk}}
+{\text{sk}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\fol}{\text{FOLWFF}}
+{\text{FOLWFF}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem [Skolem 1920]
+\series default
+\color inherit
+: There exists an algorithm 
+\begin_inset Formula $\sk$
+\end_inset
+
+ that receives a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ over a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and returns a universal sentence over a vocabulary 
+\begin_inset Formula $\sigma^{\prime}$
+\end_inset
+
+ such that (
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\sk\left(\varphi\right)$
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Skolemization of a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then the minimal vocabulary over which 
+\begin_inset Formula $\sk\left(\varphi\right)$
+\end_inset
+
+ is defined.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Algorithm (First-order logic to propositional calculus)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $f:\left\{ \text{closed atomic formulas}\right\} \to\left\{ p_{i}\mid i\in\bbn\right\} $
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a closed quantifier-free formula, then 
+\begin_inset Formula $\fol\left(\varphi\right)$
+\end_inset
+
+ traverses 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ and replaces every atomic formula 
+\begin_inset Formula $t$
+\end_inset
+
+ in it by 
+\begin_inset Formula $f\left(t\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $f:\left\{ \text{closed atomic formulas}\right\} \to\left\{ p_{i}\mid i\in\bbn\right\} $
+\end_inset
+
+ be invertible and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a closed quantifier-free formula, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\fol\left(\varphi\right)$
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is valid)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\fol\left(\varphi\right)$
+\end_inset
+
+ is a tautology).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a closed quantifier-free formula composed of the atomic formulas 
+\begin_inset Formula $\a_{1}\ldots\a_{k}$
+\end_inset
+
+, define an assignment of 
+\begin_inset Formula $\wff$
+\end_inset
+
+ by 
+\begin_inset Formula $v\left(p_{i}\right)=\left(M\models\a_{i}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(M\models\varphi\right)\iff\left(\overline{v}\left(\text{FOLWFF}\left(\varphi\right)\right)=T\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Closed term)
+\series default
+\color inherit
+: A term without variables.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Herbrand structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then a structure 
+\begin_inset Formula $M$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $a\in D^{M}$
+\end_inset
+
+ there exists a closed term 
+\begin_inset Formula $\a$
+\end_inset
+
+ such that 
+\begin_inset Formula $\a^{M}=a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\a,\b$
+\end_inset
+
+ be distinct closed terms, then 
+\begin_inset Formula $\a^{M}\ne\b^{M}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a countable vocabulary and let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a Herbrand structure of 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then 
+\begin_inset Formula $D^{M}$
+\end_inset
+
+ is countable.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Remark
+\series default
+\color inherit
+: From the definition of a Herbrand structure it follows that we can write 
+\begin_inset Formula $D^{M}=\left\{ \varphi\mid\varphi\text{ is a variable-free term in }\sigma\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary with a constant symbol, then there exists a Herbrand structure 
+\begin_inset Formula $M$
+\end_inset
+
+ on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a Herbrand structure over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment such that 
+\begin_inset Formula $v\left(x_{i}\right)=t_{i}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $r$
+\end_inset
+
+ be a term where 
+\begin_inset Formula $\fv\left(r\right)=\left\{ x_{1}\ldots x_{n}\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{v}\left(r\right)=r\left[\nicefrac{t_{1}}{x_{1}},\ldots,\nicefrac{t_{n}}{x_{n}}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula where 
+\begin_inset Formula $\fv\left(\varphi\right)=\left\{ x_{1}\ldots x_{n}\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\left(M,v\models\varphi\right)\iff\left(M\models\varphi\left[\nicefrac{t_{1}}{x_{1}},\ldots,\nicefrac{t_{n}}{x_{n}}\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then (
+\begin_inset Formula $\exists x\varphi$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a closed term 
+\begin_inset Formula $s$
+\end_inset
+
+ such that 
+\begin_inset Formula $\varphi\left[\nicefrac{s}{x}\right]$
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula such that 
+\begin_inset Formula $\exists x\varphi$
+\end_inset
+
+ is a sentence, then (
+\begin_inset Formula $\exists x\varphi$
+\end_inset
+
+ is valid)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a closed term 
+\begin_inset Formula $s$
+\end_inset
+
+ such that 
+\begin_inset Formula $\varphi\left[\nicefrac{s}{x}\right]$
+\end_inset
+
+ is valid).
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then (
+\begin_inset Formula $\forall x\varphi$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left\{ \varphi\left[\nicefrac{s}{x}\right]\mid s\text{ is a closed term}\right\} $
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula such that 
+\begin_inset Formula $\forall x\varphi$
+\end_inset
+
+ is a sentence, then (
+\begin_inset Formula $\forall x\varphi$
+\end_inset
+
+ is valid)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every variable-free term 
+\begin_inset Formula $s$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\varphi\left[\nicefrac{s}{x}\right]$
+\end_inset
+
+ is valid).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem [Herbrand 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a universal sentence, then (
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is satisfiable in a Herbrand structure).
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\gi}{\text{GroundInstance}}
+{\text{GroundInstance}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Ground instances)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a quantifier-free formula where 
+\begin_inset Formula $\fv\left(\varphi\right)=\left\{ x_{1}\ldots x_{n}\right\} $
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\gi\left(\forall x_{1}\ldots\forall x_{n}\varphi\right)=\left\{ \varphi\left[\nicefrac{s_{1}}{x_{1}},\ldots,\nicefrac{s_{n}}{x_{n}}\right]\mid s_{1}\ldots s_{n}\text{ are variable-free terms}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of universal sentences, then 
+\begin_inset Formula $\gi\left(\Gamma\right)=\bigcup_{\varphi\in\Gamma}\gi\left(\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of closed quantifier-free sentences, then (
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable in a Herbrand structure).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem [Herbrand 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of universal sentences, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable in a Herbrand structure.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\gi\left(\Gamma\right)$
+\end_inset
+
+ is satisfiable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\gi\left(\Gamma\right)$
+\end_inset
+
+ is satisfiable in a Herbrand structure.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem (Compactness theorem) [Gödel 1930, Maltsev 1936]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every finite 
+\begin_inset Formula $\Delta\subseteq\Gamma$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\Gamma\tmodels\varphi$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a finite 
+\begin_inset Formula $\Delta\subseteq\Gamma$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Delta\tmodels\varphi$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\Gamma\vmodels\varphi$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a finite 
+\begin_inset Formula $\Delta\subseteq\Gamma$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Delta\vmodels\varphi$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x,y$
+\end_inset
+
+ be variables, then there does not exist a set of formulas 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ over 
+\begin_inset Formula $\left\{ E\left(\cdot,\cdot\right)\right\} $
+\end_inset
+
+ satisfying (
+\begin_inset Formula $M\models\Gamma$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there is a path in 
+\begin_inset Formula $M$
+\end_inset
+
+ from 
+\begin_inset Formula $x$
+\end_inset
+
+ to 
+\begin_inset Formula $y$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem [Herbrand 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary with a constant and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a quantifier-free formula over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then (
+\begin_inset Formula $\exists x\varphi$
+\end_inset
+
+ is valid)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exist closed terms 
+\begin_inset Formula $t_{1}\ldots t_{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\varphi\left[\nicefrac{t_{1}}{x}\right]\lor\ldots\lor\varphi\left[\nicefrac{t_{n}}{x}\right]$
+\end_inset
+
+ is valid).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Henkin structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then a structure 
+\begin_inset Formula $H$
+\end_inset
+
+ over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $a\in D^{H}$
+\end_inset
+
+ there exists a closed term 
+\begin_inset Formula $t$
+\end_inset
+
+ such that 
+\begin_inset Formula $t^{H}=a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\m}{\mathcal{M}}
+{\mathcal{M}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Standard model of the natural numbers)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ c_{0},c_{1},f_{+},f_{\times},R_{>}\right\} $
+\end_inset
+
+ be a vocabulary with equality, then a structure 
+\begin_inset Formula $\m_{\bbn}$
+\end_inset
+
+ such that
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $D^{\m_{\bbn}}=\bbn$
+\end_inset
+
+ and 
+\begin_inset Formula $c_{0}^{\m_{\bbn}}=0$
+\end_inset
+
+ and 
+\begin_inset Formula $c_{1}^{\m_{\bbn}}=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f_{+}^{\m_{\bbn}}\left(a,b\right)=a+b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f_{\times}^{\m_{\bbn}}\left(a,b\right)=a\times b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\left(a,b\right)\in R_{>}^{\m_{\bbn}}\right)\iff\left(a>b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\at}{\text{AT}}
+{\text{AT}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (True arithmetic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ c_{0},c_{1},f_{+},f_{\times},R_{>}\right\} $
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $\at=\left\{ \a\mid\left(\m_{\bbn}\models\a\right)\land\left(\fv\left(\a\right)=\emptyset\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Nonstandard model of the natural numbers)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ c_{0},c_{1},f_{+},f_{\times},R_{>}\right\} $
+\end_inset
+
+ be a vocabulary, then a structure 
+\begin_inset Formula $M$
+\end_inset
+
+ such that 
+\begin_inset Formula $M\models\at$
+\end_inset
+
+ and 
+\begin_inset Formula $M$
+\end_inset
+
+ is not isomorphic to 
+\begin_inset Formula $\m_{\bbn}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a nonstandard model of the natural numbers, then 
+\begin_inset Formula $\left|D^{M}\right|\ge\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Cardinality of a structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|M\right|=\left|D^{M}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem (Downward Löwenheim-Skolem theorem) [Löwenheim 1915, Skolem 1920]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then (
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists an at most countable structure 
+\begin_inset Formula $M$
+\end_inset
+
+ in which 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem (Upward Löwenheim-Skolem theorem) [Maltsev 1936]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a countable structure and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ where 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is satisfiable in 
+\begin_inset Formula $M$
+\end_inset
+
+, then for every infinite cardinality 
+\begin_inset Formula $\kappa$
+\end_inset
+
+ there exists a structure 
+\begin_inset Formula $M^{\prime}$
+\end_inset
+
+ of cardinality 
+\begin_inset Formula $\kappa$
+\end_inset
+
+ such that 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is satisfiable in 
+\begin_inset Formula $M^{\prime}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\kappa$
+\end_inset
+
+ be an infinite cardinality, then there does not exist a set of formulas 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left(\left|M\right|=\kappa\right)\iff\left(M\models\Gamma\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Remark
+\series default
+\color inherit
+: The 
+\begin_inset Formula $\text{ZFC}$
+\end_inset
+
+ axioms are formulated in first-order logic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: There exists a countable model of set theory.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\valid}{\text{VALID}}
+{\text{VALID}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\halt}{\text{HALT}}
+{\text{HALT}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\valid=\left\{ \left<\sigma,\varphi\right>\mid\left(\varphi\text{ is a formula over }\sigma\right)\land\left(\varphi\text{ is valid}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem (Algorithm for checking validity)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $\valid\in\re$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem [Church 1936, Turing 1936]
+\series default
+\color inherit
+: 
+\begin_inset Formula $\halt\le_{m}\valid$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\valid\notin\r$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Problem (Tiling problem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R_{1}\ldots R_{n}$
+\end_inset
+
+ be squares with side length 1 and each of their sides colored in a color, then whether 
+\begin_inset Formula $\bbr_{\ge0}^{2}$
+\end_inset
+
+ can be tiled by the squares where every two adjacent squares share a color on their joining side.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Problem (Tiling problem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $k\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $R:\left[k\right]^{2}\times\left\{ \text{left},\text{right},\text{above},\text{below}\right\} \to\left\{ \text{yes},\text{no}\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $f:\bbn^{2}\to\left[k\right]$
+\end_inset
+
+ such that
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $m\in\bbn$
+\end_inset
+
+ and for all 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ we have 
+\begin_inset Formula $R\left(f\left(\begin{smallmatrix}n\\
+m
+\end{smallmatrix}\right),f\left(\begin{smallmatrix}n-1\\
+m
+\end{smallmatrix}\right),\text{left}\right)=\text{yes}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $m,n\in\bbn$
+\end_inset
+
+ we have 
+\begin_inset Formula $R\left(f\left(\begin{smallmatrix}n\\
+m
+\end{smallmatrix}\right),f\left(\begin{smallmatrix}n+1\\
+m
+\end{smallmatrix}\right),\text{right}\right)=\text{yes}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $m,n\in\bbn$
+\end_inset
+
+ we have 
+\begin_inset Formula $R\left(f\left(\begin{smallmatrix}n\\
+m
+\end{smallmatrix}\right),f\left(\begin{smallmatrix}n\\
+m+1
+\end{smallmatrix}\right),\text{above}\right)=\text{yes}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $m\in\bbn_{+}$
+\end_inset
+
+ and for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ we have 
+\begin_inset Formula $R\left(f\left(\begin{smallmatrix}n\\
+m
+\end{smallmatrix}\right),f\left(\begin{smallmatrix}n\\
+m-1
+\end{smallmatrix}\right),\text{below}\right)=\text{yes}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\tiling}{\text{TILING}}
+{\text{TILING}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\tiling=\left\{ \left(n,R,f\right)\mid f\text{ is a solution to the tiling problem for }R\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: 
+\begin_inset Formula $\valid\le_{m}\tiling$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\tiling\notin\r$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Congruence relation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then a binary relation symbol 
+\begin_inset Formula $E\in\sigma$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+Reflexive: 
+\begin_inset Formula $\forall x\left(E\left(x,x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Symmetric: 
+\begin_inset Formula $\forall x\forall y\left(E\left(x,y\right)\implies E\left(y,x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Transitive: 
+\begin_inset Formula $\forall x\forall y\forall z\left(\left(E\left(x,y\right)\land E\left(y,z\right)\right)\implies E\left(x,z\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every function symbol 
+\begin_inset Formula $f\in\sigma$
+\end_inset
+
+ we have 
+\begin_inset Formula $\forall x_{1}\ldots\forall x_{n}\forall y_{1}\ldots\forall y_{n}\left(\left(\bigwedge_{i=1}^{n}E\left(x_{i},y_{i}\right)\right)\implies E\left(f\left(x_{1}\ldots x_{n}\right),f\left(y_{1}\ldots y_{n}\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every relation symbol 
+\begin_inset Formula $R\in\sigma$
+\end_inset
+
+ we have 
+\begin_inset Formula $\forall x_{1}\ldots\forall x_{n}\forall y_{1}\ldots\forall y_{n}\left(\left(\bigwedge_{i=1}^{n}E\left(x_{i},y_{i}\right)\right)\implies\left(R\left(x_{1}\ldots x_{n}\right)\iff R\left(y_{1}\ldots y_{n}\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Remark
+\series default
+\color inherit
+: Given a vocabulary with equality 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, we can think of equality as a congruence and therefore we denote by 
+\begin_inset Formula $\sigma_{E}$
+\end_inset
+
+ the vocabulary with a congruence instead of equality.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Quotient structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary with equality and let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure on 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then a structure 
+\begin_inset Formula $M_{E}$
+\end_inset
+
+ over 
+\begin_inset Formula $\sigma_{E}$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $D^{M_{E}}=\nicefrac{D^{M}}{E}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every function symbol 
+\begin_inset Formula $f\in\sigma$
+\end_inset
+
+ we have 
+\begin_inset Formula $f^{M_{E}}\left(\left[a_{1}\right]_{E},\ldots,\left[a_{n}\right]_{E}\right)=\left[f^{M}\left(a_{1}\ldots a_{n}\right)\right]_{E}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every relation symbol 
+\begin_inset Formula $R\in\sigma$
+\end_inset
+
+ we have 
+\begin_inset Formula $R^{M_{E}}\left(\left[a_{1}\right]_{E},\ldots,\left[a_{n}\right]_{E}\right)\iff R^{M}\left(a_{1}\ldots a_{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\size small
+\color black
+Definition (Replacing equality by a congruence relation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula over a vocabulary with equality 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ where 
+\begin_inset Formula $f_{1}\ldots f_{n}$
+\end_inset
+
+ are the function symbols in 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ and 
+\begin_inset Formula $R_{1}\ldots R_{m}$
+\end_inset
+
+ are the relation symbols in 
+\begin_inset Formula $\varphi$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi_{E}=\varphi\left[\nicefrac{E}{=}\right]\land\left(E\text{ is an equivalence relation}\right)\land\left(\bigwedge_{i=1}^{n}\left(E\text{ is a congruence relation with respect to }f_{i}\right)\right)\land\left(\bigwedge_{i=1}^{m}\left(E\text{ is a congruence relation with respect to }R_{i}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula over a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ with equality, let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and let 
+\begin_inset Formula $v$
+\end_inset
+
+ be an assignment, define an assignment 
+\begin_inset Formula $v_{E}:\left\{ x_{i}\right\} \to D^{M_{E}}$
+\end_inset
+
+ where 
+\begin_inset Formula $v_{E}\left(x_{i}\right)=\left[v\left(x_{i}\right)\right]_{E}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(M_{E},v_{E}\models\varphi_{E}\right)\iff\left(M,v\models\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: There exists an algorithm that receives a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ where 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is over a vocabulary with equality 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ and returns an equality-free formula 
+\begin_inset Formula $\psi$
+\end_inset
+
+ where 
+\begin_inset Formula $\psi$
+\end_inset
+
+ is over a vocabulary 
+\begin_inset Formula $\sigma^{\prime}$
+\end_inset
+
+ such that (
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\psi$
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ with equality, then (
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\Gamma_{E}$
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem (Compactness theorem) [Gödel 1930, Maltsev 1936]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary with equality, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of formulas and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then (
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is satisfiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every finite 
+\begin_inset Formula $\Delta\subseteq\Gamma$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ is satisfiable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma=\left\{ R\left(\cdot,\cdot\right)\right\} $
+\end_inset
+
+ be a vocabulary with equality, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\xi_{1}=\forall x\left(\neg\left(R\left(x,x\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\xi_{2}=\forall x\forall y\forall z\left(\left(R\left(x,y\right)\land R\left(y,z\right)\right)\implies R\left(x,z\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\xi_{3}=\forall x\forall y\left(\left(x\ne y\right)\implies\left(R\left(x,y\right)\lor R\left(y,x\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\xi_{4}=\left(\forall x\exists y\left(R\left(x,y\right)\right)\right)\land\left(\forall x\exists y\left(R\left(y,x\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\xi_{5}=\forall x\forall y\left(\left(R\left(x,y\right)\right)\implies\left(\exists z\left(R\left(x,z\right)\land\left(R\left(z,y\right)\right)\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\xi=\xi_{1}\land\xi_{2}\land\xi_{3}\land\xi_{4}\land\xi_{5}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem [Cantor 1895]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma=\left\{ R\left(\cdot,\cdot\right)\right\} $
+\end_inset
+
+ be a vocabulary with equality and let 
+\begin_inset Formula $M,N$
+\end_inset
+
+ be countable structures satisfying 
+\begin_inset Formula $\xi$
+\end_inset
+
+, then 
+\begin_inset Formula $M\cong N$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\hc}{\text{HC}}
+{\text{HC}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Generalization rule)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula, then 
+\begin_inset Formula $\text{Gen}:\frac{\a}{\forall x\a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Hilbert's proof system, 
+\begin_inset Formula $\hc$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then
+\end_layout
+
+\begin_layout Itemize
+Alphabet: 
+\begin_inset Formula $\Sigma=\sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Formulas: 
+\begin_inset Formula $N=X_{\left\{ t\mid t\text{ is a term}\right\} ,\left\{ \neg,\implies,\forall\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Axioms:
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+\begin_inset Formula $A_{1}=\left(\a\implies\left(\b\implies\a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A_{2}=\left(\left(\a\implies\left(\b\implies\g\right)\right)\implies\left(\left(\a\implies\b\right)\implies\left(\a\implies\g\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A_{3}=\left(\left(\left(\neg\a\right)\implies\left(\neg\b\right)\right)\implies\left(\b\implies\a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $t$
+\end_inset
+
+ be a term free for substitution in place of 
+\begin_inset Formula $x$
+\end_inset
+
+ in 
+\begin_inset Formula $\a$
+\end_inset
+
+, then 
+\begin_inset Formula $A_{4}=\left(\left(\forall x\a\right)\implies\a\left[\nicefrac{t}{x}\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $x\notin\fv\left(\a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $A_{5}=\left(\left(\forall x\left(\a\implies\b\right)\right)\implies\left(\a\implies\left(\forall x\b\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\end_deeper
+\begin_layout Itemize
+Inference rules: 
+\begin_inset Formula $F=\left\{ \text{MP},\text{Gen}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark
+\series default
+\color inherit
+: The proof system 
+\begin_inset Formula $\hc$
+\end_inset
+
+ is a proof system over first-order logic and not the propositional calculus.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark
+\series default
+\color inherit
+: In a proof system over first-order logic, renaming can be performed in a formula.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Soundness theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $\hc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\hc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\Gamma\underset{\hc}{\vdash}\a\right)\implies\left(\Gamma\vmodels\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a\in\wff$
+\end_inset
+
+ be a proposition where 
+\begin_inset Formula $\underset{\hpc}{\vdash}\a$
+\end_inset
+
+ and 
+\begin_inset Formula $\var\left(\a\right)=\left\{ p_{1}\ldots p_{n}\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi_{1}\ldots\varphi_{n}$
+\end_inset
+
+ be formulas, then 
+\begin_inset Formula $\underset{\hc}{\vdash}\a\left[\nicefrac{\varphi_{1}}{p_{1}}\ldots\nicefrac{\varphi_{n}}{p_{n}}\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Deduction theorem) [Herbrand 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $\hc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a,\b$
+\end_inset
+
+ be formulas over 
+\begin_inset Formula $\hc$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Gamma\cup\left\{ \a\right\} \underset{\hc}{\vdash}\b$
+\end_inset
+
+ and in the proof the rule 
+\begin_inset Formula $\text{Gen}$
+\end_inset
+
+ was not applied to a free variable of 
+\begin_inset Formula $\a$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\underset{\hc}{\vdash}\left(\a\implies\b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Proof by cases)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $\hc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a,\b$
+\end_inset
+
+ be formulas over 
+\begin_inset Formula $\hc$
+\end_inset
+
+ such that 
+\begin_inset Formula $\Gamma\cup\left\{ \a\right\} \underset{\hc}{\vdash}\b$
+\end_inset
+
+ and 
+\begin_inset Formula $\Gamma\cup\left\{ \neg\a\right\} \underset{\hc}{\vdash}\b$
+\end_inset
+
+ and in the proofs the rule 
+\begin_inset Formula $\text{Gen}$
+\end_inset
+
+ was not applied to a free variable of 
+\begin_inset Formula $\a$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\underset{\hc}{\vdash}\b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (
+\begin_inset Formula $\sigma$
+\end_inset
+
+-complete set of formulas)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma,\Sigma$
+\end_inset
+
+ be vocabularies where 
+\begin_inset Formula $\sigma\subseteq\Sigma$
+\end_inset
+
+, then a set of formulas 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ over 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ such that for every sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(\varphi\in\Gamma\right)\lor\left(\neg\varphi\in\Gamma\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Set of formulas with the Henkin property)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then a set of formulas 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ such that for every formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ where 
+\begin_inset Formula $\neg\forall x\varphi$
+\end_inset
+
+ is a sentence and 
+\begin_inset Formula $\neg\forall x\varphi\in\Gamma$
+\end_inset
+
+ we have that there exists a constant symbol 
+\begin_inset Formula $c\in\sigma$
+\end_inset
+
+ such that 
+\begin_inset Formula $\neg\varphi\left[\nicefrac{c}{x}\right]\in\Gamma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim (Lindenbaum's lemma) [Lindenbaum 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be consistent, then there exists a vocabulary 
+\begin_inset Formula $\sigma\subseteq\Sigma$
+\end_inset
+
+ and there exists a consistent 
+\begin_inset Formula $\sigma$
+\end_inset
+
+-complete 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ over 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\Gamma\subseteq\Delta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be consistent, let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula where 
+\begin_inset Formula $\neg\forall x\varphi$
+\end_inset
+
+ is a sentence and 
+\begin_inset Formula $\neg\forall x\varphi\in\Gamma$
+\end_inset
+
+ and let 
+\begin_inset Formula $c\notin\sigma$
+\end_inset
+
+ be a constant symbol, then 
+\begin_inset Formula $\Gamma\cup\left\{ \neg\varphi\left[\nicefrac{c}{x}\right]\right\} $
+\end_inset
+
+ is consistent over 
+\begin_inset Formula $\sigma\cup\left\{ c\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem [Henkin 1949]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be consistent, then there exists a vocabulary 
+\begin_inset Formula $\sigma\subseteq\Sigma$
+\end_inset
+
+ and there exists a consistent 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ over 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ satisfying the Henkin property such that 
+\begin_inset Formula $\Gamma\subseteq\Delta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be consistent, then there exists a vocabulary 
+\begin_inset Formula $\sigma\subseteq\Sigma$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ over 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ that is consistent and 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+-complete satisfying the Henkin property such that 
+\begin_inset Formula $\Gamma\subseteq\Delta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be consistent and complete satisfying the Henkin property, let 
+\begin_inset Formula $M$
+\end_inset
+
+ be the Herbrand structure over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(\left(t_{1}\ldots t_{n}\right)\in R^{M}\right)\iff\left(R\left(t_{1}\ldots t_{n}\right)\in\Gamma\right)$
+\end_inset
+
+ for every relation symbol 
+\begin_inset Formula $R\in\sigma$
+\end_inset
+
+ and for all terms 
+\begin_inset Formula $t_{1}\ldots t_{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(\varphi\in\Gamma\right)\iff\left(M\models\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be consistent and complete satisfying the Henkin property, then there exists a structure 
+\begin_inset Formula $M$
+\end_inset
+
+ such that 
+\begin_inset Formula $M\models\Gamma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Completeness theorem) [Gödel 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be assumptions over 
+\begin_inset Formula $\hc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be a formula over 
+\begin_inset Formula $\hc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\Gamma\underset{\hc}{\vdash}\a\right)\impliedby\left(\Gamma\vmodels\a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\th}{\text{Th}}
+{\text{Th}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Theory of a structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure over a vocabulary 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then 
+\begin_inset Formula $\th\left(M\right)=\left\{ \varphi\mid\left(M\models\varphi\right)\land\left(\fv\left(\varphi\right)=\emptyset\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\th\left(\m_{\bbn}\right)=\at$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ be a set of sentences, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+For all structures 
+\begin_inset Formula $M,N$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ we have 
+\begin_inset Formula $\th\left(M\right)=\th\left(N\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(\Gamma\vdash\varphi\right)\lor\left(\Gamma\vdash\left(\neg\varphi\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Consistent proof system)
+\series default
+\color inherit
+: A proof system in first-order logic 
+\begin_inset Formula $S$
+\end_inset
+
+ such that there exists a sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\not\vdash\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Complete proof system)
+\series default
+\color inherit
+: A proof system in first-order logic 
+\begin_inset Formula $S$
+\end_inset
+
+ such that for every sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(\vdash\varphi\right)\lor\left(\vdash\left(\neg\varphi\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Effective proof system)
+\series default
+\color inherit
+: A proof system in first-order logic 
+\begin_inset Formula $\left(\Sigma,N,A,F\right)$
+\end_inset
+
+ such that there exists an algorithm that decides whether 
+\begin_inset Formula $\varphi\in A$
+\end_inset
+
+ for every formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\succ}{\text{succ}}
+{\text{succ}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Axiom (Peano arithmetic axioms) [Peano 1889]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ c_{0},\succ,*,+,<\right\} $
+\end_inset
+
+ be a vocabulary with equality, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall y\left(\succ\left(y\right)\ne c_{0}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall x\forall y\left(\left(\succ\left(x\right)=\succ\left(y\right)\right)\implies\left(x=y\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\size footnotesize
+Let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a formula, then
+\size small
+ 
+\begin_inset Formula $\forall y_{1}\ldots\forall y_{n}\left(\left(\varphi\left(c_{0},y_{1}\ldots y_{n}\right)\land\left(\forall x\left(\varphi\left(x,y_{1}\ldots y_{n}\right)\implies\varphi\left(\succ\left(x\right),y_{1}\ldots y_{n}\right)\right)\right)\right)\implies\left(\forall x\varphi\left(x,y_{1}\ldots y_{n}\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall x\left(x+c_{0}=x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall x\forall y\left(x+\succ\left(y\right)=\succ\left(x+y\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall x\left(x*c_{0}=c_{0}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall x\forall y\left(x*\succ\left(y\right)=x+\left(x*y\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall x\forall y\left(\left(x<y\right)\iff\left(\exists z\left(\left(z\ne c_{0}\right)\land\left(x+z=y\right)\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ c_{0},\succ,*,+,<\right\} $
+\end_inset
+
+ be a vocabulary with equality, then 
+\begin_inset Formula $\text{PA}=\left\{ \text{Peano arithmetic axioms}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Arithmetic proof system)
+\series default
+\color inherit
+: A proof system in first-order logic 
+\begin_inset Formula $\left(\Sigma,N,A,F\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\text{PA}\subseteq A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem (Gödel's first incompleteness theorem) [Gödel 1931]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S$
+\end_inset
+
+ be a consistent effective and arithmetic proof system in first-order logic, then 
+\begin_inset Formula $S$
+\end_inset
+
+ is not complete.
+\end_layout
+
+\end_body
+\end_document

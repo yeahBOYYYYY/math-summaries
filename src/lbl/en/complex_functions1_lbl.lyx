@@ -1,0 +1,8277 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{centernot}
+\usepackage{enumitem}
+\usepackage{chngcntr}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usepackage{wrapfig}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usepackage{xcolor}
+% \usepackage[cm]{fullpage}
+\usepackage{polynom}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+
+% it's here?
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+
+% tikz
+\usetikzlibrary{math}
+\usetikzlibrary{shadows,trees}
+\tikzset{edge from parent fork down, level distance=2cm, every node/.style= {rectangle,rounded corners, minimum height=8mm, very thick, align=center}}
+
+% enumarte
+\counterwithin*{section}{part}
+\setlist{nosep, noitemsep}
+\setlist[enumerate,1]{label = \arabic*., ref = \arabic*}
+\setlist[enumerate,2]{label = \alph*), ref = \theenumi.\emph{\alph*}}
+\setlist[enumerate,3]{label = .\roman*, ref = \theenumii.\roman*}
+\setlist[itemize,1]{label={\textbullet}}
+
+% colors
+\definecolor{blue}{RGB}{14,107,217}
+\definecolor{green}{RGB}{0,158,40}
+\definecolor{red}{RGB}{235,16,16}
+\definecolor{brown}{RGB}{164,66,0}
+\definecolor{orange}{RGB}{231,135,26}
+\definecolor{purple}{RGB}{94,53,177}
+\definecolor{keywordcolor}{RGB}{255,117,0}
+\definecolor{commentcolor}{RGB}{128,128,128}
+\definecolor{stringcolor}{RGB}{0,168,0}
+\definecolor{remarkcolor}{RGB}{150,145,91} % 255,225,88
+
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{gray}{#1}}
+\SetCommentSty{mycommfont}
+
+% hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+\newcommand\colorAutoref[1]{{\hypersetup{linkcolor=blue}\autoref{#1}}}  %% allows for calls to \autoref{} that have a different color from other links.
+
+% math font and implies arrow
+% \setmathfont{NewCMMath-Regular.otf}
+\let\RonMikhelmanLol\implies
+\renewcommand{\implies}{\negthickspace\RonMikhelmanLol\negthickspace}
+\let\RonMikhelmanLoll\iff
+\renewcommand{\iff}{\negthickspace\RonMikhelmanLoll\negthickspace}
+\let\RonMikhelmanLolll\impliedby
+\renewcommand{\impliedby}{\negthickspace\RonMikhelmanLolll\negthickspace}
+
+%for defnos
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{1pt}
+\def\columnseprulecolor{\color{black}}
+\AtBeginDocument{\newfontfamily\hebrewfont{David CLM}}
+\end_preamble
+\options no-math
+\use_default_options true
+\begin_modules
+algorithm2e
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 66
+PackageOptions algorithm2e vlined
+\end_local_layout
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "Times New Roman"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Complex Functions 1 lbl"
+\pdf_author "Ron Mikhelman"
+\pdf_subject "Math Summeries"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 2
+\use_package mathdots 2
+\use_package mathtools 2
+\use_package mhchem 2
+\use_package stackrel 2
+\use_package stmaryrd 2
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\branch bonus
+\selected 1
+\filename_suffix 0
+\color background background
+\end_branch
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle empty
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand include
+filename "../../macros.lyx"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\bar}[1]{\overline{#1}}
+{\overline{#1}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\renewcommand{\Arg}{\text{Arg}}
+{\text{Arg}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\u}{\mathcal{U}}
+{\mathcal{U}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Complex numbers)
+\series default
+: 
+\begin_inset Formula $\bbc=\bbr^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Remark
+\series default
+: Let 
+\begin_inset Formula $\a\in\bbr$
+\end_inset
+
+, then we embed 
+\begin_inset Formula $\a\mapsto\left(\a,0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition
+\series default
+: Define 
+\begin_inset Formula $i\in\bbc$
+\end_inset
+
+ by 
+\begin_inset Formula $i=\left(0,1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+, then there exist unique 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $z=a+ib$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Conformal matrix)
+\series default
+: A matrix 
+\begin_inset Formula $A\in M_{2}\left(\bbr\right)\backslash\left\{ 0\right\} $
+\end_inset
+
+ such that there exist 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $A=\left(\begin{smallmatrix}a & -b\\
+b & a
+\end{smallmatrix}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Notation
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $O\left(n\right)=\left\{ A\in M_{n}\left(\bbr\right)\mid A\text{ is conformal}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Define 
+\begin_inset Formula $T:\bbc\to O\left(2\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $T\left(a+ib\right)=\left(\begin{smallmatrix}a & -b\\
+b & a
+\end{smallmatrix}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $T\in\Hom\left(\bbc,O\left(2\right)\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $T$
+\end_inset
+
+ is an isomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $A\in M_{2}\left(\bbr\right)$
+\end_inset
+
+, then (
+\begin_inset Formula $A$
+\end_inset
+
+ is conformal)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $A$
+\end_inset
+
+ is invertible and angle-preserving).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Anti-conformal matrix)
+\series default
+: A matrix 
+\begin_inset Formula $A\in M_{2}\left(\bbr\right)\backslash\left\{ 0\right\} $
+\end_inset
+
+ such that there exist 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $A=\left(\begin{smallmatrix}a & b\\
+b & -a
+\end{smallmatrix}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Notation
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{O\left(n\right)}=\left\{ A\in M_{n}\left(\bbr\right)\mid A\text{ is anti-conformal}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $A\in M_{2}\left(\bbr\right)$
+\end_inset
+
+, then (
+\begin_inset Formula $A$
+\end_inset
+
+ is anti-conformal)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $A$
+\end_inset
+
+ is invertible and angle-reversing).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $A\in M_{2}\left(\bbr\right)$
+\end_inset
+
+, then there exist unique 
+\begin_inset Formula $B\in O\left(2\right)\cup\left\{ 0\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $C\in\overline{O\left(2\right)}\cup\left\{ 0\right\} $
+\end_inset
+
+ such that 
+\begin_inset Formula $A=B+C$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Complex multiplication)
+\series default
+: Let 
+\begin_inset Formula $a,b,c,d\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(a+ib\right)\left(c+id\right)=\left(ac-bd\right)+i\left(ad+bc\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Remark
+\series default
+: From here on, 
+\begin_inset Formula $\bbc$
+\end_inset
+
+ is always equipped with complex multiplication.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: 
+\begin_inset Formula $i^{2}=-1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Real part)
+\series default
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\re\left(a+ib\right)=a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Imaginary part)
+\series default
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\im\left(a+ib\right)=b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Conjugate)
+\series default
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{a+ib}=a-ib$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Absolute value)
+\series default
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|a+ib\right|=\sqrt{a^{2}+b^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Purely imaginary number)
+\series default
+: A number 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\re\left(z\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Purely real number)
+\series default
+: A number 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\im\left(z\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma
+\series default
+: Let 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{\left(\overline{z}\right)}=z$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|\overline{z}\right|=\left|z\right|$
+\end_inset
+
+ and 
+\begin_inset Formula $z\overline{z}=\left|z\right|^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $z\in\bbc\backslash\left\{ 0\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $z^{-1}=\frac{\overline{z}}{\left|z\right|^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: 
+\begin_inset Formula $\bbc$
+\end_inset
+
+ equipped with complex multiplication is an algebra over 
+\begin_inset Formula $\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $z,w\in\bbc$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\re\left(z\right)=\frac{z+\overline{z}}{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $\im\left(z\right)=\frac{z-\overline{z}}{2i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\overline{z+w}=\overline{z}+\overline{w}$
+\end_inset
+
+ and 
+\begin_inset Formula $\overline{z\cdot w}=\overline{z}\cdot\overline{w}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $w\ne0$
+\end_inset
+
+, then 
+\begin_inset Formula $\bar{\left(\frac{z}{w}\right)}=\frac{\bar z}{\bar w}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|z\cdot w\right|=\left|z\right|\cdot\left|w\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $w\ne0$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\frac{z}{w}\right|=\frac{\left|z\right|}{\left|w\right|}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $-\left|z\right|\le\re\left(z\right)\le\left|z\right|$
+\end_inset
+
+ and 
+\begin_inset Formula $-\left|z\right|\le\im\left(z\right)\le\left|z\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim (Triangle inequality)
+\series default
+: Let 
+\begin_inset Formula $z,w\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|z+w\right|\le\left|z\right|+\left|w\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim (Cauchy-Schwarz inequality) [Cauchy 1821, Bunyakovsky 1859, Schwarz 1888]
+\series default
+: Let 
+\begin_inset Formula $z_{1}\ldots z_{n},w_{1}\ldots w_{n}\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\sum_{i=1}^{n}z_{i}w_{i}\right|^{2}\le\left(\sum_{i=1}^{n}\left|z_{i}\right|^{2}\right)\left(\sum_{i=1}^{n}\left|w_{i}\right|^{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $z,w\in\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|z\right|-\left|w\right|\le\left|z-w\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|a+ib\right|\le\left|a\right|+\left|b\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Euler's formula)
+\series default
+: Let 
+\begin_inset Formula $\theta\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $e^{i\theta}=\cos\left(\theta\right)+i\sin\left(\theta\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Argument)
+\series default
+: Let 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\arg\left(z\right)=\left\{ \theta\in\bbr\mid z=\left|z\right|e^{i\theta}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $z\in\bbc\backslash\left\{ 0\right\} $
+\end_inset
+
+, then there exists a unique 
+\begin_inset Formula $\theta\in\left(-\pi,\pi\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $z=\left|z\right|\cdot e^{i\theta}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Principal argument)
+\series default
+: Let 
+\begin_inset Formula $z\in\bbc\backslash\left\{ 0\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $\theta\in\arg\left(z\right)\cap\left(-\pi,\pi\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\Arg\left(z\right)=\theta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $z\in\bbc\backslash\left\{ 0\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\Arg\left(z\right)$
+\end_inset
+
+ exists and is unique.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $z\in\bbc\backslash\left\{ 0\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\arg\left(z\right)=\left\{ \Arg\left(z\right)+2k\pi\mid k\in\bbz\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\theta,\phi\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $r,s\ge0$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{r\cdot e^{i\theta}}=r\cdot e^{-i\theta}$
+\end_inset
+
+ and 
+\begin_inset Formula $\left(r\cdot e^{i\theta}\right)\cdot\left(s\cdot e^{i\phi}\right)=rs\cdot e^{i\left(\theta+\phi\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $w,z\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\arg\left(zw\right)=\arg\left(z\right)+\arg\left(w\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\theta\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $r>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(r\cdot e^{i\theta}\right)^{-1}=\frac{1}{r}\cdot e^{-i\theta}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\theta\in\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $r\ge0$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbz$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(r\cdot e^{i\theta}\right)^{n}=r^{n}\cdot e^{in\theta}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary (De Moivre's formula) [De Moivre 1722]
+\series default
+: Let 
+\begin_inset Formula $\theta\in\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbz$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\cos\left(\theta\right)+i\sin\left(\theta\right)\right)^{n}=\cos\left(n\theta\right)+i\sin\left(n\theta\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\theta\in\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $r\ge0$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sqrt[n]{re^{i\theta}}=\left\{ \sqrt[n]{r}e^{i\left(\frac{\theta+2\pi k}{n}\right)}\mid k\in\left\{ 0,\ldots,n-1\right\} \right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary (Roots of unity)
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sqrt[n]{1}=\left\{ e^{\frac{2i\pi k}{n}}\mid k\in\left\{ 0,\ldots,n-1\right\} \right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Fundamental theorem of algebra) [Gauss 1799]
+\series default
+: Let 
+\begin_inset Formula $p\in\bbc_{\ge1}\left[x\right]$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $x\in\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $p\left(x\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $p\in\bbc_{\ge1}\left[x\right]$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $a_{0}\ldots a_{n}\in\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $p\left(x\right)=a_{0}\prod_{i=1}^{n}\left(x-a_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Ball)
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, let 
+\begin_inset Formula $r\in\bbr_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $B_{r}^{n}\left(a\right)=\left\{ x\in\bbr^{n}\mid\norm{x-a}<r\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Sphere)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbs^{n}=\left\{ x\in\bbr^{n+1}\mid\norm x=1\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\partial B_{1}^{n+1}\left(0\right)=\bbs^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (North pole)
+\series default
+\color inherit
+: Define 
+\begin_inset Formula $N\in\bbs^{2}$
+\end_inset
+
+ by 
+\begin_inset Formula $N=\left(0,0,1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Upper hemisphere)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbh^{+}=\left\{ \left(x,y,z\right)\in\bbs^{2}\bmid z>0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Lower hemisphere)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbh^{-}=\left\{ \left(x,y,z\right)\in\bbs^{2}\bmid z<0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Stereographic projection)
+\series default
+\color inherit
+: Define 
+\begin_inset Formula $f:\bbc\to\bbs^{2}\backslash\left\{ N\right\} $
+\end_inset
+
+ by 
+\begin_inset Formula $f\left(x+iy\right)=\left(\frac{2x}{x^{2}+y^{2}+1},\frac{2y}{x^{2}+y^{2}+1},1-\frac{2}{x^{2}+y^{2}+1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark
+\series default
+\color inherit
+: In the space 
+\begin_inset Formula $\bbr^{3}$
+\end_inset
+
+ define 
+\begin_inset Formula $\bbc$
+\end_inset
+
+ to be the first two axes, then 
+\begin_inset Formula $f\left(p\right)=\text{line}_{p,N}\cap\bbs^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(z\in\bbs^{1}\right)\iff\left(f\left(z\right)=z\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\left|z\right|>1\right)\iff\left(f\left(z\right)\in\bbh^{+}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\left|z\right|<1\right)\iff\left(f\left(z\right)\in\bbh^{-}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Define 
+\begin_inset Formula $g:\bbs^{2}\backslash\left\{ N\right\} \to\bbc$
+\end_inset
+
+ by 
+\begin_inset Formula $g\left(x,y,z\right)=\frac{x}{1-z}+i\frac{y}{1-z}$
+\end_inset
+
+, then 
+\begin_inset Formula $g=f^{-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\widehat{\bbc}=\bbc\cup\left\{ \infty\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Riemann sphere)
+\series default
+\color inherit
+: Define 
+\begin_inset Formula $\hat{f}:\hat{\bbc}\to\bbs^{2}$
+\end_inset
+
+ by 
+\begin_inset Formula $\hat{f}_{\upharpoonright_{\bbc}}=f$
+\end_inset
+
+ and 
+\begin_inset Formula $\hat{f}\left(\infty\right)=N$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Remark
+\series default
+: We denote the extension of 
+\begin_inset Formula $f$
+\end_inset
+
+ to the north pole by 
+\begin_inset Formula $f=\hat{f}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbs^{2}\backslash\left\{ N\right\} $
+\end_inset
+
+, then (
+\begin_inset Formula $A$
+\end_inset
+
+ is a circle)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f^{-1}\left[A\right]$
+\end_inset
+
+ is a circle or a line).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $C\subseteq\bbs^{2}\backslash\left\{ N\right\} $
+\end_inset
+
+ be a circle and let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a plane such that 
+\begin_inset Formula $C=P\cap\bbs^{2}$
+\end_inset
+
+, then (
+\begin_inset Formula $f^{-1}\left[C\right]$
+\end_inset
+
+ is a line)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $N\in P$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Limit)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+ and let 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall\e>0.\exists N\in\bbn.\forall n\ge N.\left|a_{n}-z\right|<\e$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{n\to\infty}a_{n}=z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+ and let 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(a_{n}\to z\right)\iff\left(\left|a_{n}-z\right|\to0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Infinite limit)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall M\in\bbr.\exists N\in\bbn.\forall n\ge N.M<\left|a_{n}\right|$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{n\to\infty}a_{n}=\infty$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(a_{n}\to\infty\right)\iff\left(\left|a_{n}\right|\to\infty\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbc^{\bbn}$
+\end_inset
+
+ and let 
+\begin_inset Formula $z,w\in\widehat{\bbc}$
+\end_inset
+
+ such that 
+\begin_inset Formula $a_{n}\to z$
+\end_inset
+
+ and 
+\begin_inset Formula $b_{n}\to w$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $a_{n}+b_{n}\to z+w$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $a_{n}\cdot b_{n}\to z\cdot w$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $w\ne0$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{a_{n}}{b_{n}}\to\frac{z}{w}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+ and let 
+\begin_inset Formula $z\in\widehat{\bbc}$
+\end_inset
+
+ such that 
+\begin_inset Formula $a_{n}\to z$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\overline{a_{n}}\to\overline{z}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|a_{n}\right|\to\left|z\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\re\left(a_{n}\right)\to\re\left(z\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\im\left(a_{n}\right)\to\im\left(z\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+, then (
+\begin_inset Formula $a$
+\end_inset
+
+ converges)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\re\left(a\right),\im\left(a\right)$
+\end_inset
+
+ converge).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+, then (
+\begin_inset Formula $a$
+\end_inset
+
+ converges)
+\begin_inset Formula $\iff\left(\forall\e>0.\exists N\in\bbn.\forall n,m\ge N.\left|a_{n}-a_{m}\right|<\e\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|a_{n}\right|\to0$
+\end_inset
+
+, then 
+\begin_inset Formula $a_{n}\to0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbc^{\bbn}$
+\end_inset
+
+ where 
+\begin_inset Formula $a$
+\end_inset
+
+ is bounded and 
+\begin_inset Formula $b_{n}\to0$
+\end_inset
+
+, then 
+\begin_inset Formula $a_{n}b_{n}\to0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: From here on, the notation 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ describes a field among 
+\begin_inset Formula $\bbr,\bbc$
+\end_inset
+
+, and when we say that 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+ is open we mean with respect to the field.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Limit)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbf_{1}$
+\end_inset
+
+ be open, let 
+\begin_inset Formula $a\in\bbf_{1}$
+\end_inset
+
+, let 
+\begin_inset Formula $A\in\bbf_{2}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbf_{2}$
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\forall\e>0.\exists\d>0.\forall z\in\mathcal{U}\backslash\left\{ a\right\} .\left|z-a\right|<\d\implies\left|f\left(z\right)-A\right|<\e$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{z\to a}f\left(z\right)=A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem [Heine 1872]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbf_{1}$
+\end_inset
+
+ be open, then 
+\begin_inset Formula $\left(\lim_{z\to a}f\left(z\right)=A\right)\iff\left(\forall b\in\bbc^{\bbn}.\left(b_{n}\to a\right)\implies\left(f\left(b_{n}\right)\to A\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbf_{1}$
+\end_inset
+
+ be open and let 
+\begin_inset Formula $f,g:\mathcal{U}\to\bbf_{2}$
+\end_inset
+
+ where 
+\begin_inset Formula $\lim_{z\to a}f\left(z\right)=A$
+\end_inset
+
+ and 
+\begin_inset Formula $\lim_{z\to a}g\left(z\right)=B$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{z\to a}\left(f+g\right)\left(z\right)=A+B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{z\to a}\left(fg\right)\left(z\right)=AB$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $B\ne0$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{z\to a}\left(\frac{f}{g}\right)\left(z\right)=\frac{A}{B}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbf$
+\end_inset
+
+ be open and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ where 
+\begin_inset Formula $\lim_{z\to a}f\left(z\right)=A$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{z\to a}\overline{f\left(z\right)}=\overline{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{z\to a}\left|f\left(z\right)\right|=\left|A\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{z\to a}\re\left(f\left(z\right)\right)=\re\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lim_{z\to a}\im\left(f\left(z\right)\right)=\im\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Infinite limit)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Tending to infinity at a point: if 
+\begin_inset Formula $\forall M>0.\exists\d>0.\forall z\in\bbc\backslash\left\{ a\right\} .\left|z-a\right|<\d\implies M<\left|f\left(z\right)\right|$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{z\to a}f\left(z\right)=\infty$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Tending to a point at infinity: if 
+\begin_inset Formula $\forall\e>0.\exists R>0.\forall z\in\bbc.R<\left|z\right|\implies\left|f\left(z\right)-a\right|<\e$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{z\to\infty}f\left(z\right)=a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Tending to infinity at infinity: if 
+\begin_inset Formula $\forall M>0.\exists R>0.\forall z\in\bbc.R<\left|z\right|\implies M<\left|f\left(z\right)\right|$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{z\to\infty}f\left(z\right)=\infty$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Continuous function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbf_{1}$
+\end_inset
+
+ be open and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $f:\mathcal{U}\to\bbf_{2}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lim_{z\to a}f\left(z\right)=f\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Remark
+\series default
+: All the manipulations of continuity of a function from Calculus 
+\begin_inset Formula $1$
+\end_inset
+
+ hold.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Derivative)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbf_{1}$
+\end_inset
+
+ be open, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbf_{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $f^{\prime}\left(a\right)=\lim_{z\to a}\frac{f\left(z\right)-f\left(a\right)}{z-a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Holomorphic function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open, then 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ differentiable on all of 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: All the manipulations of the derivative of a function from Calculus 
+\begin_inset Formula $1$
+\end_inset
+
+ hold.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+, we denote 
+\begin_inset Formula $u+iv=f$
+\end_inset
+
+ for 
+\begin_inset Formula $v,u:\bbr^{2}\to\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbr\to\bbc$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is differentiable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $v,u$
+\end_inset
+
+ are differentiable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be differentiable, then 
+\begin_inset Formula $\left(\exists c\in\bbc.f=c\right)\iff\left(f^{\prime}=0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be differentiable and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $f^{\prime}\left(a\right)=\frac{\partial u}{\partial x}\left(a\right)+i\frac{\partial v}{\partial x}\left(a\right)=\frac{\partial v}{\partial y}\left(a\right)-i\frac{\partial u}{\partial y}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary (Cauchy-Riemann equations) [Cauchy 1814, Riemann 1851]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be differentiable, then 
+\begin_inset Formula $\left(\frac{\partial u}{\partial x}=\frac{\partial v}{\partial y}\right)\land\left(\frac{\partial v}{\partial x}=-\frac{\partial u}{\partial y}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Wirtinger derivatives)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{2}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{2}$
+\end_inset
+
+ be differentiable, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\frac{\partial f}{\partial z}=\frac{1}{2}\left(\frac{\partial f}{\partial x}-i\frac{\partial f}{\partial y}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\frac{\partial f}{\partial\bar z}=\frac{1}{2}\left(\frac{\partial f}{\partial x}+i\frac{\partial f}{\partial y}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be differentiable, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is holomorphic)
+\begin_inset Formula $\iff\left(\frac{\partial f}{\partial\bar z}=0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbc\to\bbr$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is differentiable)
+\begin_inset Formula $\iff\left(\exists c\in\bbr.f=c\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is continuously differentiable)
+\begin_inset Formula $\iff\left(\left(u,v\in C^{1}\left(\mathcal{U}\right)\right)\land\left(\left(\frac{\partial u}{\partial x}=\frac{\partial v}{\partial y}\right)\land\left(\frac{\partial v}{\partial x}=-\frac{\partial u}{\partial y}\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Laplacian)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g:\bbr^{2}\to\bbr$
+\end_inset
+
+ be twice differentiable, then 
+\begin_inset Formula $\Delta g=\frac{\partial^{2}g}{\partial x^{2}}+\frac{\partial^{2}g}{\partial y^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Harmonic function)
+\series default
+\color inherit
+: A twice differentiable 
+\begin_inset Formula $g:\bbr^{2}\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\Delta g=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C^{2}\left(\bbc,\bbc\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $u,v$
+\end_inset
+
+ are harmonic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Harmonic conjugate function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $u:\bbr^{2}\to\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $v:\bbr^{2}\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $u+iv$
+\end_inset
+
+ is holomorphic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $u:\bbr^{2}\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $v:\bbr^{2}\to\bbr$
+\end_inset
+
+ be a harmonic conjugate of 
+\begin_inset Formula $u$
+\end_inset
+
+, then 
+\begin_inset Formula $u$
+\end_inset
+
+ is a harmonic conjugate of 
+\begin_inset Formula $\left(-v\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sum_{i=0}^{n}a_{i}z^{i}\in\bbc\left[z\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\sum_{i=0}^{n}a_{i}z^{i}\right)^{\prime}=\sum_{i=1}^{n}a_{i}iz^{i-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in\bbr\left[z\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\forall z\in\bbc.f\left(\overline{z}\right)=\overline{f\left(z\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Convergence of a series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{i=0}^{\infty}a_{i}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\sum_{i=0}^{n}a_{i}$
+\end_inset
+
+ converges.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Pointwise convergence)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open and let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<f_{n}:\mathcal{U}\to\bbc\mid n\in\bbn\right>$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left<f_{n}\left(a\right)\mid n\in\bbn\right>$
+\end_inset
+
+ converges.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Uniform convergence)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open and let 
+\begin_inset Formula $\left<f_{n}:\mathcal{U}\to\bbc\mid n\in\bbn\right>$
+\end_inset
+
+, then 
+\begin_inset Formula $g:\bbc\to\bbc$
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\forall\e>0.\exists N\in\bbn.\forall x\in\mathcal{U}.\forall n>N.\left|f_{n}\left(x\right)-g\left(x\right)\right|<\e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open and let 
+\begin_inset Formula $\left<f_{n}:\mathcal{U}\to\bbc\mid n\in\bbn\right>$
+\end_inset
+
+, then (
+\begin_inset Formula $f_{n}$
+\end_inset
+
+ converges uniformly)
+\begin_inset Formula $\iff$
+\end_inset
+
+\begin_inset Newline newline
+\end_inset
+
+(
+\begin_inset Formula $\forall\e>0.\exists N\in\bbn.\forall n,m\ge N.\forall z\in\mathcal{U}.\left|f_{n}\left(z\right)-f_{m}\left(z\right)\right|<\e$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim (Weierstrass 
+\begin_inset Formula $\text{M}$
+\end_inset
+
+-test) [Weierstrass 18??]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open, let 
+\begin_inset Formula $\left<u_{n}:\mathcal{U}\to\bbc\mid n\in\bbn\right>$
+\end_inset
+
+ and let 
+\begin_inset Formula $M:\bbn\to\bbr_{\ge0}$
+\end_inset
+
+ where
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\sum_{n=0}^{\infty}M_{n}<\infty$
+\end_inset
+
+ and 
+\begin_inset Formula $\forall z\in\mathcal{U}.\forall n\in\bbn.\left|u_{n}\left(z\right)\right|\le M_{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{i=0}^{\infty}u_{i}$
+\end_inset
+
+ converges absolutely and uniformly.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open, let 
+\begin_inset Formula $g:\mathcal{U}\to\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\left<f_{n}\in C\left(\mathcal{U}\right)\mid n\in\bbn\right>$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f_{n}\limu g$
+\end_inset
+
+, then 
+\begin_inset Formula $g\in C\left(\mathcal{U}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Power series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+ be a sequence and let 
+\begin_inset Formula $b\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{i=0}^{\infty}a_{i}\left(z-b\right)^{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem [Abel 1826]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sum_{i=0}^{\infty}a_{i}z^{i}$
+\end_inset
+
+ be a power series, then there exists 
+\begin_inset Formula $R\in\left[0,\infty\right]$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+The series converges absolutely on 
+\begin_inset Formula $\left|z\right|<R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $0\le\rho<R$
+\end_inset
+
+, then the series converges uniformly on 
+\begin_inset Formula $\left|z\right|<\rho$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\left|z\right|>R$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum a_{n}z^{n}$
+\end_inset
+
+ does not converge.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sum_{i=0}^{\infty}a_{i}z^{i}$
+\end_inset
+
+ be a power series with radius of convergence 
+\begin_inset Formula $R$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{i=0}^{\infty}a_{i}z^{i}$
+\end_inset
+
+ is holomorphic on 
+\begin_inset Formula $\left\{ \left|z\right|<R\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $\left(\sum_{i=0}^{\infty}a_{i}z^{i}\right)^{\prime}=\sum_{i=1}^{\infty}ia_{i}z^{i-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem [Cauchy 1821, Hadamard 1888]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sum_{i=0}^{\infty}a_{i}z^{i}$
+\end_inset
+
+ be a power series and let 
+\begin_inset Formula $R$
+\end_inset
+
+ be the radius of convergence, then 
+\begin_inset Formula $R=\frac{1}{\limsup_{n\to\infty}\sqrt[n]{\left|a_{n}\right|}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g,h:\bbc\to\bbc$
+\end_inset
+
+ be solutions of the ordinary differential equation 
+\begin_inset Formula $\left(f^{\prime}\left(z\right)=f\left(z\right)\right)\land\left(f\left(0\right)=1\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $g=h$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Exponential function)
+\series default
+\color inherit
+: Define 
+\begin_inset Formula $\exp:\bbc\to\bbc$
+\end_inset
+
+ to be a solution of the ordinary differential equation 
+\begin_inset Formula $\left(f^{\prime}\left(z\right)=f\left(z\right)\right)\land\left(f\left(0\right)=1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\exp\left(z\right)=\sum_{i=0}^{\infty}\frac{z^{i}}{i!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\exp$
+\end_inset
+
+ converges on 
+\begin_inset Formula $\bbc$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $e^{0}=1$
+\end_inset
+
+, 
+\begin_inset Formula $\left(e^{z}\right)^{\prime}=e^{z}$
+\end_inset
+
+ on all of 
+\begin_inset Formula $\bbc$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\exp\left(z\right)=e^{z}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $e^{a+b}=e^{a}\cdot e^{b}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $e^{z}\ne0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $e^{\overline{z}}=\overline{e^{z}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Cosine)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\cos\left(z\right)=\frac{e^{iz}+e^{-iz}}{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Sine)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $z\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\sin\left(z\right)=\frac{e^{iz}-e^{-iz}}{2i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $e^{z}$
+\end_inset
+
+ is 
+\begin_inset Formula $2\pi i$
+\end_inset
+
+-periodic, 
+\begin_inset Formula $\cos,\sin$
+\end_inset
+
+ are 
+\begin_inset Formula $2\pi$
+\end_inset
+
+-periodic.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: On all of 
+\begin_inset Formula $\bbc$
+\end_inset
+
+ we have 
+\begin_inset Formula $\sin\left(z\right)=\sum_{n=0}^{\infty}\left(-1\right)^{n}\frac{z^{2n+1}}{\left(2n+1\right)!}$
+\end_inset
+
+, 
+\begin_inset Formula $\cos\left(z\right)=\sum_{n=0}^{\infty}\left(-1\right)^{n}\frac{z^{2n}}{\left(2n\right)!}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: On all of 
+\begin_inset Formula $\bbc$
+\end_inset
+
+ we have 
+\begin_inset Formula $\sin\left(z\right)^{\prime}=\cos\left(z\right)$
+\end_inset
+
+, 
+\begin_inset Formula $\cos\left(z\right)^{\prime}=-\sin\left(z\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (
+\begin_inset Formula $\log$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $w\in\bbc\backslash\left\{ 0\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\log\left(w\right)=\sols\left(e^{z}=w\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $w\in\bbc\backslash\left\{ 0\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\log\left(w\right)=\left\{ \log\left|w\right|+i\theta\mid\theta\in\arg\left(w\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Power)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc\backslash\left\{ 0\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $b\in\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $a^{b}=e^{b\log a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Branch of 
+\begin_inset Formula $\arg$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain such that 
+\begin_inset Formula $0\notin\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\in C\left(\mathcal{U},\bbc\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall z\in\mathcal{U}.\a\left(z\right)\in\arg\left(z\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Branch of 
+\begin_inset Formula $\log$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain such that 
+\begin_inset Formula $0\notin\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $\ell\in C\left(\mathcal{U},\bbc\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall z\in\mathcal{U}.\ell\left(z\right)\in\log\left(z\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Branch of 
+\begin_inset Formula $\sqrt[n]{}$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, then 
+\begin_inset Formula $\rho\in C\left(\mathcal{U},\bbc\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall z\in\mathcal{U}.\rho\left(z\right)\in\sqrt[n]{z}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain such that 
+\begin_inset Formula $0\notin\mathcal{U}$
+\end_inset
+
+, then (there exists a branch of 
+\begin_inset Formula $\arg$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a branch of 
+\begin_inset Formula $\log$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: In the domain 
+\begin_inset Formula $\bbc\backslash\left\{ 0\right\} $
+\end_inset
+
+ there does not exist a branch of 
+\begin_inset Formula $\log$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\ell:\mathcal{U}\to\bbc$
+\end_inset
+
+ be a branch of 
+\begin_inset Formula $\log$
+\end_inset
+
+, then 
+\begin_inset Formula $\ell$
+\end_inset
+
+ is holomorphic and 
+\begin_inset Formula $\ell^{\prime}\left(z\right)=\frac{1}{z}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\ell:\mathcal{U}\to\bbc$
+\end_inset
+
+ be a branch of 
+\begin_inset Formula $\sqrt[n]{}$
+\end_inset
+
+, then 
+\begin_inset Formula $\ell$
+\end_inset
+
+ is holomorphic and 
+\begin_inset Formula $\ell^{\prime}\left(z\right)=\frac{1}{n\ell\left(z\right)^{n-1}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, then (there exists a branch of 
+\begin_inset Formula $\sqrt[n]{}$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(there exists a branch of 
+\begin_inset Formula $\log$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain such that 
+\begin_inset Formula $0\notin\mathcal{U}$
+\end_inset
+
+, then (there exists a branch of 
+\begin_inset Formula $\log$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(there exists a branch of 
+\begin_inset Formula $\sqrt[n]{}$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\sum_{n=1}^{\infty}\left(-1\right)^{n-1}\frac{z^{n}}{n}$
+\end_inset
+
+ is a branch of 
+\begin_inset Formula $\log\left(1+z\right)$
+\end_inset
+
+ in the domain 
+\begin_inset Formula $\left|z\right|<1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I\subseteq\bbr$
+\end_inset
+
+ be an interval and let 
+\begin_inset Formula $f\in C\left(I,\bbc\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{I}f\left(t\right)\text{d}t=\int_{I}u\left(t\right)\text{d}t+i\int_{I}v\left(t\right)\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I\subseteq\bbr$
+\end_inset
+
+ be an interval and let 
+\begin_inset Formula $f\in C\left(I,\bbc\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\int_{I}f\left(t\right)\text{d}t\right|\le\int_{I}\left|f\left(t\right)\right|\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I\subseteq\bbr$
+\end_inset
+
+ be an interval, then 
+\begin_inset Formula $\gamma\in C\left(I,\bbc\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Piecewise smooth path)
+\series default
+\color inherit
+: A path 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ that is smooth up to a finite number of points and at these points there exist one-sided derivatives of every order.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Path integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I\subseteq\bbr$
+\end_inset
+
+ be an interval, let 
+\begin_inset Formula $\gamma\in C^{1}\left(I,\bbc\right)$
+\end_inset
+
+ be a path and let 
+\begin_inset Formula $f\in C\left(\gamma\left(I\right),\bbc\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\text{d}z=\int_{I}f\left(\gamma\left(t\right)\right)\gamma^{\prime}\left(t\right)\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Reparametrization)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\g:\left[a,b\right]\to\bbc$
+\end_inset
+
+ be a path and let 
+\begin_inset Formula $\varphi:\left[c,d\right]\to\left[a,b\right]$
+\end_inset
+
+ be continuous and increasing such that 
+\begin_inset Formula $\varphi\left(c\right)=a$
+\end_inset
+
+ and 
+\begin_inset Formula $\varphi\left(d\right)=b$
+\end_inset
+
+, then 
+\begin_inset Formula $\g\circ\varphi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma:\left[a,b\right]\to\bbc$
+\end_inset
+
+ be a path and let 
+\begin_inset Formula $\g\circ\varphi$
+\end_inset
+
+ be a continuously differentiable reparametrization, then 
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\text{d}z=\int_{\gamma\circ\varphi}f\left(z\right)\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Reverse path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma:\left[a,b\right]\to\bbc$
+\end_inset
+
+ be a path, then 
+\begin_inset Formula $-\gamma:\left[-b,-a\right]\to\bbc$
+\end_inset
+
+ defined by 
+\begin_inset Formula $-\g\left(t\right)=\g\left(-t\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ be a path, then 
+\begin_inset Formula $\int_{-\gamma}f\left(z\right)\text{d}z=-\int_{\gamma}f\left(z\right)\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Sum of paths)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma_{i}:\left[a_{i},a_{i+1}\right]\to\bbc$
+\end_inset
+
+ be paths, then 
+\begin_inset Formula $\left(\sum\gamma_{i}\right)\left(t\right)=\left\{ \begin{smallmatrix}\gamma_{0}\left(t\right) &  & t\in\left[a_{0},a_{1}\right]\\
+\vdots\\
+\gamma_{n}\left(t\right) &  & t\in\left[a_{n},a_{n+1}\right]
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma_{i}:\left[a_{i},a_{i+1}\right]\to\bbc$
+\end_inset
+
+ be paths, then 
+\begin_inset Formula $\sum\gamma_{i}$
+\end_inset
+
+ is a path.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma_{i}:\left[a_{i},a_{i+1}\right]\to\bbc$
+\end_inset
+
+ be paths, then 
+\begin_inset Formula $\int_{\sum\gamma_{i}}f\left(z\right)\text{d}z=\sum\int_{\gamma_{i}}f\left(z\right)\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Closed path)
+\series default
+\color inherit
+: A path 
+\begin_inset Formula $\gamma:\left[a,b\right]\to\bbc$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\gamma\left(a\right)=\gamma\left(b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma:\left[a,b\right]\to\bbc$
+\end_inset
+
+ be a closed path, then 
+\begin_inset Formula $\oint_{\g}f\left(z\right)\text{d}z=\int_{\g}f\left(z\right)\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Integral with respect to arc length)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ be a path, then 
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\left|\text{d}z\right|=\int_{I}f\left(\gamma\left(t\right)\right)\left|\gamma^{\prime}\left(t\right)\right|\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Remark
+\series default
+\color inherit
+: The notation 
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\text{d}s=\int_{\gamma}f\left(z\right)\left|\text{d}z\right|$
+\end_inset
+
+ is also very common.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Length of a path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ be a path, then 
+\begin_inset Formula $\int_{\gamma}\left|\text{d}z\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ be a path, then 
+\begin_inset Formula $\int_{\gamma}\left(f+g\right)\left(z\right)\left|\text{d}z\right|=\int_{\gamma}f\left(z\right)\left|\text{d}z\right|+\int_{\gamma}g\left(z\right)\left|\text{d}z\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ be a path and let 
+\begin_inset Formula $\g\circ\varphi$
+\end_inset
+
+ be a reparametrization, then 
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\left|\text{d}z\right|=\int_{\gamma\circ\varphi}f\left(z\right)\left|\text{d}z\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ be a path, then 
+\begin_inset Formula $\left|\int_{\gamma}f\left(z\right)\text{d}z\right|\le\int_{\gamma}\left|f\left(z\right)\right|\left|\text{d}z\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary (Estimation lemma)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma:\left[a,b\right]\to\bbc$
+\end_inset
+
+ be a path, then 
+\begin_inset Formula $\left|\int_{\gamma}f\left(z\right)\text{d}z\right|\le\left(\int_{\gamma}\left|\text{d}z\right|\right)\max_{z\in\g\left(\left[a,b\right]\right)}\left|f\left(z\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Integral with respect to the conjugate)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ be a path, then 
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\bar{\text{d}z}=\bar{\int_{I}\bar f\left(\gamma\left(t\right)\right)\gamma^{\prime}\left(t\right)\text{d}t}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ be a path, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\text{d}x=\frac{1}{2}\left(\int_{\gamma}f\left(z\right)\text{d}z+\int_{\gamma}f\left(z\right)\bar{\text{d}z}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\text{d}y=\frac{1}{2i}\left(\int_{\gamma}f\left(z\right)\text{d}z-\int_{\gamma}f\left(z\right)\bar{\text{d}z}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ be a path, then 
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\text{d}z=\left(\int_{\gamma}u\left(x,y\right)\text{d}x-\int_{\gamma}v\left(x,y\right)\text{d}y\right)+i\left(\int_{\gamma}u\left(x,y\right)\text{d}y-\int_{\gamma}v\left(x,y\right)\text{d}x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Remark
+\series default
+\color inherit
+: From the equation above, one can think of it as if we have 
+\begin_inset Formula $\text{d}z=\text{d}x+i\text{d}y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim (Fundamental theorem for path integrals)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $g:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic such that 
+\begin_inset Formula $g^{\prime}=f$
+\end_inset
+
+, then for every path 
+\begin_inset Formula $\gamma:\left[a,b\right]\to\mathcal{U}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\text{d}z=g\left(\gamma\left(b\right)\right)-g\left(\gamma\left(a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem (Cauchy's theorem for a rectangle) [Cauchy 1825]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq\bbc$
+\end_inset
+
+ be a closed rectangle, let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open such that 
+\begin_inset Formula $R\subseteq\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, then 
+\begin_inset Formula $\int_{\partial R}f\left(z\right)\text{d}z=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem (Improved Cauchy's theorem for a rectangle) [Cauchy 1825]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $R\subseteq\bbc$
+\end_inset
+
+ be a closed rectangle, let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open such that 
+\begin_inset Formula $R\subseteq\mathcal{U}$
+\end_inset
+
+, let 
+\begin_inset Formula $\left\{ \zeta_{1},\ldots,\zeta_{k}\right\} \subseteq R\backslash\partial R$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ \zeta_{1},\ldots,\zeta_{k}\right\} \to\bbc$
+\end_inset
+
+ be holomorphic such that for all 
+\begin_inset Formula $i\in\left[k\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $\lim_{z\to\zeta_{i}}\left(z-\zeta_{i}\right)f\left(z\right)=0$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{\partial R}f\left(z\right)\text{d}z=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma:\left[\a,\b\right]\to\bbc$
+\end_inset
+
+ be a closed piecewise smooth path and let 
+\begin_inset Formula $a\in\bbc\backslash\gamma\left(\left[\a,\b\right]\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $k\in\bbz$
+\end_inset
+
+ such that 
+\begin_inset Formula $\int_{\gamma}\frac{\text{d}z}{z-a}=2\pi ik$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Winding number)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma:\left[\a,\b\right]\to\bbc$
+\end_inset
+
+ be a closed piecewise smooth path and let 
+\begin_inset Formula $a\in\bbc\backslash\gamma\left(\left[\a,\b\right]\right)$
+\end_inset
+
+, then the winding number of 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ around 
+\begin_inset Formula $a$
+\end_inset
+
+ is 
+\begin_inset Formula $n\left(\gamma,a\right)=\frac{1}{2\pi i}\int_{\gamma}\frac{\text{d}z}{z-a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Branch of 
+\begin_inset Formula $\log\left(f\right)$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, then 
+\begin_inset Formula $\ell\in C\left(\mathcal{U},\bbc\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall z\in\mathcal{U}.\ell\left(z\right)\in\log\left(f\left(z\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Branch of 
+\begin_inset Formula $\sqrt[n]{f}$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, then 
+\begin_inset Formula $\rho\in C\left(\mathcal{U},\bbc\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall z\in\mathcal{U}.\rho\left(z\right)\in\sqrt[n]{f\left(z\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc\backslash\left\{ 0\right\} $
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $\ell:\mathcal{U}\to\bbc$
+\end_inset
+
+ be a branch of 
+\begin_inset Formula $\log\left(f\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\ell$
+\end_inset
+
+ is holomorphic and 
+\begin_inset Formula $\ell^{\prime}\left(z\right)=\frac{f^{\prime}\left(z\right)}{f\left(z\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $\ell:\mathcal{U}\to\bbc$
+\end_inset
+
+ be a branch of 
+\begin_inset Formula $\sqrt[n]{f}$
+\end_inset
+
+, then 
+\begin_inset Formula $\ell$
+\end_inset
+
+ is holomorphic and 
+\begin_inset Formula $\ell^{\prime}\left(z\right)=\frac{f^{\prime}\left(z\right)}{n\ell\left(z\right)^{n-1}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\bbc\backslash\left\{ 0\right\} \right)$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(There exists a branch of 
+\begin_inset Formula $\log\left(f\right)$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every closed piecewise continuously differentiable path 
+\begin_inset Formula $\g$
+\end_inset
+
+ we have 
+\begin_inset Formula $n\left(f\circ\g,0\right)=0$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(There exists a branch of 
+\begin_inset Formula $\sqrt[n]{f}$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every closed piecewise continuously differentiable path 
+\begin_inset Formula $\g$
+\end_inset
+
+ we have 
+\begin_inset Formula $n\left(f\circ\g,0\right)\in n\bbz$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f\in C\left(\left[\a,\b\right],\bbc\right)$
+\end_inset
+
+, define 
+\begin_inset Formula $F:\left[\a,\b\right]\to\bbc$
+\end_inset
+
+ by 
+\begin_inset Formula $F\left(t\right)=\int_{\a}^{t}f\left(\tau\right)\text{d}\tau$
+\end_inset
+
+, then 
+\begin_inset Formula $F$
+\end_inset
+
+ is differentiable and 
+\begin_inset Formula $\frac{dF}{dt}=f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f\in C\left(\mathcal{U},\bbc\right)$
+\end_inset
+
+ such that for every closed path 
+\begin_inset Formula $\g:\left[\a,\b\right]\to\mathcal{U}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\int_{\g}f\left(z\right)\text{d}z=0$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ has an antiderivative.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be a disc and let 
+\begin_inset Formula $f:D\to\bbc$
+\end_inset
+
+ be holomorphic, then there exists a holomorphic 
+\begin_inset Formula $F:D\to\bbc$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $F^{\prime}=f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem (Cauchy's theorem for a disc) [Cauchy 1825]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be an open disc, let 
+\begin_inset Formula $f:D\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $\gamma:\left[a,b\right]\to D$
+\end_inset
+
+ be a closed path, then 
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\text{d}z=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem (Improved Cauchy's theorem for a disc) [Cauchy 1825]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be an open disc, let 
+\begin_inset Formula $\left\{ \zeta_{1},\ldots,\zeta_{k}\right\} \subseteq D$
+\end_inset
+
+, let 
+\begin_inset Formula $f:D\backslash\left\{ \zeta_{1},\ldots,\zeta_{k}\right\} \to\bbc$
+\end_inset
+
+ be holomorphic such that for all 
+\begin_inset Formula $i\in\left[k\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $\lim_{z\to\zeta_{i}}\left(z-\zeta_{i}\right)f\left(z\right)=0$
+\end_inset
+
+ and let 
+\begin_inset Formula $\gamma:\left[\a,\b\right]\to D\backslash\left\{ \zeta_{1},\ldots,\zeta_{k}\right\} $
+\end_inset
+
+ be a closed path, then 
+\begin_inset Formula $\int_{\gamma}f\left(z\right)\text{d}z=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be an open disc, let 
+\begin_inset Formula $\gamma:\left[\a,\b\right]\to D$
+\end_inset
+
+ be a closed path and let 
+\begin_inset Formula $a\in\bbc\backslash D$
+\end_inset
+
+, then 
+\begin_inset Formula $n\left(\gamma,a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\gamma:\left[\a,\b\right]\to\bbc$
+\end_inset
+
+ be a path and let 
+\begin_inset Formula $a,b\in\bbc\backslash\g\left(\left[\a,\b\right]\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left[a,b\right]$
+\end_inset
+
+ does not intersect 
+\begin_inset Formula $\g$
+\end_inset
+
+, then 
+\begin_inset Formula $n\left(\g,a\right)=n\left(\g,b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Cauchy's integral formula) [Cauchy 1831]
+\series default
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be an open disc, let 
+\begin_inset Formula $\g:\left[\a,\b\right]\to D$
+\end_inset
+
+ be a closed path, let 
+\begin_inset Formula $f:D\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $a\in D\backslash\g\left(\left[\a,\b\right]\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $n\left(\g,a\right)\cdot f\left(a\right)=\frac{1}{2\pi i}\int_{\g}\frac{f\left(z\right)}{z-a}\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary (Mean value theorem)
+\series default
+: Let 
+\begin_inset Formula $r>0$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:B_{a}\left(r\right)\to\bbc$
+\end_inset
+
+ be holomorphic, then 
+\begin_inset Formula $f\left(a\right)=\frac{1}{2\pi}\intop_{0}^{2\pi}f\left(a+re^{it}\right)\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be an open disc, let 
+\begin_inset Formula $\gamma:\left[\a,\b\right]\to D$
+\end_inset
+
+ be a closed path, let 
+\begin_inset Formula $\varphi\in C\left(\g\left(\left[\a,\b\right]\right),\bbc\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, define
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $F_{n}:D\backslash\g\left(\left[\a,\b\right]\right)\to\bbc$
+\end_inset
+
+ by 
+\begin_inset Formula $F_{n}\left(z\right)=\int_{\gamma}\frac{\varphi\left(\zeta\right)}{\left(\zeta-z\right)^{n}}\text{d}\zeta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be an open disc, let 
+\begin_inset Formula $\gamma:\left[\a,\b\right]\to D$
+\end_inset
+
+ be a closed path, let 
+\begin_inset Formula $\varphi\in C\left(\g\left(\left[\a,\b\right]\right),\bbc\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $F_{n}$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $F_{n}$
+\end_inset
+
+ is differentiable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $F_{n}^{\prime}=n\cdot F_{n+1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be an open disc and let 
+\begin_inset Formula $f:D\to\bbc$
+\end_inset
+
+ be holomorphic, then 
+\begin_inset Formula $f\in C^{\infty}\left(D\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be an open disc, let 
+\begin_inset Formula $f:D\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $C_{r}\subseteq D$
+\end_inset
+
+ be a circle around 
+\begin_inset Formula $z$
+\end_inset
+
+, then 
+\begin_inset Formula $f^{\left(n\right)}\left(z\right)=\frac{n!}{2\pi i}\int_{C_{r}}\frac{f\left(\zeta\right)}{\left(\zeta-z\right)^{n+1}}\text{d}\zeta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be an open disc and let 
+\begin_inset Formula $f:D\to\bbc$
+\end_inset
+
+ have an antiderivative, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is holomorphic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary (Morera's theorem) [Morera 1886]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f\in C\left(\mathcal{U},\bbc\right)$
+\end_inset
+
+ such that for every closed path 
+\begin_inset Formula $\g:\left[\a,\b\right]\to\mathcal{U}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\int_{\g}f\left(z\right)\text{d}z=0$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is holomorphic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Entire function)
+\series default
+\color inherit
+: A holomorphic function on 
+\begin_inset Formula $\bbc$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem [Liouville 1844]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ be holomorphic and bounded, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is constant.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim (Cauchy's estimate for the derivative) [Cauchy 18??]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbc$
+\end_inset
+
+ be an open disc, let 
+\begin_inset Formula $f:D\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $C_{r}\subseteq D$
+\end_inset
+
+ be a circle around 
+\begin_inset Formula $z$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left|f^{\left(n\right)}\left(z\right)\right|\le\frac{n!\max_{C_{r}}\left|f\right|}{r^{n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary (Fundamental theorem of algebra) [Gauss 1799]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbc\left[x\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $\deg\left(p\right)\ge1$
+\end_inset
+
+, then 
+\begin_inset Formula $\exists\a\in\bbc.p\left(\a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Isolated singularity)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open, then 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+ is holomorphic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Removable singularity)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open, then a singularity 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+ such that there exists a holomorphic extension 
+\begin_inset Formula $g:\mathcal{U}\to\bbc$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall z\in\mathcal{U}\backslash\left\{ a\right\} .g\left(z\right)=f\left(z\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be removable for a holomorphic 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+, then there exists a unique extension.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Riemann's removable singularity theorem) [Riemann 1851]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+ be holomorphic, then (
+\begin_inset Formula $a$
+\end_inset
+
+ is removable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\lim_{z\to a}\left(z-a\right)f\left(z\right)=0$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem [Taylor 1715]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then there exists a holomorphic 
+\begin_inset Formula $f_{n}:\mathcal{U}\to\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(z\right)=\sum_{k=0}^{n-1}\frac{f^{\left(k\right)}\left(a\right)}{k!}\left(z-a\right)^{k}+f_{n}\left(z\right)\left(z-a\right)^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be open, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $C$
+\end_inset
+
+ be a circle around 
+\begin_inset Formula $a$
+\end_inset
+
+, then for all 
+\begin_inset Formula $z\in C$
+\end_inset
+
+ we have 
+\begin_inset Formula $f_{n}\left(z\right)=\frac{1}{2\pi i}\int_{C}\frac{f\left(\zeta\right)}{\left(\zeta-a\right)^{n}\left(\zeta-z\right)}\text{d}\zeta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Zero)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, then 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Zero of order 
+\begin_inset Formula $n$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, then 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $n=\min\left\{ j\in\bbn\bmid f^{\left(j\right)}\left(a\right)\ne0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall n\in\bbn.f^{\left(n\right)}\left(a\right)=0$
+\end_inset
+
+ and let 
+\begin_inset Formula $r>0$
+\end_inset
+
+ such that 
+\begin_inset Formula $\overline{B_{r}\left(a\right)}\subseteq\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $f_{\upharpoonright_{B_{r}\left(a\right)}}=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall n\in\bbn.f^{\left(n\right)}\left(a\right)=0$
+\end_inset
+
+, then 
+\begin_inset Formula $f=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic such that 
+\begin_inset Formula $f\not\equiv0$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be a zero, then the order of 
+\begin_inset Formula $a$
+\end_inset
+
+ is finite.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Isolated zero)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, then a zero 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\exists r>0.\forall z\in B_{r}\left(a\right)\backslash\left\{ a\right\} .f\left(z\right)\ne0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic such that 
+\begin_inset Formula $f\not\equiv0$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be a zero, then 
+\begin_inset Formula $a$
+\end_inset
+
+ is an isolated zero.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary (Identity theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f,g:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $E\subseteq\mathcal{U}$
+\end_inset
+
+ have an accumulation point in 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+, assume that 
+\begin_inset Formula $f=g$
+\end_inset
+
+ on 
+\begin_inset Formula $E$
+\end_inset
+
+, then 
+\begin_inset Formula $f=g$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}$
+\end_inset
+
+ be open such that 
+\begin_inset Formula $f=0$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{O}$
+\end_inset
+
+, then 
+\begin_inset Formula $f=0$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $\g$
+\end_inset
+
+ be a path such that 
+\begin_inset Formula $f=0$
+\end_inset
+
+ on 
+\begin_inset Formula $\g$
+\end_inset
+
+, then 
+\begin_inset Formula $f=0$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Pole)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, then a singularity 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+ such that there exists a neighborhood 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}\backslash\left\{ a\right\} $
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ such that 
+\begin_inset Formula $\frac{1}{f}$
+\end_inset
+
+ is well defined with a removable singularity at 
+\begin_inset Formula $a$
+\end_inset
+
+ and 
+\begin_inset Formula $\frac{1}{f}\left(a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be a singularity of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}\backslash\left\{ a\right\} $
+\end_inset
+
+ be a neighborhood of 
+\begin_inset Formula $a$
+\end_inset
+
+ such that 
+\begin_inset Formula $\frac{1}{f}$
+\end_inset
+
+ is well defined with a removable singularity at 
+\begin_inset Formula $a$
+\end_inset
+
+ and 
+\begin_inset Formula $\frac{1}{f}\left(a\right)\ne0$
+\end_inset
+
+, then 
+\begin_inset Formula $a$
+\end_inset
+
+ is a removable singularity of 
+\begin_inset Formula $f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be a singularity of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+, then (
+\begin_inset Formula $a$
+\end_inset
+
+ is a pole)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\lim_{z\to a}f\left(z\right)=\infty$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Pole of order 
+\begin_inset Formula $n$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, then a pole 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+ that is a zero of order 
+\begin_inset Formula $n$
+\end_inset
+
+ of 
+\begin_inset Formula $\frac{1}{f}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Simple pole)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, then a pole 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ of order 
+\begin_inset Formula $1$
+\end_inset
+
+ of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be a pole of order 
+\begin_inset Formula $n$
+\end_inset
+
+ of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+, then there exists a holomorphic 
+\begin_inset Formula $f_{n}:\mathcal{U}\to\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(z\right)=f_{n}\left(z\right)\left(z-a\right)^{-n}$
+\end_inset
+
+ on 
+\begin_inset Formula $z\in\mathcal{U}\backslash\left\{ a\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Meromorphic function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $E\subseteq\mathcal{U}$
+\end_inset
+
+, then a holomorphic 
+\begin_inset Formula $f:\mathcal{U}\backslash E\to\bbc$
+\end_inset
+
+ such that every 
+\begin_inset Formula $a\in E$
+\end_inset
+
+ is a pole of 
+\begin_inset Formula $f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f,g:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic where 
+\begin_inset Formula $g\ne0$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{f}{g}$
+\end_inset
+
+ is meromorphic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f,g:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic where 
+\begin_inset Formula $g\ne0$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\#\left\{ \text{zeros of }f\right\} \ge\#\left\{ \text{zeros of }\frac{f}{g}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\#\left\{ \text{zeros of }g\right\} \ge\#\left\{ \text{the poles of }\frac{f}{g}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f,g:\mathcal{U}\to\bbc$
+\end_inset
+
+ be meromorphic, then 
+\begin_inset Formula $f+g,f\cdot g$
+\end_inset
+
+ are meromorphic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Essential singularity)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, then a singularity 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+ that is not removable and is not a pole of 
+\begin_inset Formula $f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem [Casorati 1868, Weierstrass 1876]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be an essential singularity of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+, then for every neighborhood 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ we have that 
+\begin_inset Formula $f\left(\mathcal{O}\backslash\left\{ a\right\} \right)$
+\end_inset
+
+ is dense in 
+\begin_inset Formula $\bbc$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be an isolated singularity of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+, then exactly one of the following holds
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists 
+\begin_inset Formula $k\in\bbz$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $k<h$
+\end_inset
+
+ we have 
+\begin_inset Formula $\lim_{z\to a}\left|z-a\right|^{h}\left|f\left(z\right)\right|=0$
+\end_inset
+
+ and for all 
+\begin_inset Formula $h<k$
+\end_inset
+
+ we have 
+\begin_inset Formula $\lim_{z\to a}\left|z-a\right|^{h}\left|f\left(z\right)\right|=\infty$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $h\in\bbr$
+\end_inset
+
+ we have 
+\begin_inset Formula $\lim_{z\to a}\left|z-a\right|^{h}\left|f\left(z\right)\right|\notin\left\{ 0,\infty\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f_{n}:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $f_{n}\limpw f$
+\end_inset
+
+ and for all compact 
+\begin_inset Formula $\mathcal{K}\subseteq\mathcal{U}$
+\end_inset
+
+ we have 
+\begin_inset Formula $f_{n}\limu f$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is holomorphic and 
+\begin_inset Formula $f_{n}^{\prime}\limpw f^{\prime}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f_{n}:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $\sum_{n=0}^{\infty}f_{n}=f$
+\end_inset
+
+ uniformly, then 
+\begin_inset Formula $\sum_{n=0}^{\infty}f_{n}^{\prime}=f^{\prime}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem [Taylor 1715]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(z\right)=\sum_{n=0}^{\infty}\frac{f^{\left(n\right)}\left(a\right)}{n!}\left(z-a\right)^{n}$
+\end_inset
+
+ on 
+\begin_inset Formula $B_{\sup\left\{ r\mid B_{r}\left(a\right)\subseteq\mathcal{U}\right\} }\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Analytic function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field and let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbf$
+\end_inset
+
+ be a domain, then 
+\begin_inset Formula $f\in C^{\infty}\left(\mathcal{U},\bbf\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ there exists a neighborhood 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ in which 
+\begin_inset Formula $f\left(z\right)=\sum_{n=0}^{\infty}\frac{f^{\left(n\right)}\left(a\right)}{n!}\left(z-a\right)^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is holomorphic)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is analytic).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Laurent series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $c\in\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbc^{\bbz}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{n=-\infty}^{\infty}a_{n}\left(z-c\right)^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $c\in\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbc^{\bbz}$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $R_{1},R_{2}\in\left[0,\infty\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $\sum_{n=-\infty}^{\infty}a_{n}\left(z-c\right)^{n}$
+\end_inset
+
+ converges in the annulus 
+\begin_inset Formula $R_{1}<\left|z-c\right|<R_{2}$
+\end_inset
+
+ and for all compact 
+\begin_inset Formula $\mathcal{K}\subseteq\left\{ R_{1}<\left|z-c\right|<R_{2}\right\} $
+\end_inset
+
+ we have that 
+\begin_inset Formula $\sum_{n=-\infty}^{\infty}a_{n}\left(z-c\right)^{n}$
+\end_inset
+
+ converges uniformly and absolutely.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem [Laurent 1843]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be an annulus around 
+\begin_inset Formula $c\in\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, then there exists 
+\begin_inset Formula $a\in\bbc^{\bbz}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(z\right)=\sum_{n=-\infty}^{\infty}a_{n}\left(z-c\right)^{n}$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be an annulus, let 
+\begin_inset Formula $c\in\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, then the Laurent series coefficients of 
+\begin_inset Formula $f$
+\end_inset
+
+ are 
+\begin_inset Formula $a_{n}=\frac{1}{2\pi i}\int_{\left|\zeta-c\right|=r}\frac{f\left(\zeta\right)}{\left(\zeta-c\right)^{n+1}}\text{d}\zeta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $c\in\mathcal{U}$
+\end_inset
+
+ be a zero of order 
+\begin_inset Formula $m\in\bbn$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+ such that in a neighborhood of 
+\begin_inset Formula $c$
+\end_inset
+
+ we have 
+\begin_inset Formula $f\left(z\right)=\sum_{n=m}^{\infty}a_{n-m}\left(z-c\right)^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $c\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ c\right\} \to\bbc$
+\end_inset
+
+ be holomorphic where 
+\begin_inset Formula $c$
+\end_inset
+
+ is a pole of order 
+\begin_inset Formula $m\in\bbn$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $a\in\bbc^{\bbn}$
+\end_inset
+
+ such that in a punctured neighborhood of 
+\begin_inset Formula $c$
+\end_inset
+
+ we have 
+\begin_inset Formula $f\left(z\right)=\sum_{n=-m}^{\infty}a_{n+m}\left(z-c\right)^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Null-homologous path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, then a closed path 
+\begin_inset Formula $\g$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall a\in\bbc\backslash\mathcal{U}.n\left(\g,a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Simply connected domain)
+\series default
+\color inherit
+: A domain 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ such that every closed path 
+\begin_inset Formula $\g$
+\end_inset
+
+ is null-homologous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, then (
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+ is simply connected)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\hat{\bbc}\backslash\mathcal{U}$
+\end_inset
+
+ is connected).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Homotopic paths)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, then paths 
+\begin_inset Formula $\g_{0},\g_{1}:\left[a,b\right]\to\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left(\g_{0}\left(a\right)=\g_{1}\left(a\right)\right)\land\left(\g_{0}\left(b\right)=\g_{1}\left(b\right)\right)$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $\eta\in C\left(\left[a,b\right]\times\left[0,1\right],\mathcal{U}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left(\eta\left(t,1\right)=\g_{1}\left(t\right)\right)\land\left(\eta\left(t,0\right)=\g_{0}\left(t\right)\right)\land\left(\eta\left(b,s\right)=\g_{0}\left(b\right)\right)\land\left(\eta\left(a,s\right)=\g_{0}\left(a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $\g$
+\end_inset
+
+ be a closed path, then (
+\begin_inset Formula $\g$
+\end_inset
+
+ is null-homologous)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\g$
+\end_inset
+
+ is homotopic to a constant path).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem [Cauchy 1825]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $\g$
+\end_inset
+
+ be a null-homologous path, then 
+\begin_inset Formula $\intop_{\g}f\left(z\right)\text{d}z=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary (Cauchy's integral formula) [Cauchy 1831]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $\g:\left[\a,\b\right]\to\mathcal{U}$
+\end_inset
+
+ be a null-homologous path, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $a\in\mathcal{U}\backslash\g\left(\left[\a,\b\right]\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $n\left(\g,a\right)\cdot f\left(a\right)=\frac{1}{2\pi i}\int_{\g}\frac{f\left(z\right)}{z-a}\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary (Cauchy's differentiation formula) [Cauchy 18??]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $C_{r}\subseteq\mathcal{U}$
+\end_inset
+
+ be a null-homologous circle around 
+\begin_inset Formula $z$
+\end_inset
+
+, then 
+\begin_inset Formula $f^{\left(n\right)}\left(z\right)=\frac{n!}{2\pi i}\int_{C_{r}}\frac{f\left(\zeta\right)}{\left(\zeta-z\right)^{n+1}}\text{d}\zeta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+, let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be an annulus around 
+\begin_inset Formula $a$
+\end_inset
+
+, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $C_{1},C_{2}$
+\end_inset
+
+ be circles in 
+\begin_inset Formula $\u$
+\end_inset
+
+ around 
+\begin_inset Formula $a$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\intop_{C_{1}}f\left(z\right)\text{d}z=\intop_{C_{2}}f\left(z\right)\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+, let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be an annulus around 
+\begin_inset Formula $a$
+\end_inset
+
+, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, let 
+\begin_inset Formula $\g$
+\end_inset
+
+ be a closed path such that 
+\begin_inset Formula $n\left(\g,a\right)=1$
+\end_inset
+
+ and let 
+\begin_inset Formula $C$
+\end_inset
+
+ be a circle in 
+\begin_inset Formula $\u$
+\end_inset
+
+ around 
+\begin_inset Formula $a$
+\end_inset
+
+, then 
+\begin_inset Formula $\intop_{\g}f\left(z\right)\text{d}z=\intop_{C}f\left(z\right)\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+, let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be an annulus around 
+\begin_inset Formula $a$
+\end_inset
+
+, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbc$
+\end_inset
+
+ be holomorphic, let 
+\begin_inset Formula $\g$
+\end_inset
+
+ be a closed path and let 
+\begin_inset Formula $C$
+\end_inset
+
+ be a circle in 
+\begin_inset Formula $\u$
+\end_inset
+
+ around 
+\begin_inset Formula $a$
+\end_inset
+
+, then 
+\begin_inset Formula $\intop_{\g}f\left(z\right)\text{d}z=n\left(\g,a\right)\cdot\intop_{C}f\left(z\right)\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Residue)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+ be an isolated singularity of 
+\begin_inset Formula $f:\u\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $C$
+\end_inset
+
+ be a circle in 
+\begin_inset Formula $\u$
+\end_inset
+
+ around 
+\begin_inset Formula $a$
+\end_inset
+
+ with no additional singular points inside it, then 
+\begin_inset Formula $\res_{a}\left(f\right)=\frac{1}{2\pi i}\intop_{C}f\left(z\right)\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+ be an isolated singularity of 
+\begin_inset Formula $f:\u\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{V}\subseteq\u$
+\end_inset
+
+ be an annulus around 
+\begin_inset Formula $a$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(z\right)-\frac{\res_{a}\left(f\right)}{z-a}$
+\end_inset
+
+ has an antiderivative in 
+\begin_inset Formula $\mathcal{V}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+ be an isolated removable singularity of 
+\begin_inset Formula $f:\u\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\res_{a}\left(f\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $c\in\bbc$
+\end_inset
+
+ be an isolated singularity of 
+\begin_inset Formula $f:\u\backslash\left\{ c\right\} \to\bbc$
+\end_inset
+
+, let 
+\begin_inset Formula $\mathcal{V}\subseteq\u$
+\end_inset
+
+ be an annulus around 
+\begin_inset Formula $c$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sum_{n=-\infty}^{\infty}a_{n}\left(z-c\right)^{n}$
+\end_inset
+
+ be the Laurent series of 
+\begin_inset Formula $f$
+\end_inset
+
+ in 
+\begin_inset Formula $\mathcal{V}$
+\end_inset
+
+, then 
+\begin_inset Formula $\res_{c}\left(f\right)=a_{-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+ be an isolated simple pole of 
+\begin_inset Formula $f:\u\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\res_{a}\left(f\right)=\lim_{z\to a}\left(z-a\right)f\left(z\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem (Residue theorem) [Cauchy 1831]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $E\subseteq\u$
+\end_inset
+
+ be at most countable, let 
+\begin_inset Formula $f:\u\backslash E\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $\g:\left[c,d\right]\to\u\backslash E$
+\end_inset
+
+ be null-homologous in 
+\begin_inset Formula $\u$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{1}{2\pi i}\intop_{\g}f\left(z\right)\text{d}z=\sum_{a\in E}n\left(\g,a\right)\cdot\res_{a}\left(f\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\u\to\bbc$
+\end_inset
+
+ be holomorphic and let 
+\begin_inset Formula $a\in\u$
+\end_inset
+
+ be a zero, then the order of 
+\begin_inset Formula $a$
+\end_inset
+
+ is 
+\begin_inset Formula $\ord_{f}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be a pole of 
+\begin_inset Formula $f:\mathcal{U}\backslash\left\{ a\right\} \to\bbc$
+\end_inset
+
+, then the order of 
+\begin_inset Formula $a$
+\end_inset
+
+ is 
+\begin_inset Formula $\ord_{f}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem (Argument principle) [Cauchy 18??]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\u\to\bbc$
+\end_inset
+
+ be meromorphic and let 
+\begin_inset Formula $\g:\left[c,d\right]\to\u\backslash\left\{ \text{zeros and poles of }f\right\} $
+\end_inset
+
+ be a null-homologous path in 
+\begin_inset Formula $\u$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{1}{2\pi i}\intop_{\g}\frac{f^{\prime}\left(z\right)}{f\left(z\right)}\text{d}z=\sum_{a\in\left\{ \text{zeros of }f\right\} }\ord_{f}\left(a\right)\cdot n\left(\g,a\right)-\sum_{b\in\left\{ \text{poles of }f\right\} }\ord_{f}\left(b\right)\cdot n\left(\g,b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Path bounding a set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $\g$
+\end_inset
+
+ be a closed path, then 
+\begin_inset Formula $\Omega\subseteq\u$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall z\in\bbc.\left(n\left(\g,z\right)=1\right)\iff\left(z\in\Omega\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem [Rouché 1862]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $\g:\left[a,b\right]\to\u$
+\end_inset
+
+ be null-homologous such that 
+\begin_inset Formula $\forall z\in\bbc\backslash\g\left(\left[a,b\right]\right).n\left(\g,z\right)\in\left\{ 0,1\right\} $
+\end_inset
+
+, let 
+\begin_inset Formula $\Omega\subseteq\u$
+\end_inset
+
+ be bounded by 
+\begin_inset Formula $\g$
+\end_inset
+
+ and let 
+\begin_inset Formula $f,g:\u\to\bbc$
+\end_inset
+
+ be holomorphic such that 
+\begin_inset Formula $\forall z\in\g\left(\left[a,b\right]\right).\left|f\left(z\right)-g\left(z\right)\right|<\left|f\left(z\right)\right|$
+\end_inset
+
+, then 
+\begin_inset Formula $\#\left\{ \text{zeros of }f\text{ in }\Omega\right\} =\#\left\{ \text{zeros of }g\text{ in }\Omega\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Good domain)
+\series default
+: An open bounded set 
+\begin_inset Formula $G\subseteq\bbc$
+\end_inset
+
+ such that there exist disjoint closed simple piecewise smooth paths 
+\begin_inset Formula $\g_{1}\ldots\g_{n}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall j\in\left[n\right].\forall t\in\dom\left(\g_{j}\right).\exists\e>0.\g_{j}\left(t\right)+i\e\g_{j}^{\prime}\left(t\right)\in G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $G\subseteq\u$
+\end_inset
+
+ be a good domain and let 
+\begin_inset Formula $f:\u\to\bbc$
+\end_inset
+
+ be holomorphic, then 
+\begin_inset Formula $\int_{\partial G}f\left(z\right)\text{d}z=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Maximum principle)
+\series default
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\u\to\bbc$
+\end_inset
+
+ be holomorphic, let 
+\begin_inset Formula $a\in\u$
+\end_inset
+
+ and let 
+\begin_inset Formula $r>0$
+\end_inset
+
+ such that 
+\begin_inset Formula $\overline{B}_{r}\left(a\right)\subseteq\u$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|f\left(a\right)\right|=\max_{z\in\overline{B}_{r}\left(a\right)}\left|f\left(z\right)\right|$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is constant.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\u\to\bbc$
+\end_inset
+
+ be holomorphic, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\left|f\right|$
+\end_inset
+
+ has no local maximum)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is not constant).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\left|f\right|$
+\end_inset
+
+ has no maximum in 
+\begin_inset Formula $\u$
+\end_inset
+
+)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is not constant).
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $\overline{\u}$
+\end_inset
+
+ is bounded and 
+\begin_inset Formula $f:\overline{\u}\to\bbc$
+\end_inset
+
+ is continuous, then 
+\begin_inset Formula $\max_{z\in\overline{\u}}\left|f\left(z\right)\right|$
+\end_inset
+
+ is attained on 
+\begin_inset Formula $\partial\u$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary (Minimum principle)
+\series default
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\u\to\bbc$
+\end_inset
+
+ be holomorphic, let 
+\begin_inset Formula $a\in\u$
+\end_inset
+
+ and let 
+\begin_inset Formula $r>0$
+\end_inset
+
+ such that 
+\begin_inset Formula $\overline{B}_{r}\left(a\right)\subseteq\u$
+\end_inset
+
+ and 
+\begin_inset Formula $0<\left|f\left(a\right)\right|=\min_{z\in\overline{B}_{r}\left(a\right)}\left|f\left(z\right)\right|$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is constant.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary (Schwarz lemma) [Schwarz 1869]
+\series default
+: Let 
+\begin_inset Formula $f:B_{1}\left(0\right)\to\bbc$
+\end_inset
+
+ be holomorphic such that 
+\begin_inset Formula $\left|f\right|\le1$
+\end_inset
+
+ and 
+\begin_inset Formula $f\left(0\right)=0$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall z\in B_{1}\left(0\right).\left|f\left(z\right)\right|\le\left|z\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left|f^{\prime}\left(0\right)\right|\le1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Assume that there exists 
+\begin_inset Formula $a\in B_{1}\left(0\right)\backslash\left\{ 0\right\} $
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|f\left(a\right)\right|=\left|a\right|$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\a\in\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(z\right)=e^{i\a}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Open mapping theorem)
+\series default
+: Let 
+\begin_inset Formula $\u\subseteq\bbc$
+\end_inset
+
+ be open and let 
+\begin_inset Formula $f:\u\to\bbc$
+\end_inset
+
+ be holomorphic and not constant, then 
+\begin_inset Formula $f\left(\u\right)$
+\end_inset
+
+ is open.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b,c,d\in\bbc$
+\end_inset
+
+, then (
+\begin_inset Formula $\frac{az+b}{cz+d}$
+\end_inset
+
+ is constant)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $ad-bc=0$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Möbius map)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b,c,d\in\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $ad-bc\ne0$
+\end_inset
+
+, then 
+\begin_inset Formula $f:\hat{\bbc}\to\hat{\bbc}$
+\end_inset
+
+ defined by 
+\begin_inset Formula $f\left(z\right)=\frac{az+b}{cz+d}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Extension of a Möbius map)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b,c,d\in\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $ad-bc\ne0$
+\end_inset
+
+, then 
+\begin_inset Formula $f:\hat{\bbc}\to\hat{\bbc}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\left(z\right)=\left\{ \begin{smallmatrix}\frac{az+b}{cz+d} &  & z\in\bbc\backslash\left\{ -\frac{d}{c}\right\} \\
+\infty &  & z=-\frac{d}{c}\\
+\frac{a}{c} &  & z=\infty
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\hat{\bbc}\to\hat{\bbc}$
+\end_inset
+
+ be a Möbius map, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous, injective and surjective.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Elementary Möbius map)
+\series default
+\color inherit
+: 
+\begin_inset Formula $f:\hat{\bbc}\to\hat{\bbc}$
+\end_inset
+
+ such that
+\end_layout
+
+\begin_layout Itemize
+Dilation: 
+\begin_inset Formula $\exists\lambda\in\bbr_{>0}.f\left(z\right)=\lambda z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Rotation: 
+\begin_inset Formula $\exists\theta\in\left(-\pi,\pi\right].f\left(z\right)=e^{i\theta}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Translation: 
+\begin_inset Formula $\exists a\in\bbc.f\left(z\right)=z+a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Inversion: 
+\begin_inset Formula $f\left(z\right)=\frac{1}{z}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ be a Möbius map, then there exist elementary Möbius maps 
+\begin_inset Formula $g_{1},\ldots,g_{n}:\bbc\to\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $f=g_{1}\circ\ldots\circ g_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Generalized circle)
+\series default
+\color inherit
+: A circle or a line.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ be a Möbius map and let 
+\begin_inset Formula $A\subseteq\bbc$
+\end_inset
+
+ be a generalized circle, then 
+\begin_inset Formula $f\left(A\right)$
+\end_inset
+
+ is a generalized circle.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b,c\in\hat{\bbc}$
+\end_inset
+
+ be distinct, then there exists a unique Möbius map 
+\begin_inset Formula $f:\hat{\bbc}\to\hat{\bbc}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(0\right)=a$
+\end_inset
+
+ and 
+\begin_inset Formula $f\left(1\right)=b$
+\end_inset
+
+ and 
+\begin_inset Formula $f\left(\infty\right)=c$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\hat{\bbc}$
+\end_inset
+
+ be generalized circles, then there exists a Möbius map 
+\begin_inset Formula $f:\hat{\bbc}\to\hat{\bbc}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(A\right)=B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Branch bonus
+inverted 0
+status collapsed
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\size huge
+Bonuses
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Adjacency matrix)
+\series default
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph on 
+\begin_inset Formula $n$
+\end_inset
+
+ vertices, then 
+\begin_inset Formula $A\in M_{n}\left(\left\{ 0,1\right\} \right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left(\left(A\right)_{i,j}=1\right)\iff\left(\left\{ i,j\right\} \in E\left(G\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a 
+\begin_inset Formula $k$
+\end_inset
+
+-regular graph, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is diagonalizable and 
+\begin_inset Formula $\text{spec}\left(A\right)\subseteq\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a 
+\begin_inset Formula $k$
+\end_inset
+
+-regular graph and let 
+\begin_inset Formula $\lambda\in\text{spec}\left(A\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\lambda\right|\le k$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a 
+\begin_inset Formula $k$
+\end_inset
+
+-regular graph, then 
+\begin_inset Formula $k\in\text{spec}\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a 
+\begin_inset Formula $k$
+\end_inset
+
+-regular graph, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is connected)
+\begin_inset Formula $\iff\left(r_{g}\left(k\right)=1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall z\in\bbc.f\left(z\right)^{2}=z$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is not continuous on 
+\begin_inset Formula $\bbc$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Fundamental theorem of algebra) [Gauss 1799]
+\series default
+: Let 
+\begin_inset Formula $p\in\bbc\left[x\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $\deg\left(p\right)\ge1$
+\end_inset
+
+, then 
+\begin_inset Formula $\exists\a\in\bbc.p\left(\a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Zero of a polynomial)
+\series default
+: Let 
+\begin_inset Formula $p\in\bbc\left[x\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $\deg\left(p\right)=k$
+\end_inset
+
+ and 
+\begin_inset Formula $p\left(z\right)=c\prod\left(z-a_{i}\right)^{\ell_{i}}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ a_{i}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Order of a zero of a polynomial)
+\series default
+: Let 
+\begin_inset Formula $p\in\bbc\left[x\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $\deg\left(p\right)=k$
+\end_inset
+
+ and 
+\begin_inset Formula $p\left(z\right)=c\prod\left(z-a_{i}\right)^{\ell_{i}}$
+\end_inset
+
+ and let 
+\begin_inset Formula $a_{i}$
+\end_inset
+
+ be a zero, then 
+\begin_inset Formula $\ell_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Rational function)
+\series default
+: Let 
+\begin_inset Formula $p,q\in\bbc\left[x\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{p}{q}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Order of a rational function)
+\series default
+: Let 
+\begin_inset Formula $p,q\in\bbc\left[x\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\ord\left(\frac{p}{q}\right)=\max\left\{ \deg\left(p\right),\deg\left(q\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition
+\series default
+: Let 
+\begin_inset Formula $p,q\in\bbc\left[x\right]$
+\end_inset
+
+ be coprime and let 
+\begin_inset Formula $a\in\bbc$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Pole of order 
+\begin_inset Formula $m$
+\end_inset
+
+ of 
+\begin_inset Formula $\frac{p}{q}$
+\end_inset
+
+: a zero of 
+\begin_inset Formula $q$
+\end_inset
+
+ of order 
+\begin_inset Formula $m$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Zero of order 
+\begin_inset Formula $m$
+\end_inset
+
+ of 
+\begin_inset Formula $\frac{p}{q}$
+\end_inset
+
+: a zero of 
+\begin_inset Formula $p$
+\end_inset
+
+ of order 
+\begin_inset Formula $m$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition
+\series default
+: Let 
+\begin_inset Formula $p,q\in\bbc\left[x\right]$
+\end_inset
+
+ be coprime, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\deg\left(p\right)>\deg\left(q\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\infty$
+\end_inset
+
+ is a pole of 
+\begin_inset Formula $\frac{p}{q}$
+\end_inset
+
+ of order 
+\begin_inset Formula $\deg\left(p\right)-\deg\left(q\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\deg\left(p\right)<\deg\left(q\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\infty$
+\end_inset
+
+ is a zero of 
+\begin_inset Formula $\frac{p}{q}$
+\end_inset
+
+ of order 
+\begin_inset Formula $\deg\left(q\right)-\deg\left(p\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition
+\series default
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ be rational, then we extend it to a function 
+\begin_inset Formula $f:\widehat{\bbc}\to\widehat{\bbc}$
+\end_inset
+
+ by
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $z\in\widehat{\bbc}$
+\end_inset
+
+ be a pole of 
+\begin_inset Formula $f$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(z\right)=\infty$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $\infty$
+\end_inset
+
+ is a zero of 
+\begin_inset Formula $f$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(\infty\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\infty$
+\end_inset
+
+ is not a pole and is not a zero, then 
+\begin_inset Formula $f\left(\infty\right)=\frac{a_{n}}{b_{n}}$
+\end_inset
+
+ where 
+\begin_inset Formula $a_{n},b_{n}$
+\end_inset
+
+ are the leading coefficients of the polynomials respectively.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $f:\widehat{\bbc}\to\widehat{\bbc}$
+\end_inset
+
+ be rational, then 
+\begin_inset Formula $\ord\left(f\right)=\#\left\{ \text{poles of }f\right\} =\#\left\{ \text{zeros of }f\right\} $
+\end_inset
+
+ where the poles and the zeros are counted with multiplicity.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $f:\widehat{\bbc}\to\widehat{\bbc}$
+\end_inset
+
+ be rational and let 
+\begin_inset Formula $a\in\hat{\bbc}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $a$
+\end_inset
+
+ is a zero of 
+\begin_inset Formula $f$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\lim_{z\to a}f\left(z\right)=0$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $a$
+\end_inset
+
+ is a pole of 
+\begin_inset Formula $f$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\lim_{z\to a}f\left(z\right)=\infty$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $f:\widehat{\bbc}\to\widehat{\bbc}$
+\end_inset
+
+ be rational and let 
+\begin_inset Formula $a\in\hat{\bbc}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $a$
+\end_inset
+
+ is a zero of 
+\begin_inset Formula $f$
+\end_inset
+
+ of order 
+\begin_inset Formula $k$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\frac{1}{a}$
+\end_inset
+
+ is a zero of 
+\begin_inset Formula $f\left(\frac{1}{z}\right)$
+\end_inset
+
+ of order 
+\begin_inset Formula $k$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $a$
+\end_inset
+
+ is a pole of 
+\begin_inset Formula $f$
+\end_inset
+
+ of order 
+\begin_inset Formula $k$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\frac{1}{a}$
+\end_inset
+
+ is a pole of 
+\begin_inset Formula $f\left(\frac{1}{z}\right)$
+\end_inset
+
+ of order 
+\begin_inset Formula $k$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Singular decomposition)
+\series default
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ be rational, then there exist a unique 
+\begin_inset Formula $g\in\bbc\left[x\right]$
+\end_inset
+
+ without a constant term and a rational 
+\begin_inset Formula $h:\bbc\to\bbc$
+\end_inset
+
+ without a pole at 
+\begin_inset Formula $\infty$
+\end_inset
+
+ such that 
+\begin_inset Formula $f=g+h$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Singular part at 
+\begin_inset Formula $\infty$
+\end_inset
+
+)
+\series default
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ be rational and let 
+\begin_inset Formula $f=g+h$
+\end_inset
+
+ be a singular decomposition, then 
+\begin_inset Formula $g_{\infty}=g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Singular part at 
+\begin_inset Formula $\a$
+\end_inset
+
+)
+\series default
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ be rational, denote 
+\begin_inset Formula $\tilde{f}\left(z\right)=f\left(\a+\frac{1}{z}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\tilde{f}=\tilde{g}+\tilde{h}$
+\end_inset
+
+ be a singular decomposition, then 
+\begin_inset Formula $g_{\a}\left(z\right)=\tilde{g}\left(\frac{1}{z-\a}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ be rational and let 
+\begin_inset Formula $\a\in\hat{\bbc}$
+\end_inset
+
+ be a pole, then 
+\begin_inset Formula $g_{\a}$
+\end_inset
+
+ has a finite value on 
+\begin_inset Formula $\hat{\bbc}\backslash\left\{ \a\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $g_{\a}\left(\a\right)=\infty$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ be rational and let 
+\begin_inset Formula $\a\in\bbc$
+\end_inset
+
+ be a pole, then 
+\begin_inset Formula $f-g_{\a}$
+\end_inset
+
+ has no pole at 
+\begin_inset Formula $\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Partial fraction decomposition)
+\series default
+: Let 
+\begin_inset Formula $f:\bbc\to\bbc$
+\end_inset
+
+ be rational with singular decomposition 
+\begin_inset Formula $f=g+h$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a_{1}\ldots\a_{n}\in\bbc$
+\end_inset
+
+ be poles, then there exists 
+\begin_inset Formula $c\in\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $f=\left(g+c\right)+\sum_{k=1}^{n}g_{\a_{k}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (South pole)
+\series default
+: In 
+\begin_inset Formula $\bbr^{3}$
+\end_inset
+
+ we denote 
+\begin_inset Formula $S=\left(0,0,-1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Stereographic projection from the south)
+\series default
+: Define 
+\begin_inset Formula $T:\bbc\to\bbs^{2}\backslash\left\{ S\right\} $
+\end_inset
+
+ by 
+\begin_inset Formula $T\left(x+iy\right)=\left(\frac{2x}{x^{2}+y^{2}+1},\frac{2y}{x^{2}+y^{2}+1},\frac{1-x^{2}-y^{2}}{x^{2}+y^{2}+1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Remark
+\series default
+: In the space 
+\begin_inset Formula $\bbr^{3}$
+\end_inset
+
+ define 
+\begin_inset Formula $\bbc$
+\end_inset
+
+ to be the first two axes, then 
+\begin_inset Formula $T\left(p\right)=\text{line}_{p,S}\cap\bbs^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Mercator projection)
+\series default
+: Define a continuous 
+\begin_inset Formula $p:\left[-\pi,\pi\right]\times\left(-\infty,\infty\right)\to\bbs^{2}\backslash\left\{ N,S\right\} $
+\end_inset
+
+ by 
+\begin_inset Formula $p\left(x+iy\right)=T\left(e^{i\left(x+iy\right)}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: 
+\begin_inset Formula $p_{\upharpoonright_{\left(-\frac{W}{2},\frac{W}{2}\right]\times\left[-\infty,\infty\right]}}$
+\end_inset
+
+ is injective and surjective.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Conformal function)
+\series default
+: A differentiable 
+\begin_inset Formula $f:\bbr^{2}\to\bbr^{2}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $a\in\bbr^{2}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\mathcal{D}_{f}\left(a\right)$
+\end_inset
+
+ is conformal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Conformal function)
+\series default
+: A differentiable 
+\begin_inset Formula $f:\bbr^{2}\to\bbs^{2}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $p\in\bbr^{2}$
+\end_inset
+
+ there exists 
+\begin_inset Formula $\left(a,b,c\right)\in\bbr^{3}\backslash\left\{ 0\right\} $
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\mathcal{D}_{f}\left(p\right)=\left(\begin{smallmatrix}a & f_{2}\left(p\right)c-f_{3}\left(p\right)b\\
+b & f_{3}\left(p\right)a-f_{1}\left(p\right)c\\
+c & f_{1}\left(p\right)b-f_{2}\left(p\right)a
+\end{smallmatrix}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Remark
+\series default
+: Let 
+\begin_inset Formula $f:\bbr^{2}\to\bbs^{2}$
+\end_inset
+
+ be conformal, then 
+\begin_inset Formula $f\left(p\right)\times\left(\begin{smallmatrix}a\\
+b\\
+c
+\end{smallmatrix}\right)=\left(\begin{smallmatrix}f_{2}\left(p\right)c-f_{3}\left(p\right)b\\
+f_{3}\left(p\right)a-f_{1}\left(p\right)c\\
+f_{1}\left(p\right)b-f_{2}\left(p\right)a
+\end{smallmatrix}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $f:\bbr^{2}\to\bbr^{2}$
+\end_inset
+
+ be conformal and let 
+\begin_inset Formula $g:\bbr^{2}\to\bbs^{2}$
+\end_inset
+
+ be conformal, then 
+\begin_inset Formula $g\circ f$
+\end_inset
+
+ is conformal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: 
+\begin_inset Formula $p$
+\end_inset
+
+ is conformal, 
+\begin_inset Formula $T$
+\end_inset
+
+ is conformal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: 
+\begin_inset Formula $T\circ p$
+\end_inset
+
+ is conformal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Area distortion)
+\series default
+: Let 
+\begin_inset Formula $p\in\bbr^{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\a_{T}\left(p\right)=\norm{\frac{\partial T}{\partial x}\left(p\right)}\norm{\frac{\partial T}{\partial y}\left(p\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\left(x,y\right)\in\bbr^{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\a_{T}\left(x,y\right)=\frac{4}{\left(1+x^{2}+y^{2}\right)^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Simple path)
+\series default
+: A path 
+\begin_inset Formula $\g:\left[a,b\right]\to\bbc$
+\end_inset
+
+ such that 
+\begin_inset Formula $\g_{\upharpoonright_{\left(a,b\right]}},\g_{\upharpoonright_{\left[a,b\right)}}$
+\end_inset
+
+ are injective.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Jordan curve theorem) [Jordan 1887]
+\series default
+: Let 
+\begin_inset Formula $\g:\left[a,b\right]\to\bbc$
+\end_inset
+
+ be a simple and closed path, then there exist path-connected 
+\begin_inset Formula $\Omega_{1},\Omega_{2}\subseteq\bbc\backslash\g\left(\left[a,b\right]\right)$
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\Omega_{1}\uplus\Omega_{2}=\bbc\backslash\g\left(\left[a,b\right]\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\Omega_{1}$
+\end_inset
+
+ is bounded and 
+\begin_inset Formula $\Omega_{2}$
+\end_inset
+
+ is not bounded.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $\g$
+\end_inset
+
+ be a simple closed piecewise smooth path and let 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ be the domain enclosed by 
+\begin_inset Formula $\g$
+\end_inset
+
+, then we have 
+\begin_inset Formula $\vol\left(\Omega\right)=\frac{1}{2}\intop_{\g}x\text{d}y-\frac{1}{2}\intop_{\g}y\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $\g$
+\end_inset
+
+ be a simple closed piecewise smooth path and let 
+\begin_inset Formula $\Omega$
+\end_inset
+
+ be the domain enclosed by 
+\begin_inset Formula $\g$
+\end_inset
+
+, then 
+\begin_inset Formula $\vol\left(\Omega\right)=-\frac{i}{2}\intop_{\g}\overline{z}\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then we have 
+\begin_inset Formula $\intop_{0}^{2\pi}\left(\cos\left(t\right)\right)^{2n}\text{d}t=\frac{2\pi}{4^{n}}\cdot{2n \choose n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Arithmetic sequence)
+\series default
+: Let 
+\begin_inset Formula $a\in\bbz$
+\end_inset
+
+ and let 
+\begin_inset Formula $d\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $a+d\bbz$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then there do not exist 
+\begin_inset Formula $a_{1}\ldots a_{n}\in\bbz$
+\end_inset
+
+ and there do not exist distinct 
+\begin_inset Formula $d_{1}\ldots d_{n}\in\bbn_{+}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bbz=\biguplus_{k=1}^{n}\left(a_{k}+d_{k}\bbz\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\le$
+\end_inset
+
+ be a total order relation on 
+\begin_inset Formula $\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\bbc,\le\right)$
+\end_inset
+
+ is not an ordered field.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

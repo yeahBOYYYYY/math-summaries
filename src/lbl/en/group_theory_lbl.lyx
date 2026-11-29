@@ -1,0 +1,11920 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{centernot}
+\usepackage{enumitem}
+\usepackage{chngcntr}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usepackage{wrapfig}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usepackage{xcolor}
+% \usepackage[cm]{fullpage}
+\usepackage{polynom}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+
+% it's here?
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+
+% tikz
+\usetikzlibrary{math}
+\usetikzlibrary{shadows,trees}
+\tikzset{edge from parent fork down, level distance=2cm, every node/.style= {rectangle,rounded corners, minimum height=8mm, very thick, align=center}}
+
+% enumarte
+\counterwithin*{section}{part}
+\setlist{nosep, noitemsep}
+\setlist[enumerate,1]{label = \arabic*., ref = \arabic*}
+\setlist[enumerate,2]{label = \alph*), ref = \theenumi.\emph{\alph*}}
+\setlist[enumerate,3]{label = .\roman*, ref = \theenumii.\roman*}
+\setlist[itemize,1]{label={\textbullet}}
+
+% colors
+\definecolor{blue}{RGB}{14,107,217}
+\definecolor{green}{RGB}{0,158,40}
+\definecolor{red}{RGB}{235,16,16}
+\definecolor{brown}{RGB}{164,66,0}
+\definecolor{orange}{RGB}{231,135,26}
+\definecolor{purple}{RGB}{94,53,177}
+\definecolor{keywordcolor}{RGB}{255,117,0}
+\definecolor{commentcolor}{RGB}{128,128,128}
+\definecolor{stringcolor}{RGB}{0,168,0}
+\definecolor{remarkcolor}{RGB}{150,145,91} % 255,225,88
+
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{gray}{#1}}
+\SetCommentSty{mycommfont}
+
+% hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+\newcommand\colorAutoref[1]{{\hypersetup{linkcolor=blue}\autoref{#1}}}  %% allows for calls to \autoref{} that have a different color from other links.
+
+% math font and implies arrow
+% \setmathfont{NewCMMath-Regular.otf}
+\let\RonMikhelmanLol\implies
+\renewcommand{\implies}{\negthickspace\RonMikhelmanLol\negthickspace}
+\let\RonMikhelmanLoll\iff
+\renewcommand{\iff}{\negthickspace\RonMikhelmanLoll\negthickspace}
+\let\RonMikhelmanLolll\impliedby
+\renewcommand{\impliedby}{\negthickspace\RonMikhelmanLolll\negthickspace}
+
+%for defnos
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{1pt}
+\def\columnseprulecolor{\color{black}}
+
+% reversed nicefrac for coset
+\newcommand{\tmprevnicefrac}[2]{\left.\raisebox{-0.15em}{$\scriptstyle #1$} \middle\backslash \raisebox{0.15em}{$\scriptstyle #2$}\right.}
+\AtBeginDocument{\newfontfamily\hebrewfont{David CLM}}
+\end_preamble
+\options no-math
+\use_default_options true
+\begin_modules
+algorithm2e
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 66
+PackageOptions algorithm2e vlined
+\end_local_layout
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "Times New Roman"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Group Theory lbl"
+\pdf_author "Ron Mikhelman"
+\pdf_subject "Math Summeries"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 2
+\use_package mathdots 2
+\use_package mathtools 2
+\use_package mhchem 2
+\use_package stackrel 2
+\use_package stmaryrd 2
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\branch nnn
+\selected 0
+\filename_suffix 0
+\color background background
+\end_branch
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle empty
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand include
+filename "../../macros.lyx"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\rnicefrac}[2]{\tmprevnicefrac{#1}{#2}}
+{#1\backslash#2}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Binary operations)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $A\times A\to A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $*$
+\end_inset
+
+ be a binary operation on 
+\begin_inset Formula $A$
+\end_inset
+
+, then 
+\begin_inset Formula $a*b=*\left(a,b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $*$
+\end_inset
+
+ be a binary operation, then 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $e\in G$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+Associativity: for all 
+\begin_inset Formula $a,b,c\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $a*\left(b*c\right)=\left(a*b\right)*c$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Identity element: for all 
+\begin_inset Formula $a\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $a*e=e*a=a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Inverse element: for all 
+\begin_inset Formula $a\in G$
+\end_inset
+
+ there exists 
+\begin_inset Formula $b\in G$
+\end_inset
+
+ such that 
+\begin_inset Formula $a*b=e=b*a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $S\left(X\right)=\left\{ f:X\to X\mid f\text{ is invertible}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Symmetric group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\left(S\left(X\right),\circ\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then the symmetric group over 
+\begin_inset Formula $X$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $S_{n}=S\left(\left[n\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|S_{n}\right|=n!$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\gl}{\text{GL}}
+{\text{GL}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (General linear group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field and let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\gl_{n}\left(\bbf\right),\cdot\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field and let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then the general linear group of size 
+\begin_inset Formula $n$
+\end_inset
+
+ over 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Additive group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf\in\left\{ \bbz,\bbq,\bbr,\bbc\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\bbf,+\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbc$
+\end_inset
+
+, then 
+\begin_inset Formula $A^{*}=A^{\times}=A\backslash\left\{ 0\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Multiplicative group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf^{*}\in\left\{ \bbq^{*},\bbr^{*},\bbc^{*}\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\bbf^{*},\cdot\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Trivial group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $x$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\left\{ x\right\} ,\id\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\sim_{n}\subseteq\bbz^{2}$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\left(x\sim_{n}y\right)\iff\left(n|\left(x-y\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbz_{n}=\nicefrac{\bbz^{2}}{\sim_{n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $C_{n}=\bbz_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $+:C_{n}\times C_{n}\to C_{n}$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\left[x\right]_{\sim_{n}}+\left[y\right]_{\sim_{n}}=\left[x+y\right]_{\sim_{n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Group of integers modulo 
+\begin_inset Formula $n$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(C_{n},+\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then the group of integers modulo 
+\begin_inset Formula $n$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|C_{n}\right|=n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Remark
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then we embed 
+\begin_inset Formula $\bbz_{n}\hookrightarrow\left\{ 0,\ldots,n-1\right\} $
+\end_inset
+
+ by 
+\begin_inset Formula $\left[i\right]_{\sim_{n}}\mapsto\left(i\%n\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Abelian/commutative group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $g,h\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $g*h=h*g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge3}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(S_{n},\circ\right)$
+\end_inset
+
+ is not abelian.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\gl_{n}\left(\bbf\right),\cdot\right)$
+\end_inset
+
+ is not abelian.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(C_{n},+\right)$
+\end_inset
+
+ is abelian.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Finite group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|G\right|\in\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Infinite group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|G\right|\ge\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Order of a group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a finite group, then 
+\begin_inset Formula $\ord\left(G\right)=\left|G\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Order of a group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an infinite group, then 
+\begin_inset Formula $\ord\left(G\right)=\infty$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $o\left(G\right)=\ord\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Subgroup)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\subseteq G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(H,*_{\upharpoonright_{H\times H}}\right)$
+\end_inset
+
+ such that
+\end_layout
+
+\begin_layout Itemize
+Closure under multiplication: for all 
+\begin_inset Formula $a,b\in H$
+\end_inset
+
+ we have 
+\begin_inset Formula $a*b\in H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Closure under inverses: for all 
+\begin_inset Formula $a\in H$
+\end_inset
+
+ we have 
+\begin_inset Formula $a^{-1}\in H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Identity element: let 
+\begin_inset Formula $e$
+\end_inset
+
+ be the identity element of 
+\begin_inset Formula $G$
+\end_inset
+
+, then 
+\begin_inset Formula $e\in H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\subseteq G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left(H,*_{\upharpoonright_{H\times H}}\right)$
+\end_inset
+
+ is a subgroup, then 
+\begin_inset Formula $H\le G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\in\P\left(G\right)\backslash\left\{ \emptyset\right\} $
+\end_inset
+
+, then (
+\begin_inset Formula $H\le G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $a,b\in H$
+\end_inset
+
+ we have 
+\begin_inset Formula $a*b^{-1}\in H$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $A,B\subseteq G$
+\end_inset
+
+, then 
+\begin_inset Formula $A*B=\left\{ a*b\mid\left(a\in A\right)\land\left(b\in B\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\subseteq G$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $g*H=\left\{ g\right\} *H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(n\bbz,+\right)\le\left(\bbz,+\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\sl}{\text{SL}}
+{\text{SL}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field, then 
+\begin_inset Formula $\left(\sl_{n}\left(\bbf\right),\cdot\right)\le\left(\gl_{n}\left(\bbf\right),\cdot\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $R_{n}=\left\{ z\in\bbc\mid z^{n}=1\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(R_{n},\cdot\right)\le\left(\bbc^{*},\cdot\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $G\le G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\left\{ e\right\} \le G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark
+\series default
+\color inherit
+: From here on, when the operation of the group is clear, we denote the group by the set alone.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group, then there exists a unique 
+\begin_inset Formula $e\in G$
+\end_inset
+
+ such that 
+\begin_inset Formula $a*e=e*a=a$
+\end_inset
+
+ for all 
+\begin_inset Formula $a\in G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $a\in G$
+\end_inset
+
+, then there exists a unique 
+\begin_inset Formula $b\in G$
+\end_inset
+
+ such that 
+\begin_inset Formula $a*b=e=b*a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $a\in G$
+\end_inset
+
+ and let 
+\begin_inset Formula $b\in G$
+\end_inset
+
+ be an inverse element of 
+\begin_inset Formula $a$
+\end_inset
+
+, then 
+\begin_inset Formula $a^{-1}=b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $a,b\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(a*b\right)^{-1}=b^{-1}*a^{-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $a\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(a^{-1}\right)^{-1}=a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary (Left cancellation law)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $a,b,c\in G$
+\end_inset
+
+ such that 
+\begin_inset Formula $a*b=a*c$
+\end_inset
+
+, then 
+\begin_inset Formula $b=c$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary (Right cancellation law)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $a,b,c\in G$
+\end_inset
+
+ such that 
+\begin_inset Formula $b*a=c*a$
+\end_inset
+
+, then 
+\begin_inset Formula $b=c$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $g^{0}=e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $g^{n}=g*g^{n-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $g^{-n}=\left(g^{n}\right)^{-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $g^{-n}=\left(g^{-1}\right)^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Product group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right),\left(H,\otimes\right)$
+\end_inset
+
+ be groups, define 
+\begin_inset Formula $\left(g,h\right)\cdot\left(g^{\prime},h^{\prime}\right)=\left(g*g^{\prime},h\otimes h^{\prime}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $g,g^{\prime}\in G$
+\end_inset
+
+ and for all 
+\begin_inset Formula $h,h^{\prime}\in H$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(G\times H,\cdot\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right),\left(H,\otimes\right)$
+\end_inset
+
+ be groups, then the product group of 
+\begin_inset Formula $G,H$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right),\left(H,\otimes\right)$
+\end_inset
+
+ be groups, then (the product group of 
+\begin_inset Formula $H,G$
+\end_inset
+
+ is abelian)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $H,G$
+\end_inset
+
+ are abelian).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H,K\le G$
+\end_inset
+
+, then (
+\begin_inset Formula $H*K\le G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $HK=KH$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H,K\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\left(K\subseteq H\right)\lor\left(H\subseteq K\right)\right)\iff\left(H\cup K\le G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\stab}{\text{Stab}}
+{\text{Stab}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $\stab\left(Y\right)=\left\{ \pi\in S\left(X\right)\mid\forall y\in Y.\pi\left(y\right)=y\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $\stab\left(Y\right)\le S\left(X\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $I$
+\end_inset
+
+ and let 
+\begin_inset Formula $\left\{ H_{i}\right\} _{I\in I}\subseteq\P\left(G\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $H_{i}\le G$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in I$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcap_{i\in I}H_{i}\le G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $X\subseteq G$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{F}\left(X\right)=\left\{ H\le G\mid X\subseteq H\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Group generated by a subset)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $X\subseteq G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<X\right>=\bigcap_{H\in\mathcal{F}\left(X\right)}H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $X\subseteq G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<X\right>\le G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim (Minimality of the generated group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $X\subseteq G$
+\end_inset
+
+ and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ such that 
+\begin_inset Formula $X\subseteq H$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<X\right>\subseteq H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $X\subseteq G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<X\right>=\left\{ \prod_{i=1}^{k}x_{i}^{s_{i}}\bmid\left(k\in\bbn\right)\land\left(x\in X^{k}\right)\land\left(s\in\left\{ \pm1\right\} ^{k}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Generating set of a group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $X\subseteq G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left<X\right>=G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Finitely generated group, f.g.)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that there exists a finite generating set.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Cyclic group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left<g\right>=G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<g\right>=\left\{ g^{k}\mid k\in\bbz\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $n,m\in\bbz$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $g^{n+m}=g^{n}*g^{m}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $n,m\in\bbz$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(g^{n}\right)^{m}=g^{n\cdot m}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is cyclic)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ such that 
+\begin_inset Formula $G=\left\{ g^{k}\mid k\in\bbz\right\} $
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a cyclic group, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is abelian.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Order of an element)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\ord\left(g\right)=\ord\left(\left<g\right>\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\ord\left(g\right)=\min\left\{ n\in\bbn_{+}\mid g^{n}=e\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ where 
+\begin_inset Formula $\ord\left(g\right)<\infty$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(g^{n}=e\right)\iff\left(\ord\left(g\right)|n\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $i\in\bbz_{n}$
+\end_inset
+
+, then (
+\begin_inset Formula $\left<i\right>=\bbz_{n}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $i,n$
+\end_inset
+
+ are coprime).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a cyclic group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $H$
+\end_inset
+
+ is cyclic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left(\bbq,+\right)$
+\end_inset
+
+ is not f.g.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Right coset)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $H*g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Left coset)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $g*H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Representative of a right coset)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $Hg$
+\end_inset
+
+ be a right coset, then 
+\begin_inset Formula $g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Representative of a left coset)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $gH$
+\end_inset
+
+ be a left coset, then 
+\begin_inset Formula $g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an abelian group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $Hg=gH$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(gH\right)^{-1}=Hg^{-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then (
+\begin_inset Formula $g\in H$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $gH=H$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then (
+\begin_inset Formula $g\in H$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $Hg=H$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\nicefrac{G}{H}=\left\{ gH\mid g\in G\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\rnicefrac HG=\left\{ Hg\mid g\in G\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\nicefrac{G}{H}$
+\end_inset
+
+ is a partition of 
+\begin_inset Formula $G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ and let 
+\begin_inset Formula $g_{1},g_{2}\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(g_{1}H=g_{2}H\right)\iff\left(g_{2}^{-1}g_{1}\in H\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Trivial coset)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $eH$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Index of a subgroup in a group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[G:H\right]=\left|\nicefrac{G}{H}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[G:H\right]=\left|\rnicefrac HG\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\ord\left(G\right)=\ord\left(H\right)\cdot\left[G:H\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem [Lagrange 1771]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\ord\left(H\right)|\ord\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\ord\left(g\right)|\ord\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ and let 
+\begin_inset Formula $K\le H$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[G:K\right]=\left[G:H\right]\cdot\left[H:K\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group where 
+\begin_inset Formula $\ord\left(G\right)=p$
+\end_inset
+
+, then for all 
+\begin_inset Formula $g\in G\backslash\left\{ e\right\} $
+\end_inset
+
+ we have 
+\begin_inset Formula $G=\left<g\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group where 
+\begin_inset Formula $\ord\left(G\right)=p$
+\end_inset
+
+, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is cyclic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary (Fermat's little theorem) [Fermat 1640]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ where 
+\begin_inset Formula $\gcd\left(n,p\right)=1$
+\end_inset
+
+, then 
+\begin_inset Formula $n^{p-1}\equiv1\mod p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H,K\le G$
+\end_inset
+
+ be finite groups, then 
+\begin_inset Formula $\left|HK\right|=\frac{\left|H\right|\cdot\left|K\right|}{\left|H\cap K\right|}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p,q\in\bbp$
+\end_inset
+
+ where 
+\begin_inset Formula $p>q$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group where 
+\begin_inset Formula $\left|G\right|=pq$
+\end_inset
+
+, then for all 
+\begin_inset Formula $H,K\le G$
+\end_inset
+
+ where 
+\begin_inset Formula $\ord\left(H\right)=p$
+\end_inset
+
+ and 
+\begin_inset Formula $\ord\left(K\right)=p$
+\end_inset
+
+ we have 
+\begin_inset Formula $K=H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge3}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\nicefrac{S_{n}}{\stab\left(1\right)}\right)\cap\left(\rnicefrac{\stab\left(1\right)}{S_{n}}\right)=\left\{ \stab\left(1\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Double coset)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H,K\le G$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $HgK$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H,K\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ HgK\mid g\in G\right\} $
+\end_inset
+
+ is a partition of 
+\begin_inset Formula $G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Homomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups, then 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+Preservation of the identity element: 
+\begin_inset Formula $\varphi\left(e_{G}\right)=e_{H}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Preservation of multiplication: for all 
+\begin_inset Formula $a,b\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $\varphi\left(a\cdot b\right)=\varphi\left(a\right)\cdot\varphi\left(b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Preservation of inverses: for all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $\varphi\left(g^{-1}\right)=\varphi\left(g\right)^{-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups and let 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+, then (
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is a homomorphism)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $a,b\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $\varphi\left(a\cdot b^{-1}\right)=\varphi\left(a\right)\cdot\varphi\left(b\right)^{-1}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Kernel of a homomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups and let 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+ be a homomorphism, then 
+\begin_inset Formula $\ker\left(\varphi\right)=\left\{ g\in G\mid\varphi\left(g\right)=e_{H}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups and let 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+ be a homomorphism, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\im\left(\varphi\right)\le H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\ker\left(\varphi\right)\le G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is injective)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\ker\left(\varphi\right)=\left\{ e_{G}\right\} $
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H,K$
+\end_inset
+
+ be groups, let 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+ be a homomorphism and let 
+\begin_inset Formula $\psi:H\to K$
+\end_inset
+
+ be a homomorphism, then 
+\begin_inset Formula $\psi\circ\varphi$
+\end_inset
+
+ is a homomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups, let 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+ be a homomorphism and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\ord\left(\varphi\left(g\right)\right)|\ord\left(g\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\id$
+\end_inset
+
+ is a homomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim (Trivial homomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\varphi:G\to\left\{ e\right\} $
+\end_inset
+
+ defined by 
+\begin_inset Formula $\varphi\left(g\right)=e$
+\end_inset
+
+ for all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ is a homomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim (Inclusion homomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\id:H\to G$
+\end_inset
+
+ is a homomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field and let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a vector space over 
+\begin_inset Formula $\bbf$
+\end_inset
+
+, then 
+\begin_inset Formula $\det:\gl\left(V\right)\to\bbf^{*}$
+\end_inset
+
+ is a homomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Permutation matrix)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\rho:S_{n}\to\gl_{n}\left(\bbr\right)$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\left(\rho\left(\sigma\right)\right)_{i,j}=\left\{ \begin{smallmatrix}1 &  & j=\sigma\left(i\right)\\
+0 &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+ for all 
+\begin_inset Formula $i,j\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, let 
+\begin_inset Formula $\sigma\in S_{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $v\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\rho\left(\sigma\right)\cdot v=\left(\begin{smallmatrix}v_{\sigma\left(1\right)}\\
+\vdots\\
+v_{\sigma\left(n\right)}
+\end{smallmatrix}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\rho:S_{n}\to\gl_{n}\left(\bbr\right)$
+\end_inset
+
+ is a homomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sigma\in S_{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\det\left(\rho\left(\sigma\right)\right)\in\left\{ \pm1\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Sign of a permutation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\sign:S_{n}\to\left\{ \pm1\right\} $
+\end_inset
+
+ defined by 
+\begin_inset Formula $\sign=\det\circ\rho$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\sign$
+\end_inset
+
+ is a homomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sigma\in S_{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sign\left(\sigma\right)=\frac{\prod_{i<j}\left(\sigma\left(i\right)-\sigma\left(j\right)\right)}{\prod_{i<j}\left(i-j\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sigma\in S_{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sign\left(\sigma\right)=\left(-1\right)^{\left|\left\{ \left(i,j\right)\in\left[n\right]^{2}\bmid\left(i<j\right)\land\left(\sigma\left(i\right)>\sigma\left(j\right)\right)\right\} \right|}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Alternating group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $A_{n}=\ker\left(\sign\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $A_{n}\le S_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Isomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups, then an invertible homomorphism 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be isomorphic groups, then 
+\begin_inset Formula $G\cong H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups and let 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+ be an isomorphism, then 
+\begin_inset Formula $\varphi^{-1}$
+\end_inset
+
+ is an isomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H,K$
+\end_inset
+
+ be groups, let 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+ be an isomorphism and let 
+\begin_inset Formula $\psi:H\to K$
+\end_inset
+
+ be an isomorphism, then 
+\begin_inset Formula $\psi\circ\varphi$
+\end_inset
+
+ is an isomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a set of groups, then 
+\begin_inset Formula $\cong$
+\end_inset
+
+ is an equivalence relation on 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $C_{n}\cong R_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups, let 
+\begin_inset Formula $S\subseteq G$
+\end_inset
+
+ where 
+\begin_inset Formula $\left<S\right>=G$
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi,\psi:G\to H$
+\end_inset
+
+ be homomorphisms where 
+\begin_inset Formula $\varphi_{\upharpoonright_{S}}=\psi_{\upharpoonright_{S}}$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi=\psi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Monomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups, then an injective homomorphism 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Epimorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups, then a surjective homomorphism 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Automorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then an isomorphism 
+\begin_inset Formula $\varphi:G\to G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\aut}{\text{Aut}}
+{\text{Aut}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\aut\left(G\right)=\left\{ \varphi:G\to G\mid\varphi\text{ is an automorphism}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\left(\aut\left(G\right),\circ\right)$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Klein group)
+\series default
+\color inherit
+: 
+\begin_inset Formula $K=C_{2}\times C_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: The Klein group is abelian.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: The Klein group is not cyclic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: The Klein group is not isomorphic to 
+\begin_inset Formula $C_{4}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Conjugation function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $c_{g}:G\to G$
+\end_inset
+
+ defined by 
+\begin_inset Formula $c_{g}\left(x\right)=gxg^{-1}$
+\end_inset
+
+ for all 
+\begin_inset Formula $x\in G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $c_{g}$
+\end_inset
+
+ is an automorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Inner automorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then an automorphism 
+\begin_inset Formula $\varphi:G\to G$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\varphi=c_{g}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\inn}{\text{Inn}}
+{\text{Inn}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\inn\left(G\right)=\left\{ c_{g}\mid g\in G\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Normal subgroup)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $c_{g}\left(H\right)=H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ be normal, then 
+\begin_inset Formula $H\unlhd G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $H\unlhd G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $g^{-1}Hg=H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $gHg^{-1}=H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $gH=Hg$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $g^{-1}Hg\subseteq H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $H\subseteq g^{-1}Hg$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\nicefrac{G}{H}=\rnicefrac HG$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ where 
+\begin_inset Formula $\left[G:H\right]=2$
+\end_inset
+
+, then 
+\begin_inset Formula $H\unlhd G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\inn\left(G\right)\unlhd\aut\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Characteristic subgroup)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $K\le G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\varphi\in\aut\left(G\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $\varphi\left(K\right)=K$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\ch}{\text{ char }}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $K\le G$
+\end_inset
+
+ be characteristic, then 
+\begin_inset Formula $K\ch G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $K\text{ char }G$
+\end_inset
+
+, then 
+\begin_inset Formula $K\unlhd G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\unlhd G$
+\end_inset
+
+ and let 
+\begin_inset Formula $K\ch H$
+\end_inset
+
+, then 
+\begin_inset Formula $K\unlhd G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Center of a group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\mathcal{Z}\left(G\right)=\left\{ g\in G\mid\forall h\in G.gh=hg\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\mathcal{Z}\left(G\right)\unlhd G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Heisenberg group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a finite field, then 
+\begin_inset Formula $\mathcal{H}\left(\bbf\right)=\left\{ \left(\begin{smallmatrix}1 & a & b\\
+ & 1 & c\\
+ &  & 1
+\end{smallmatrix}\right)\bmid a,b,c\in\bbf\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a finite field, then 
+\begin_inset Formula $\mathcal{H}\left(\bbf\right)$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a finite field, then 
+\begin_inset Formula $\mathcal{Z}\left(\mathcal{H}\left(\bbf\right)\right)\cong\left(\bbf,+\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups and let 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+ be a homomorphism, then 
+\begin_inset Formula $\ker\left(\varphi\right)\unlhd G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $A_{n}\unlhd S_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Simple group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $H\unlhd G$
+\end_inset
+
+ we have 
+\begin_inset Formula $H\in\left\{ \left\{ e\right\} ,G\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $C_{p}$
+\end_inset
+
+ is simple.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\text{odd}}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sl_{n}\left(\bbr\right)$
+\end_inset
+
+ is simple.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+, define 
+\begin_inset Formula $*:\nicefrac{G}{N}\times\nicefrac{G}{N}\to\nicefrac{G}{N}$
+\end_inset
+
+ by 
+\begin_inset Formula $\left(gN\right)*\left(hN\right)=\left(g*h\right)N$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Quotient group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(G,*\right)$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\nicefrac{G}{N},*\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+, then the quotient group is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Quotient map)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+, then 
+\begin_inset Formula $q:G\to\nicefrac{G}{N}$
+\end_inset
+
+ defined by 
+\begin_inset Formula $q\left(g\right)=gN$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+ and let 
+\begin_inset Formula $q$
+\end_inset
+
+ be the quotient map, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $q$
+\end_inset
+
+ is a homomorphism.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\ker\left(q\right)=N$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $q$
+\end_inset
+
+ is surjective.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then (
+\begin_inset Formula $H\unlhd G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists an automorphism 
+\begin_inset Formula $\varphi:G\to G$
+\end_inset
+
+ such that 
+\begin_inset Formula $H=\ker\left(\varphi\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\nicefrac{\bbz}{n\bbz}\cong\bbz_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (First isomorphism theorem) [Noether 1927]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups and let 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+ be a homomorphism, then 
+\begin_inset Formula $\nicefrac{G}{\ker\left(\varphi\right)}\cong\im\left(\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a cyclic group, then exactly one of the following holds
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G\cong\bbz$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $G\cong\bbz_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\left|\nicefrac{G}{\mathcal{Z}\left(G\right)}\right|\notin\bbp$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim (Internal direct product)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H,K\unlhd G$
+\end_inset
+
+ where 
+\begin_inset Formula $HK=G$
+\end_inset
+
+ and 
+\begin_inset Formula $H\cap K=\left\{ e\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $G\cong H\times K$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary (Chinese remainder theorem) [Sunzi 3??]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,m\in\bbn$
+\end_inset
+
+ be coprime, then 
+\begin_inset Formula $\bbz_{nm}\cong\bbz_{n}\times\bbz_{m}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ of index 
+\begin_inset Formula $p$
+\end_inset
+
+ and let 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+ of index 
+\begin_inset Formula $p$
+\end_inset
+
+ where 
+\begin_inset Formula $H\ne N$
+\end_inset
+
+, then 
+\begin_inset Formula $G=HN$
+\end_inset
+
+ and 
+\begin_inset Formula $p^{2}|\ord\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Semidirect product)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $H,K$
+\end_inset
+
+ be groups and let 
+\begin_inset Formula $\varphi:K\to\aut\left(H\right)$
+\end_inset
+
+ be a homomorphism, define
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(h,k\right)\cdot\left(h^{\prime},k^{\prime}\right)=\left(h\cdot\varphi\left(k\right)\left(h^{\prime}\right),k\cdot k^{\prime}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $h,h^{\prime}\in H$
+\end_inset
+
+ and for all 
+\begin_inset Formula $k,k^{\prime}\in K$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(H\times K,\cdot\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $H,K$
+\end_inset
+
+ be groups and let 
+\begin_inset Formula $\varphi:K\to\aut\left(H\right)$
+\end_inset
+
+, then the semidirect product is 
+\begin_inset Formula $H\rtimes_{\varphi}K$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $H,K$
+\end_inset
+
+ be groups and let 
+\begin_inset Formula $\varphi:K\to\aut\left(H\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $H\rtimes_{\varphi}K$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $H,K$
+\end_inset
+
+ be groups, define 
+\begin_inset Formula $\varphi:K\to\aut\left(H\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $\varphi\left(k\right)=\id_{H}$
+\end_inset
+
+ for all 
+\begin_inset Formula $k\in K$
+\end_inset
+
+, then 
+\begin_inset Formula $H\rtimes_{\varphi}K\cong H\times K$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\aff}{\text{Aff}}
+{\text{Aff}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field, then 
+\begin_inset Formula $\aff\left(\bbf\right)=\left\{ f:\bbf\to\bbf\mid\exists a\in\bbf^{\times}\left(\exists b\in\bbf\left(\forall x\in\bbf\left(f\left(x\right)=ax+b\right)\right)\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field, then 
+\begin_inset Formula $\left(\aff\left(\bbf\right),\circ\right)$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field, define 
+\begin_inset Formula $\varphi:\bbf^{\times}\to\aut\left(\bbf\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $\varphi\left(a\right)\left(b\right)=ab$
+\end_inset
+
+ for all 
+\begin_inset Formula $a\in\bbf^{\times}$
+\end_inset
+
+ and for all 
+\begin_inset Formula $b\in\bbf$
+\end_inset
+
+, then 
+\begin_inset Formula $\aff\left(\bbf\right)\cong\bbf\rtimes_{\varphi}\bbf^{\times}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\iso}{\text{Iso}}
+{\text{Iso}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{2}$
+\end_inset
+
+ be a regular polygon, then 
+\begin_inset Formula $\iso\left(P\right)=\left\{ \varphi:\bbr^{2}\to\bbr^{2}\mid\left(\varphi\text{ is an isometry}\right)\land\left(\varphi\left(P\right)=P\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Dihedral group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{2}$
+\end_inset
+
+ be a regular polygon with 
+\begin_inset Formula $n$
+\end_inset
+
+ vertices, then 
+\begin_inset Formula $D_{n}=\iso\left(P\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(D_{n},\circ\right)$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then 
+\begin_inset Formula $D_{n}\cong\left<r,s\mid s^{2}=e,r^{n}=e,srs=r^{-1}\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $n\in\bbn_{\text{even}}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ D_{n},\left<sr,r^{2}\right>,\left<s,r^{2}\right>\right\} \cup\left\{ H\le\left<r\right>\right\} $
+\end_inset
+
+ are all the normal subgroups of 
+\begin_inset Formula $D_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $n\in\bbn_{\text{odd}}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ D_{n}\right\} \cup\left\{ H\le\left<r\right>\right\} $
+\end_inset
+
+ are all the normal subgroups of 
+\begin_inset Formula $D_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\mathcal{H}\left(\bbf_{2}\right)\cong D_{4}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim (Internal semidirect product)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $K\le G$
+\end_inset
+
+, let 
+\begin_inset Formula $H\unlhd G$
+\end_inset
+
+ where 
+\begin_inset Formula $HK=G$
+\end_inset
+
+ and 
+\begin_inset Formula $H\cap K=\left\{ e\right\} $
+\end_inset
+
+ and define 
+\begin_inset Formula $\varphi:K\to\aut\left(H\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $\varphi\left(k\right)=c_{k}$
+\end_inset
+
+ for all 
+\begin_inset Formula $k\in K$
+\end_inset
+
+, then 
+\begin_inset Formula $G\cong H\rtimes_{\varphi}K$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+ and define 
+\begin_inset Formula $\varphi:C_{2}\to\aut\left(C_{n}\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $\varphi\left(k\right)=c_{k}$
+\end_inset
+
+ for all 
+\begin_inset Formula $k\in K$
+\end_inset
+
+, then 
+\begin_inset Formula $D_{n}\cong C_{n}\rtimes_{\varphi}C_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $K\unlhd A_{4}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Solvable group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and there exist 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G_{n}=G$
+\end_inset
+
+ and 
+\begin_inset Formula $G_{0}=\left\{ e\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G_{i-1}\unlhd G_{i}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\nicefrac{G_{i}}{G_{i-1}}$
+\end_inset
+
+ is abelian for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an abelian group, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is solvable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a simple group where 
+\begin_inset Formula $G$
+\end_inset
+
+ is not abelian, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is not solvable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\left[4\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $S_{n}$
+\end_inset
+
+ is solvable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Nilpotent group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and there exist 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G_{n}=G$
+\end_inset
+
+ and 
+\begin_inset Formula $G_{0}=\left\{ e\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G_{i-1}\unlhd G$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\nicefrac{G_{i}}{G_{i-1}}\le\mathcal{Z}\left(\nicefrac{G}{G_{i-1}}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a nilpotent group, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is solvable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem (Second isomorphism theorem) [Noether 1927]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ and let 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+, then 
+\begin_inset Formula $\nicefrac{H}{\left(H\cap N\right)}\cong\nicefrac{\left(HN\right)}{N}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $N,K\unlhd G$
+\end_inset
+
+ where 
+\begin_inset Formula $K\le N$
+\end_inset
+
+, then 
+\begin_inset Formula $\nicefrac{N}{K}\unlhd\nicefrac{G}{K}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem (Third isomorphism theorem) [Noether 1927]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $N,K\unlhd G$
+\end_inset
+
+ where 
+\begin_inset Formula $K\le N$
+\end_inset
+
+, then 
+\begin_inset Formula $\nicefrac{G}{N}\cong\nicefrac{\left(\nicefrac{G}{K}\right)}{\left(\nicefrac{N}{K}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem (Correspondence theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+, then there exists an injective and surjective 
+\begin_inset Formula $\Phi:\left\{ H\le G\mid N\le H\right\} \to\left\{ H\mid H\le\nicefrac{G}{N}\right\} $
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+Preserves normality: for all 
+\begin_inset Formula $K\unlhd G$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $N\le K$
+\end_inset
+
+ we have 
+\begin_inset Formula $\Phi\left(K\right)\unlhd\nicefrac{G}{N}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Preserves quotients: for all 
+\begin_inset Formula $K\unlhd G$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $N\le K$
+\end_inset
+
+ we have 
+\begin_inset Formula $\nicefrac{G}{K}\cong\nicefrac{\Phi\left(G\right)}{\Phi\left(K\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+, then (
+\begin_inset Formula $N$
+\end_inset
+
+ is maximal normal)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\nicefrac{G}{N}$
+\end_inset
+
+ is simple).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Left action of a group on a set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then a function 
+\begin_inset Formula $f:G\times X\to X$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ we have 
+\begin_inset Formula $f\left(e,x\right)=x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $g,h\in G$
+\end_inset
+
+ and for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ we have 
+\begin_inset Formula $f\left(g\cdot h,x\right)=f\left(g,f\left(h,x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Remark
+\series default
+\color inherit
+: From here on, the term action will describe a left action only.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $f:G\times X\to X$
+\end_inset
+
+ be an action on 
+\begin_inset Formula $G$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(g,x\right)=g.x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $G\curvearrowright X=\left\{ f:G\times X\to X\mid f\text{ is an action}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Left regular action)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, define 
+\begin_inset Formula $f\in G\curvearrowright G$
+\end_inset
+
+ by 
+\begin_inset Formula $f\left(g,x\right)=gx$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then the left regular action is an action.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Right regular action)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, define 
+\begin_inset Formula $f\in G\curvearrowright G$
+\end_inset
+
+ by 
+\begin_inset Formula $f\left(g,x\right)=xg^{-1}$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then the right regular action is an action.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Remark
+\series default
+\color inherit
+: From here on, we say that 
+\begin_inset Formula $G$
+\end_inset
+
+ acts on 
+\begin_inset Formula $X$
+\end_inset
+
+ and denote the action by 
+\begin_inset Formula $g.x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Orbit)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $\a\in G\curvearrowright X$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{orb}_{\a}\left(x\right)=\left\{ g.x\mid g\in G\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group acting on 
+\begin_inset Formula $X$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $o\left(x\right)=\text{orb}\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Transitive action)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $f\in G\curvearrowright X$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $o\left(x\right)=X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Stabilizer)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group acting on 
+\begin_inset Formula $X$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $\stab_{G}\left(x\right)=\left\{ g\in G\mid g.x=x\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Set of fixed points)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group acting on 
+\begin_inset Formula $X$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{Fix}_{X}\left(g\right)=\left\{ x\in X\mid g.x=x\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group acting on 
+\begin_inset Formula $X$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $\stab_{G}\left(x\right)\le G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Free action)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $f\in G\curvearrowright X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ we have 
+\begin_inset Formula $\stab_{G}\left(x\right)=\left\{ e\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\a\in G\curvearrowright X$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\left(g\right)\in S\left(X\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\a\in G\curvearrowright X$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi_{\a}:G\to S\left(X\right)$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\varphi_{\a}\left(g\right)\left(x\right)=\a\left(g,x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\a\in G\curvearrowright X$
+\end_inset
+
+, then 
+\begin_inset Formula $\varphi_{\a}$
+\end_inset
+
+ is a homomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\varphi:G\to S\left(X\right)$
+\end_inset
+
+ be a homomorphism, then 
+\begin_inset Formula $\a_{\varphi}:G\times X\to X$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\a_{\varphi}\left(g,x\right)=\varphi\left(g\right)\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\varphi:G\to S\left(X\right)$
+\end_inset
+
+ be a homomorphism, then 
+\begin_inset Formula $\a_{\varphi}$
+\end_inset
+
+ is an action.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Lemma (Orbit-stabilizer theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group acting on 
+\begin_inset Formula $X$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|o\left(x\right)\right|=\left[G:\stab_{G}\left(x\right)\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Lemma [Burnside 1897]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group acting on 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\left\{ o\left(x\right)\mid x\in X\right\} \right|=\frac{1}{\left|G\right|}\sum_{g\in G}\left|\text{Fix}_{X}\left(g\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Action on the left cosets)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $\a\in G\curvearrowright\nicefrac{G}{H}$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\a\left(g,g^{\prime}H\right)=gg^{\prime}H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then the action on the left cosets is a transitive action.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Equivalent actions)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be sets and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\left(\a,\b\right)\in\left(G\curvearrowright X\right)\times\left(G\curvearrowright Y\right)$
+\end_inset
+
+ such that there exists
+\begin_inset Newline newline
+\end_inset
+
+an injective and surjective 
+\begin_inset Formula $F:X\to Y$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $F\left(\a\left(g,x\right)\right)=\b\left(g,F\left(x\right)\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ and for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $\a\in G\curvearrowright X$
+\end_inset
+
+ be transitive and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ such that 
+\begin_inset Formula $o\left(x\right)=X$
+\end_inset
+
+, then the action on the left cosets of 
+\begin_inset Formula $\nicefrac{G}{\stab_{G}\left(x\right)}$
+\end_inset
+
+ is equivalent to 
+\begin_inset Formula $\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $\a\in G\curvearrowright X$
+\end_inset
+
+ be transitive, then there exists 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ such that the action on the left cosets is equivalent to 
+\begin_inset Formula $\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group acting on 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ o\left(x\right)\mid x\in X\right\} $
+\end_inset
+
+ is a partition of 
+\begin_inset Formula $X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $\a\in G\curvearrowright X$
+\end_inset
+
+ be transitive, then for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ we have 
+\begin_inset Formula $o\left(x\right)=X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{2}$
+\end_inset
+
+ be a regular polygon, let 
+\begin_inset Formula $\varphi_{1}\ldots\varphi_{n}$
+\end_inset
+
+ be isometries of 
+\begin_inset Formula $\bbr^{3}$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\bigcup_{i=1}^{n}\varphi_{i}\left(P\times\left\{ 0\right\} \right)$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\text{Poly}\left(p\right)=\left|\left\{ \varphi_{i}\left(P\times\left\{ 0\right\} \right)\mid p\in\varphi_{i}\left(P\times\left\{ 0\right\} \right)\right\} \right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Platonic solid)
+\series default
+\color inherit
+: A non-null convex set 
+\begin_inset Formula $K\subseteq\bbr^{3}$
+\end_inset
+
+ such that there exists a regular polygon 
+\begin_inset Formula $P\subseteq\bbr^{2}$
+\end_inset
+
+ and there exist isometries 
+\begin_inset Formula $\varphi_{1}\ldots\varphi_{n}$
+\end_inset
+
+ of 
+\begin_inset Formula $\bbr^{3}$
+\end_inset
+
+ such that
+\end_layout
+
+\begin_layout Itemize
+Isometric faces: 
+\begin_inset Formula $\partial K=\bigcup_{i=1}^{n}\varphi_{i}\left(P\times\left\{ 0\right\} \right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Equally shared vertices: for all vertices 
+\begin_inset Formula $v_{1},v_{2}\in K$
+\end_inset
+
+ we have 
+\begin_inset Formula $\text{Poly}\left(v_{1}\right)=\text{Poly}\left(v_{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Number of faces of a Platonic solid)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $K\subseteq\bbr^{3}$
+\end_inset
+
+ be a Platonic solid, then the minimal 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ such that there exist isometries 
+\begin_inset Formula $\varphi_{1}\ldots\varphi_{n}$
+\end_inset
+
+ of 
+\begin_inset Formula $\bbr^{3}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\partial K=\bigcup_{i=1}^{n}\varphi_{i}\left(P\times\left\{ 0\right\} \right)$
+\end_inset
+
+ where 
+\begin_inset Formula $P\subseteq\bbr^{2}$
+\end_inset
+
+ is a regular polygon.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $K\subseteq\bbr^{3}$
+\end_inset
+
+ be a Platonic solid, then 
+\begin_inset Formula $\iso\left(P\right)=\left\{ \varphi:\bbr^{3}\to\bbr^{3}\bmid\left(\varphi\text{ is an isometry}\right)\land\left(\varphi\left(K\right)=K\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $K\subseteq\bbr^{3}$
+\end_inset
+
+ be a Platonic solid, then 
+\begin_inset Formula $\iso_{+}\left(P\right)=\left\{ \varphi:\bbr^{3}\to\bbr^{3}\bmid\left(\varphi\text{ is an orientation-preserving isometry}\right)\land\left(\varphi\left(K\right)=K\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Schläfli symbol)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $K\subseteq\bbr^{3}$
+\end_inset
+
+ be a Platonic solid with 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ faces and let 
+\begin_inset Formula $v\in K$
+\end_inset
+
+ be a vertex, then 
+\begin_inset Formula $\left\{ n,\text{Poly}\left(k\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Remark
+\series default
+\color inherit
+: The Schläfli symbol is not a set but a notation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Dodecahedron)
+\series default
+\color inherit
+: A Platonic solid 
+\begin_inset Formula $K\subseteq\bbr^{3}$
+\end_inset
+
+ with Schläfli symbol 
+\begin_inset Formula $\left\{ 5,3\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D$
+\end_inset
+
+ be a dodecahedron, then 
+\begin_inset Formula $\iso_{+}\left(D\right)\cong A_{5}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D$
+\end_inset
+
+ be a dodecahedron, then 
+\begin_inset Formula $\ord\left(\iso_{+}\left(D\right)\right)=60$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem [Cayley 1854]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then there exists a set 
+\begin_inset Formula $X$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $H\le S\left(X\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $G\cong H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group where 
+\begin_inset Formula $\ord\left(G\right)=\aleph_{0}$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $H\le S\left(\bbn\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $G\cong H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem [Cauchy 1845]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ such that 
+\begin_inset Formula $p|\ord\left(G\right)$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\ord\left(g\right)=p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ such that 
+\begin_inset Formula $p|\ord\left(G\right)$
+\end_inset
+
+, then there exists a cyclic 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\ord\left(H\right)=p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group where 
+\begin_inset Formula $\ord\left(G\right)=6$
+\end_inset
+
+, then 
+\begin_inset Formula $G\cong\bbz_{6}$
+\end_inset
+
+ or 
+\begin_inset Formula $G\cong S_{3}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Conjugation action)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\a\in G\curvearrowright G$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\a\left(g,h\right)=c_{g}\left(h\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $h,g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $h^{g}=g^{-1}hg$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $g,h,k\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $h^{g\cdot k}=\left(h^{g}\right)^{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Conjugacy class)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $h\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[h\right]=\left\{ ghg^{-1}\mid g\in G\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group equipped with the conjugation action and let 
+\begin_inset Formula $h\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[h\right]=o\left(h\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\left\{ \left[h\right]\mid h\in G\right\} $
+\end_inset
+
+ is a partition of 
+\begin_inset Formula $G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Centralizer of an element)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $h\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $C_{G}\left(h\right)=\left\{ g\in G\mid gh=hg\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group equipped with the conjugation action and let 
+\begin_inset Formula $h\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $C_{G}\left(h\right)=\stab_{G}\left(h\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $h\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $C_{G}\left(h\right)\le G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\mathcal{Z}\left(G\right)=\bigcap_{g\in G}C_{G}\left(g\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\mathcal{Z}\left(G\right)$
+\end_inset
+
+ is characteristic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\nicefrac{G}{\mathcal{Z}\left(G\right)}\cong\inn\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $g\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|\left[g\right]\right|=\left[G:C_{G}\left(g\right)\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $g,h,k$
+\end_inset
+
+ where 
+\begin_inset Formula $k=ghg^{-1}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|C_{G}\left(k\right)\right|=\left|C_{G}\left(h\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem (Class equation)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $C\subseteq G$
+\end_inset
+
+ be a set of representatives of 
+\begin_inset Formula $\left\{ \left[h\right]\mid h\in G\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\sum_{g\in C}\frac{1}{\left|C_{G}\left(g\right)\right|}=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, then 
+\begin_inset Formula $\mathcal{Z}\left(G\right)=\bigcup\left\{ \left[g\right]\bmid\left(g\in G\right)\land\left(\left|\left[g\right]\right|=1\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a,\b\in S_{n}$
+\end_inset
+
+ where 
+\begin_inset Formula $\b=\left(\begin{smallmatrix}m_{1,1} & \ldots & m_{1,\ell_{1}}\end{smallmatrix}\right)\circ\ldots\circ\left(\begin{smallmatrix}m_{b,1} & \ldots & m_{b,\ell_{b}}\end{smallmatrix}\right)$
+\end_inset
+
+ is a decomposition into disjoint cycles, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\a\b\a^{-1}=\left(\begin{smallmatrix}\a\left(m_{1,1}\right) & \ldots & \a\left(m_{1,\ell_{1}}\right)\end{smallmatrix}\right)\circ\ldots\circ\left(\begin{smallmatrix}\a\left(m_{b,1}\right) & \ldots & \a\left(m_{b,\ell_{b}}\right)\end{smallmatrix}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Lemma
+\series default
+\color inherit
+: 
+\begin_inset Formula $A_{5}$
+\end_inset
+
+ is simple.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge5}$
+\end_inset
+
+ and let 
+\begin_inset Formula $H\unlhd A_{n}$
+\end_inset
+
+ such that there exists a cycle 
+\begin_inset Formula $\pi$
+\end_inset
+
+ of size three satisfying 
+\begin_inset Formula $\pi\in H$
+\end_inset
+
+, then 
+\begin_inset Formula $H=A_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Lemma
+\series default
+\color inherit
+: 
+\begin_inset Formula $A_{6}$
+\end_inset
+
+ is simple.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge5}$
+\end_inset
+
+, then 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ is simple and not abelian.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Projective line)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field and define 
+\begin_inset Formula $R=\left\{ \left(x,y\right)\in\bbf^{2}\backslash\left\{ 0\right\} \bmid\exists\lambda\in\bbf^{\times}\left(x=\lambda y\right)\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\bbf\bbp=\nicefrac{\left(\bbf^{2}\backslash\left\{ 0\right\} \right)}{R}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field and let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{Z}\left(\gl_{n}\left(\bbf\right)\right)=\left\{ \lambda I_{n}\mid\lambda\in\bbf^{\times}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\pgl}{\text{PGL}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field and let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\pgl_{n}\left(\bbf\right)=\nicefrac{\gl_{n}\left(\bbf\right)}{\mathcal{Z}\left(\gl_{n}\left(\bbf\right)\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (
+\begin_inset Formula $p$
+\end_inset
+
+-group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then a group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|G\right|=p^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a 
+\begin_inset Formula $p$
+\end_inset
+
+-group, then 
+\begin_inset Formula $\mathcal{Z}\left(G\right)\ne\left\{ e\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group of order 
+\begin_inset Formula $p^{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is abelian.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a 
+\begin_inset Formula $p$
+\end_inset
+
+-group, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is nilpotent.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Sylow 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroup)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $m,k\in\bbn$
+\end_inset
+
+ where 
+\begin_inset Formula $\gcd\left(p,m\right)=1$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group where 
+\begin_inset Formula $\left|G\right|=p^{k}\cdot m$
+\end_inset
+
+, then 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ where 
+\begin_inset Formula $\left|H\right|=p^{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then (
+\begin_inset Formula $H$
+\end_inset
+
+ is a Sylow 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroup)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $H$
+\end_inset
+
+ is a 
+\begin_inset Formula $p$
+\end_inset
+
+-group and for all 
+\begin_inset Formula $p$
+\end_inset
+
+-groups 
+\begin_inset Formula $K\le G$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|K\right|\le\left|H\right|$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then (
+\begin_inset Formula $H$
+\end_inset
+
+ is a Sylow 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroup)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $H$
+\end_inset
+
+ is a 
+\begin_inset Formula $p$
+\end_inset
+
+-group and 
+\begin_inset Formula $p\not|\left[G:H\right]$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\syl}{\text{Syl}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, then 
+\begin_inset Formula $\syl_{p}\left(G\right)=\left\{ H\le G\mid H\text{ is a Sylow }p\text{-subgroup of }G\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, then 
+\begin_inset Formula $n_{p}=\left|\syl_{p}\left(G\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $n,m\in\bbn_{+}$
+\end_inset
+
+ where 
+\begin_inset Formula $\gcd\left(p,m\right)=1$
+\end_inset
+
+, then 
+\begin_inset Formula $p\not|{p^{n}\cdot m \choose p^{n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Sylow's first theorem) [Sylow 1872]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, then there exists 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ where 
+\begin_inset Formula $H$
+\end_inset
+
+ is a Sylow 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroup of 
+\begin_inset Formula $G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, then 
+\begin_inset Formula $n_{p}\ge1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Normalizer of a subgroup)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $N_{G}\left(H\right)=\left\{ g\in G\mid gHg^{-1}=H\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then 
+\begin_inset Formula $N_{G}\left(H\right)\le G$
+\end_inset
+
+ and 
+\begin_inset Formula $H\unlhd N_{G}\left(H\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $m,k\in\bbn$
+\end_inset
+
+ where 
+\begin_inset Formula $\gcd\left(p,m\right)=1$
+\end_inset
+
+, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group where 
+\begin_inset Formula $\left|G\right|=p^{k}\cdot m$
+\end_inset
+
+ and let 
+\begin_inset Formula $H,K\le G$
+\end_inset
+
+ be Sylow 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroups where 
+\begin_inset Formula $H\ne K$
+\end_inset
+
+, then 
+\begin_inset Formula $H\nsubseteq N_{G}\left(K\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Sylow's second theorem) [Sylow 1872]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $H,K$
+\end_inset
+
+ be Sylow 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroups of 
+\begin_inset Formula $G$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ such that 
+\begin_inset Formula $gHg^{-1}=K$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $H$
+\end_inset
+
+ be a Sylow 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroup of 
+\begin_inset Formula $G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(n_{p}=1\right)\iff\left(H\unlhd G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Invariant set under an action)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group acting on 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ and for all 
+\begin_inset Formula $y\in Y$
+\end_inset
+
+ we have 
+\begin_inset Formula $g.y\in Y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group acting on 
+\begin_inset Formula $X$
+\end_inset
+
+ and let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+, then (
+\begin_inset Formula $Y$
+\end_inset
+
+ is 
+\begin_inset Formula $G$
+\end_inset
+
+-invariant)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists 
+\begin_inset Formula $\O\subseteq X$
+\end_inset
+
+ such that 
+\begin_inset Formula $Y=\bigcup_{x\in\O}o\left(x\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and define 
+\begin_inset Formula $\a\in G\curvearrowright\syl_{p}\left(G\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $\a\left(g,H\right)=gHg^{-1}$
+\end_inset
+
+, then 
+\begin_inset Formula $\a$
+\end_inset
+
+ is transitive.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, let 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ be a Sylow 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroup and let 
+\begin_inset Formula $R\subseteq\syl_{p}\left(G\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $H\in R$
+\end_inset
+
+ and 
+\begin_inset Formula $R$
+\end_inset
+
+ is 
+\begin_inset Formula $H$
+\end_inset
+
+-invariant, then 
+\begin_inset Formula $\left|R\right|\equiv1\mod p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Sylow's third theorem) [Sylow 1872]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, then 
+\begin_inset Formula $n_{p}\equiv1\mod p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $m,k\in\bbn$
+\end_inset
+
+ where 
+\begin_inset Formula $\gcd\left(p,m\right)=1$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group where 
+\begin_inset Formula $\left|G\right|=p^{k}\cdot m$
+\end_inset
+
+, then 
+\begin_inset Formula $n_{p}|m$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, then 
+\begin_inset Formula $n_{p}|\ord\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary (Sylow's theorems) [Sylow 1872]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, then
+\end_layout
+
+\begin_layout Enumerate
+There exists 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ where 
+\begin_inset Formula $H$
+\end_inset
+
+ is a Sylow 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroup of 
+\begin_inset Formula $G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Enumerate
+Let 
+\begin_inset Formula $H,K$
+\end_inset
+
+ be Sylow 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroups of 
+\begin_inset Formula $G$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ such that 
+\begin_inset Formula $gHg^{-1}=K$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $n_{p}\equiv1\mod p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $H\le S_{p}$
+\end_inset
+
+ where 
+\begin_inset Formula $\left|H\right|=p$
+\end_inset
+
+, then there exists a 
+\begin_inset Formula $p$
+\end_inset
+
+-cycle 
+\begin_inset Formula $\pi\in S_{p}$
+\end_inset
+
+ such that 
+\begin_inset Formula $H=\left<\pi\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary (Wilson's theorem) [Wilson 1770]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(p-1\right)!\equiv-1\mod p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p,q\in\bbp$
+\end_inset
+
+ where 
+\begin_inset Formula $p<q$
+\end_inset
+
+ and 
+\begin_inset Formula $q\not=1\mod p$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group of order 
+\begin_inset Formula $pq$
+\end_inset
+
+, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is cyclic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp_{>2}$
+\end_inset
+
+ and let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group of order 
+\begin_inset Formula $2p$
+\end_inset
+
+, then 
+\begin_inset Formula $G\cong C_{2p}$
+\end_inset
+
+ or 
+\begin_inset Formula $G\cong D_{p}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $P\le G$
+\end_inset
+
+ be a 
+\begin_inset Formula $p$
+\end_inset
+
+-subgroup, then 
+\begin_inset Formula $N_{G}\left(N_{G}\left(P\right)\right)=N_{G}\left(P\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(A,+\right)$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $e_{A}=0$
+\end_inset
+
+ and 
+\begin_inset Formula $-x=x^{-1}$
+\end_inset
+
+ for all 
+\begin_inset Formula $x\in A$
+\end_inset
+
+ and 
+\begin_inset Formula $g^{n}=ng$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbz$
+\end_inset
+
+ and for all 
+\begin_inset Formula $g\in A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Product group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\left\{ G_{i}\mid i\in I\right\} $
+\end_inset
+
+ be groups, define 
+\begin_inset Formula $\left(g\cdot h\right)_{i}=g_{i}\cdot h_{i}$
+\end_inset
+
+ for all 
+\begin_inset Formula $g,h\in\prod_{i\in I}G_{i}$
+\end_inset
+
+ and for all 
+\begin_inset Formula $i\in I$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\prod_{i\in I}G_{i},\cdot\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\left\{ G_{i}\mid i\in I\right\} $
+\end_inset
+
+ be groups, then 
+\begin_inset Formula $\prod_{i\in I}G_{i}$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Direct sum of groups)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\left\{ G_{i}\mid i\in I\right\} $
+\end_inset
+
+ be groups, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\bigoplus_{i\in I}G_{n}=\left\{ g\in\prod_{i\in I}G_{i}\bmid\left|\left\{ i\in I\bmid g_{i}\ne e_{G_{i}}\right\} \right|\in\bbn\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\left\{ G_{i}\mid i\in I\right\} $
+\end_inset
+
+ be groups, then 
+\begin_inset Formula $\bigoplus_{i\in I}G_{n}\le\prod_{i\in I}G_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Torsion element)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $g^{n}=e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $T\left(G\right)=\left\{ g\in G\bmid g\text{ is a torsion element}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an abelian group, then 
+\begin_inset Formula $T\left(G\right)\le G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Torsion group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that 
+\begin_inset Formula $T\left(G\right)=G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Torsion-free group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that 
+\begin_inset Formula $T\left(G\right)=\left\{ e\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an abelian group, then 
+\begin_inset Formula $\nicefrac{A}{T\left(A\right)}$
+\end_inset
+
+ is torsion-free.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a f.g. group and let 
+\begin_inset Formula $H\unlhd G$
+\end_inset
+
+, then 
+\begin_inset Formula $\nicefrac{G}{H}$
+\end_inset
+
+ is f.g.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H,K$
+\end_inset
+
+ be groups where 
+\begin_inset Formula $G\cong H\times K$
+\end_inset
+
+, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is f.g.)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $H,K$
+\end_inset
+
+ are f.g.).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Free abelian group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\bigoplus_{X}\bbz$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Basis of a free abelian group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\bigoplus_{X}\bbz$
+\end_inset
+
+ be a free abelian group, then 
+\begin_inset Formula $X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Rank of a free abelian group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\bigoplus_{X}\bbz$
+\end_inset
+
+ be a free abelian group, then 
+\begin_inset Formula $\left|X\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then we naturally embed 
+\begin_inset Formula $X$
+\end_inset
+
+ in the free abelian group with basis 
+\begin_inset Formula $X$
+\end_inset
+
+ by 
+\begin_inset Formula $x\mapsto e_{x}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Universal property of free abelian groups)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $f:X\to G$
+\end_inset
+
+, then there exists a unique homomorphism 
+\begin_inset Formula $\varphi:\bigoplus_{X}\bbz\to G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\varphi\left(x\right)=f\left(x\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Lifting property of free abelian groups)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $F$
+\end_inset
+
+ be a free abelian group, let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be abelian groups, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ be an epimorphism and let 
+\begin_inset Formula $\psi:F\to B$
+\end_inset
+
+ be a homomorphism, then there exists a homomorphism 
+\begin_inset Formula $\hat{\psi}:F\to A$
+\end_inset
+
+ such that 
+\begin_inset Formula $\varphi\circ\hat{\psi}=\psi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim (Splitting property)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an abelian group and let 
+\begin_inset Formula $B\le A$
+\end_inset
+
+ where 
+\begin_inset Formula $\nicefrac{A}{B}$
+\end_inset
+
+ is free abelian, then 
+\begin_inset Formula $A\cong B\oplus\nicefrac{A}{B}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be abelian f.g. and torsion-free, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is free abelian with a finite basis.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be abelian f.g. and torsion-free, then there exists 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\cong\bbz^{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an abelian f.g. torsion group, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is finite.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem (Fundamental theorem of finitely generated abelian groups)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be abelian f.g., then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A\cong\nicefrac{A}{T\left(A\right)}\oplus T\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $\nicefrac{A}{T\left(A\right)}\cong\bbz^{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $T\left(A\right)$
+\end_inset
+
+ is finite.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary (Fundamental theorem of finitely generated abelian groups)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be abelian f.g., then there exists a finite abelian group 
+\begin_inset Formula $B$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\cong\bbz^{k}\oplus B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $G_{p}=\left\{ x\in G\bmid p|\ord\left(x\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an abelian group and let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $A_{p}\le A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an abelian group and let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $A_{p}$
+\end_inset
+
+ is a 
+\begin_inset Formula $p$
+\end_inset
+
+-group.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem (Primary decomposition theorem) [Gauss 1801]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be finite abelian, then 
+\begin_inset Formula $A\cong\bigoplus_{p\in\bbp}A_{p}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be finite abelian and let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $n_{p}=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be finite abelian, then 
+\begin_inset Formula $A=\bigoplus\left\{ P\le A\bmid\exists p\in\bbp\left(P\in\syl_{p}\left(A\right)\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an abelian group of order 
+\begin_inset Formula $p^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x_{1}\ldots x_{n+1}\in A$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $a_{1}\ldots a_{n+1}\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $\sum_{i=1}^{n+1}a_{i}x_{i}=0$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $i\in\left[n+1\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $a_{i}\not\equiv0\mod p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Retraction)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G,H$
+\end_inset
+
+ be groups where 
+\begin_inset Formula $H\le G$
+\end_inset
+
+, then a homomorphism 
+\begin_inset Formula $\pi:G\to H$
+\end_inset
+
+ such that 
+\begin_inset Formula $\pi_{\upharpoonright_{H}}=\id_{H}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be abelian and let 
+\begin_inset Formula $A\le G$
+\end_inset
+
+, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+There exists 
+\begin_inset Formula $B\le G$
+\end_inset
+
+ such that 
+\begin_inset Formula $B\cap A=\left\{ e\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $A+B=G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists 
+\begin_inset Formula $B\le G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ there exists a unique 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ and there exists a unique 
+\begin_inset Formula $b\in B$
+\end_inset
+
+ such that 
+\begin_inset Formula $g=a+b$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists a homomorphism 
+\begin_inset Formula $\varphi:\nicefrac{G}{A}\to G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\nu\circ\varphi=\id_{\nicefrac{G}{A}}$
+\end_inset
+
+ where 
+\begin_inset Formula $\nu:G\to\nicefrac{G}{A}$
+\end_inset
+
+ is the quotient map.
+\end_layout
+
+\begin_layout Itemize
+There exists a retraction 
+\begin_inset Formula $\pi:G\to A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be abelian, then (
+\begin_inset Formula $A$
+\end_inset
+
+ is f.g.)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $G\le\bbz^{k}$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\cong\nicefrac{\bbz^{k}}{G}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Elementary 
+\begin_inset Formula $p$
+\end_inset
+
+-group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then a group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ we have 
+\begin_inset Formula $\ord\left(g\right)\in\left\{ 1,p\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem (Structure theorem for finite abelian 
+\begin_inset Formula $p$
+\end_inset
+
+-groups)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and let 
+\begin_inset Formula $A$
+\end_inset
+
+ be finite abelian of order 
+\begin_inset Formula $p^{n}$
+\end_inset
+
+, then there exists a unique 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+ and there exist unique 
+\begin_inset Formula $n_{1}\ldots n_{k}\in\bbn_{+}$
+\end_inset
+
+ where 
+\begin_inset Formula $n_{i+1}\le n_{i}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[k-1\right]$
+\end_inset
+
+ and 
+\begin_inset Formula $\sum_{i=1}^{k}n_{i}=n$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\cong\bigoplus_{i=1}^{k}C_{p^{n_{i}}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary (Classification theorem for finite abelian groups) [Kronecker 1870, Frobenius-Stickelberger 1878]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be finite abelian, then there exists a unique 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+ and there exist unique 
+\begin_inset Formula $m_{1}\ldots m_{k}\in\bbn_{+}$
+\end_inset
+
+ where 
+\begin_inset Formula $m_{i}|m_{i+1}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[k-1\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\cong\bigoplus_{i=1}^{k}C_{m_{i}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be finite abelian, then there exists a unique 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+, there exist unique 
+\begin_inset Formula $p_{1}\ldots p_{k}\in\bbp$
+\end_inset
+
+ where 
+\begin_inset Formula $p_{i}\le p_{i+1}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[k-1\right]$
+\end_inset
+
+ and there exist unique 
+\begin_inset Formula $t_{1}\ldots t_{k}\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\cong\bigoplus_{i=1}^{k}C_{p_{i}^{t_{i}}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B,C$
+\end_inset
+
+ be finite abelian where 
+\begin_inset Formula $A\oplus C\cong B\oplus C$
+\end_inset
+
+, then 
+\begin_inset Formula $A\cong B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be finite abelian where 
+\begin_inset Formula $A\oplus A\cong B\oplus B$
+\end_inset
+
+, then 
+\begin_inset Formula $A\cong B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field and let 
+\begin_inset Formula $A\le\bbf^{\times}$
+\end_inset
+
+ be finite, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is cyclic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbz_{p}^{\times}$
+\end_inset
+
+ is cyclic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be finite abelian and let 
+\begin_inset Formula $B\le A$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $C\le A$
+\end_inset
+
+ such that 
+\begin_inset Formula $C\cong\nicefrac{A}{B}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Character)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be abelian, then a homomorphism 
+\begin_inset Formula $\chi:A\to\bbs^{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Dual group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an abelian group, then 
+\begin_inset Formula $\hat{A}=\left\{ \chi:A\to\bbs^{1}\bmid\chi\text{ is a character}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $C_{n}\cong\widehat{C_{n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be finite abelian, then 
+\begin_inset Formula $\widehat{A\times B}=\hat{A}\times\hat{B}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be finite abelian, then 
+\begin_inset Formula $A\cong\hat{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp\backslash\left\{ 2\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $U\left(\nicefrac{\bbz}{p^{n}\bbz}\right)=\left\{ a\in\nicefrac{\bbz}{p^{n}\bbz}\bmid\exists b\in\nicefrac{\bbz}{p^{n}\bbz}\left(a\cdot b=1\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp\backslash\left\{ 2\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $U\left(\nicefrac{\bbz}{p^{n}\bbz}\right)$
+\end_inset
+
+ is cyclic.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem (Primary decomposition theorem for torsion groups) [Gauss 1801]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a torsion group, then 
+\begin_inset Formula $T\cong\bigoplus_{p\in\bbp}T_{p}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbz\left(p^{\infty}\right)=\left\{ \frac{k}{p^{n}}\bmid\left(n\in\bbn\right)\land\left(k\in\left\{ 0,\ldots,p^{n}-1\right\} \right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Prüfer group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, define 
+\begin_inset Formula $\star:\bbz\left(p^{\infty}\right)\times\bbz\left(p^{\infty}\right)\to\bbz\left(p^{\infty}\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $a\star b=\left(a+b\right)-\floor{a+b}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\bbz\left(p^{\infty}\right),\star\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbz\left(p^{\infty}\right)$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbz\left(p^{\infty}\right)\cong\left\{ 2^{\pi i\cdot\frac{k}{p^{n}}}\bmid\left(n\in\bbn\right)\land\left(k\in\left\{ 0,\ldots,p^{n}-1\right\} \right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\nicefrac{\bbq}{\bbz}\cong\bigoplus_{p\in\bbp}\bbz\left(p^{\infty}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Element divisible by a number)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an abelian group and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $a\in G$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $b\in G$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $n\cdot b=a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Divisible group)
+\series default
+\color inherit
+: An abelian group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $a\in G$
+\end_inset
+
+ and for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ we have that 
+\begin_inset Formula $a$
+\end_inset
+
+ is divisible by 
+\begin_inset Formula $n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\nicefrac{\bbq}{\bbz}$
+\end_inset
+
+ is divisible.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D,G$
+\end_inset
+
+ be abelian groups where 
+\begin_inset Formula $D$
+\end_inset
+
+ is divisible and let 
+\begin_inset Formula $\varphi:D\to G$
+\end_inset
+
+ be a homomorphism, then 
+\begin_inset Formula $\im\left(\varphi\right)$
+\end_inset
+
+ is divisible.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $I$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $A_{i}$
+\end_inset
+
+ be an abelian group for all 
+\begin_inset Formula $i\in I$
+\end_inset
+
+, then (
+\begin_inset Formula $\bigoplus_{i\in I}A_{i}$
+\end_inset
+
+ is divisible)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $A_{i}$
+\end_inset
+
+ is divisible for all 
+\begin_inset Formula $i\in I$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbz\left(p^{\infty}\right)$
+\end_inset
+
+ is divisible.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Reduced group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ we have that 
+\begin_inset Formula $H$
+\end_inset
+
+ is not divisible.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be abelian, let 
+\begin_inset Formula $B\le A$
+\end_inset
+
+ be abelian and let 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ be a retraction, then there exists 
+\begin_inset Formula $C\le A$
+\end_inset
+
+ where 
+\begin_inset Formula $C\cap B=\left\{ 0\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $A=C\oplus B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be abelian and let 
+\begin_inset Formula $D\le A$
+\end_inset
+
+ be divisible, then there exists 
+\begin_inset Formula $K\le A$
+\end_inset
+
+ where 
+\begin_inset Formula $D\cap K=\left\{ 0\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $A=D\oplus K$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be abelian, then there exists a divisible 
+\begin_inset Formula $D\le A$
+\end_inset
+
+ and there exists a reduced 
+\begin_inset Formula $R\le A$
+\end_inset
+
+ where 
+\begin_inset Formula $D\cap R=\left\{ 0\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $A=D\oplus R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D$
+\end_inset
+
+ be abelian divisible, then 
+\begin_inset Formula $T\left(D\right)$
+\end_inset
+
+ is divisible.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A$
+\end_inset
+
+ be abelian, then there exists a reduced 
+\begin_inset Formula $R\le A$
+\end_inset
+
+, there exists a divisible 
+\begin_inset Formula $D\le A$
+\end_inset
+
+ and there exists a torsion-free 
+\begin_inset Formula $F\le D$
+\end_inset
+
+ where 
+\begin_inset Formula $D\cap R=\left\{ 0\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $A=D\oplus R$
+\end_inset
+
+ and 
+\begin_inset Formula $T\left(D\right)\cap F=\left\{ 0\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $D=T\left(D\right)\oplus F$
+\end_inset
+
+ and 
+\begin_inset Formula $A=T\left(D\right)\oplus F\oplus R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $F$
+\end_inset
+
+ be a divisible torsion-free abelian group, then there exists a set 
+\begin_inset Formula $I$
+\end_inset
+
+ such that 
+\begin_inset Formula $F\cong\bigoplus_{I}\bbq$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a divisible abelian torsion group, then there exists 
+\begin_inset Formula $p\in\bbp$
+\end_inset
+
+ and there exists a set 
+\begin_inset Formula $I$
+\end_inset
+
+ such that 
+\begin_inset Formula $T\cong\bigoplus_{I}\bbz\left(p^{\infty}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem (
+\begin_inset Formula $\frac{5}{8}$
+\end_inset
+
+ theorem) [Erdős-Turán 1968]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite non-abelian group, then 
+\begin_inset Formula $\bbp\left(xy=yx\right)\le\frac{5}{8}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: There exists a finite non-abelian group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bbp\left(xy=yx\right)=\frac{5}{8}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Commutator)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $g,h\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[g,h\right]=g^{-1}h^{-1}gh$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $g,h\in G$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\left[g,h\right]=e\right)\iff\left(gh=hg\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $i,j,k\in\left[n\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[I+e_{i,j},I+e_{j,k}\right]=e_{i,k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and let 
+\begin_inset Formula $i,j,k,\ell\in\left[n\right]$
+\end_inset
+
+ be distinct, then 
+\begin_inset Formula $\left[I+e_{i,j},I+e_{j,\ell}\right]=I$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem (Euler's rotation theorem) [Euler 1776]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in\text{SO}\left(3\right)$
+\end_inset
+
+, then there exists a unique 
+\begin_inset Formula $v\in\bbs_{+}^{2}$
+\end_inset
+
+ such that 
+\begin_inset Formula $Av=v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group acting on 
+\begin_inset Formula $X$
+\end_inset
+
+ and let 
+\begin_inset Formula $g,h\in G$
+\end_inset
+
+ where 
+\begin_inset Formula $\left[g,h\right]=e$
+\end_inset
+
+, then 
+\begin_inset Formula $g\cdot\text{Fix}\left(h\right)=\text{Fix}\left(h\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\left[G,G\right]=\left\{ \left[g,h\right]\bmid g,h\in G\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Derived group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $G^{\prime}=\left<\left[G,G\right]\right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $X\subseteq G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\varphi\left(X\right)=X$
+\end_inset
+
+ for all 
+\begin_inset Formula $\varphi\in\aut\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left<X\right>\ch G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $G^{\prime}\ch G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Abelianization of a group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $G^{ab}=\nicefrac{G}{G^{\prime}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Perfect group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that 
+\begin_inset Formula $G=G^{\prime}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a simple non-abelian group, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is perfect.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge5}$
+\end_inset
+
+, then 
+\begin_inset Formula $A_{n}$
+\end_inset
+
+ is perfect.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\sl_{n}\left(\bbr\right)$
+\end_inset
+
+ is perfect.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim [Ore 1951]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge5}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in A_{n}$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $\pi,\sigma\in S_{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $x=\left[\pi,\sigma\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Lemma (Abelianization)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G^{ab}$
+\end_inset
+
+ is abelian.
+\end_layout
+
+\begin_layout Itemize
+For every group 
+\begin_inset Formula $H$
+\end_inset
+
+ and for every epimorphism 
+\begin_inset Formula $\varphi:G\to H$
+\end_inset
+
+ we have (
+\begin_inset Formula $H$
+\end_inset
+
+ is abelian)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $G^{\prime}\le\ker\left(\varphi\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+ we have (
+\begin_inset Formula $\nicefrac{N}{G}$
+\end_inset
+
+ is abelian)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $G^{\prime}\le N$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a perfect group, let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an abelian group and let 
+\begin_inset Formula $\varphi:G\to A$
+\end_inset
+
+ be a homomorphism, then 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is trivial.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $S_{n}^{\prime}=A_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $S_{n}^{ab}\cong\left\{ \pm1\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\gl_{n}\left(\bbr\right)\right)^{\prime}=\sl_{n}\left(\bbr\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\gl_{n}\left(\bbr\right)\right)^{ab}=\bbr^{\times}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Derived series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $G^{\left(0\right)}=G$
+\end_inset
+
+ and 
+\begin_inset Formula $G^{\left(n+1\right)}=\left(G^{\left(n\right)}\right)^{\prime}$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group such that there exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $G^{\left(n\right)}=\left\{ e\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is solvable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Normal series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G_{n}=G$
+\end_inset
+
+ and 
+\begin_inset Formula $G_{0}=\left\{ e\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $G_{i}\unlhd G_{i-1}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is solvable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $G^{\left(n\right)}=\left\{ e\right\} $
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{\ge2}$
+\end_inset
+
+, then 
+\begin_inset Formula $D_{n}$
+\end_inset
+
+ is solvable.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Metabelian group)
+\series default
+\color inherit
+: A group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that 
+\begin_inset Formula $G^{\left(2\right)}=\left\{ e\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is metabelian)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists an abelian 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\nicefrac{G}{N}$
+\end_inset
+
+ is abelian).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Maximal subgroup)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $M\lneq G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $N\le G$
+\end_inset
+
+ we have 
+\begin_inset Formula $M\not\le N$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Frattini subgroup)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\Phi\left(G\right)=\bigcap_{\substack{M\le G\\
+M\text{ maximal}
+}
+}M$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Non-generator)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $g\in G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $X\subseteq G$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left<X\cup\left\{ g\right\} \right>=G$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left<X\right>=G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\Phi\left(G\right)=\left\{ g\in G\bmid g\text{ is a non-generator}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $\Phi\left(G\right)\ch G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group where 
+\begin_inset Formula $\nicefrac{G}{\mathcal{Z}\left(G\right)}$
+\end_inset
+
+ is cyclic, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is abelian.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Extension of an abelian group by an abelian group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $K$
+\end_inset
+
+ be an abelian group and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an abelian group, then a group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that there exists an epimorphism 
+\begin_inset Formula $\varphi:G\to K$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\ker\left(\varphi\right)\cong L$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Extension of a group by a group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $Q$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $N$
+\end_inset
+
+ be a group, then a group 
+\begin_inset Formula $G$
+\end_inset
+
+ such that 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+ and 
+\begin_inset Formula $Q\cong\nicefrac{G}{N}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group, then
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ we have that 
+\begin_inset Formula $H$
+\end_inset
+
+ is finite.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\nicefrac{G}{N}$
+\end_inset
+
+ is finite.
+\end_layout
+
+\begin_layout Itemize
+For every extension 
+\begin_inset Formula $H$
+\end_inset
+
+ of 
+\begin_inset Formula $G$
+\end_inset
+
+ by 
+\begin_inset Formula $N$
+\end_inset
+
+ we have that 
+\begin_inset Formula $H$
+\end_inset
+
+ is finite.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a torsion group, then
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ we have that 
+\begin_inset Formula $H$
+\end_inset
+
+ is torsion.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\nicefrac{G}{N}$
+\end_inset
+
+ is torsion.
+\end_layout
+
+\begin_layout Itemize
+For every extension 
+\begin_inset Formula $H$
+\end_inset
+
+ of 
+\begin_inset Formula $G$
+\end_inset
+
+ by 
+\begin_inset Formula $N$
+\end_inset
+
+ we have that 
+\begin_inset Formula $H$
+\end_inset
+
+ is torsion.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a solvable group, then
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ we have that 
+\begin_inset Formula $H$
+\end_inset
+
+ is solvable.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $N\unlhd G$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\nicefrac{G}{N}$
+\end_inset
+
+ is solvable.
+\end_layout
+
+\begin_layout Itemize
+For every extension 
+\begin_inset Formula $H$
+\end_inset
+
+ of 
+\begin_inset Formula $G$
+\end_inset
+
+ by 
+\begin_inset Formula $N$
+\end_inset
+
+ we have that 
+\begin_inset Formula $H$
+\end_inset
+
+ is solvable.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Composition series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then a normal series 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\nicefrac{G_{i}}{G_{i-1}}$
+\end_inset
+
+ is simple for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Composition factors)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ be a composition series, then 
+\begin_inset Formula $\left\{ \nicefrac{G_{1}}{G_{0}},\ldots,\nicefrac{G_{n}}{G_{n-1}}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Maximal series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then a normal series 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ there does not exist 
+\begin_inset Formula $H\le G$
+\end_inset
+
+ such that 
+\begin_inset Formula $G_{i}\lhd H\lhd G_{i-1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ be a normal series, then (
+\begin_inset Formula $G_{0}\ldots G_{n}$
+\end_inset
+
+ is a composition series)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $G_{0}\ldots G_{n}$
+\end_inset
+
+ is a maximal series).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Equivalent composition series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then composition series 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ and 
+\begin_inset Formula $H_{0}\ldots H_{m}\le G$
+\end_inset
+
+ such that there exists an invertible 
+\begin_inset Formula $\pi:\left[n\right]\to\left[m\right]$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\nicefrac{G_{i}}{G_{i-1}}\cong\nicefrac{H_{\pi\left(i\right)}}{H_{\pi\left(i-1\right)}}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Refinement of a normal series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ be a normal series, then a normal series 
+\begin_inset Formula $\tilde{G}_{0}\ldots\tilde{G}_{m}\le G$
+\end_inset
+
+ such that 
+\begin_inset Formula $m\ge n$
+\end_inset
+
+ and there exists a strictly increasing sequence 
+\begin_inset Formula $i:\left\{ 0\ldots n\right\} \to\left\{ 0\ldots m\right\} $
+\end_inset
+
+ where 
+\begin_inset Formula $i_{0}=0$
+\end_inset
+
+ and 
+\begin_inset Formula $i_{n}=m$
+\end_inset
+
+ and 
+\begin_inset Formula $\tilde{G}_{i_{j}}=G_{j}$
+\end_inset
+
+ for all 
+\begin_inset Formula $j\in\left\{ 0\ldots n\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Lemma (Butterfly lemma) [Zassenhaus 1934]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $A,B,A^{\star},B^{\star}\le G$
+\end_inset
+
+ where 
+\begin_inset Formula $A\unlhd A^{\star}$
+\end_inset
+
+ and 
+\begin_inset Formula $B\unlhd B^{\star}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $A\left(B\cap A^{\star}\right)\unlhd A\left(B^{\star}\cap A^{\star}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $B\left(A\cap B^{\star}\right)\unlhd B\left(A^{\star}\cap B^{\star}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\nicefrac{\left(A\left(B^{\star}\cap A^{\star}\right)\right)}{\left(A\left(B\cap A^{\star}\right)\right)}\cong\nicefrac{\left(B\left(A^{\star}\cap B^{\star}\right)\right)}{\left(B\left(A\cap B^{\star}\right)\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem (Schreier refinement theorem) [Schreier 1928]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ and 
+\begin_inset Formula $H_{0}\ldots H_{m}\le G$
+\end_inset
+
+ be composition series, then there exists a refinement 
+\begin_inset Formula $\tilde{G}_{0}\ldots\tilde{G}_{N}\le G$
+\end_inset
+
+ of 
+\begin_inset Formula $G_{0}\ldots G_{n}$
+\end_inset
+
+ and there exists a refinement 
+\begin_inset Formula $\tilde{H}_{0}\ldots\tilde{H}_{M}\le G$
+\end_inset
+
+ of 
+\begin_inset Formula $H_{0}\ldots H_{m}$
+\end_inset
+
+ where 
+\begin_inset Formula $\tilde{G}_{0}\ldots\tilde{G}_{N}$
+\end_inset
+
+ is equivalent to 
+\begin_inset Formula $\tilde{H}_{0}\ldots\tilde{H}_{M}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem [Jordan 1869, Hölder 1889]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $G$
+\end_inset
+
+ is finite, then 
+\begin_inset Formula $G$
+\end_inset
+
+ has a composition series.
+\end_layout
+
+\begin_layout Itemize
+For all composition series 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ and 
+\begin_inset Formula $H_{0}\ldots H_{m}\le G$
+\end_inset
+
+ we have that 
+\begin_inset Formula $G_{0}\ldots G_{n}$
+\end_inset
+
+ is equivalent to 
+\begin_inset Formula $H_{0}\ldots H_{m}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be solvable, then (
+\begin_inset Formula $G$
+\end_inset
+
+ has a composition series)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $G$
+\end_inset
+
+ is finite).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a finite group and let 
+\begin_inset Formula $H\unlhd G$
+\end_inset
+
+, then there exists a composition series 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $i\in\left\{ 0\ldots n\right\} $
+\end_inset
+
+ satisfying 
+\begin_inset Formula $G_{i}=H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $G_{0}\ldots G_{n}\le G$
+\end_inset
+
+ be a composition series where there exists 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $\nicefrac{G_{i}}{G_{i-1}}$
+\end_inset
+
+ is not abelian, then 
+\begin_inset Formula $G$
+\end_inset
+
+ is not solvable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Ascending central series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $G^{0}=\left\{ e\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $G^{i+1}\le G$
+\end_inset
+
+ satisfies 
+\begin_inset Formula $\nicefrac{G^{i+1}}{G^{i}}\cong\mathcal{Z}\left(\nicefrac{G}{G^{i}}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then the ascending central series is unique.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Descending central series)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then 
+\begin_inset Formula $G_{0}=G$
+\end_inset
+
+ and 
+\begin_inset Formula $G_{i+1}=\left<\left[G,G_{i}\right]\right>$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is nilpotent)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $G^{n}=G$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(G^{n}=G\right)\iff\left(G_{n}=\left\{ e\right\} \right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be nilpotent and define 
+\begin_inset Formula $n=\min\left\{ m\in\bbn\bmid G^{m}=G\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $G_{i}\le G^{n-i}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left\{ 0\ldots n\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $N,Q$
+\end_inset
+
+ be groups, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be an extension of 
+\begin_inset Formula $Q$
+\end_inset
+
+ by 
+\begin_inset Formula $N$
+\end_inset
+
+ and let 
+\begin_inset Formula $K$
+\end_inset
+
+ be simple, then (
+\begin_inset Formula $K$
+\end_inset
+
+ is a composition factor of 
+\begin_inset Formula $G$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $K$
+\end_inset
+
+ is a composition factor of 
+\begin_inset Formula $Q$
+\end_inset
+
+ or 
+\begin_inset Formula $N$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n,m\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $H_{1}\ldots H_{n},K_{1}\ldots K_{m}$
+\end_inset
+
+ be non-trivial simple groups where 
+\begin_inset Formula $\prod_{i=1}^{m}K_{i}\cong\prod_{i=1}^{n}H_{i}$
+\end_inset
+
+, then 
+\begin_inset Formula $n=m$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $\pi\in S_{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $H_{i}\cong K_{\pi\left(i\right)}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a directed graph and let 
+\begin_inset Formula $e\in E\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $o\left(e\right)=e_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $t\left(e\right)=e_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Reduced path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a directed graph, then a path 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $e\in E\left(G\right)$
+\end_inset
+
+ it does not hold that 
+\begin_inset Formula $\left(e,e^{-1}\right)$
+\end_inset
+
+ is a subpath of 
+\begin_inset Formula $\sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Fundamental group of a graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a directed graph and let 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\pi_{1}\left(G,v\right)=\left\{ \sigma\mid\sigma\text{ is a reduced cycle from }v\text{ to }v\text{ in }G\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a directed graph and let 
+\begin_inset Formula $v\in V\left(G\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\pi_{1}\left(G,v\right)$
+\end_inset
+
+ equipped with path concatenation is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Remark
+\series default
+\color inherit
+: When concatenating paths, one must reduce subpaths of the form 
+\begin_inset Formula $\left(e,e^{-1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\pi_{1}\left(\left(\left\{ v\right\} ,\left\{ \left(v,v\right)\right\} \right),v\right)\cong\bbz$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Rose graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $B_{n}=\left(\left\{ v\right\} ,\left\{ \left(v,v,1\right)\ldots\left(v,v,n\right)\right\} \right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Remark
+\series default
+\color inherit
+: The rose graph is a multigraph with 
+\begin_inset Formula $n$
+\end_inset
+
+ self-loops at 
+\begin_inset Formula $v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Free group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $F_{n}=\pi_{1}\left(B_{n},v\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\cay}{\text{Cay}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Cayley graph)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $S\subseteq G$
+\end_inset
+
+ be a generating set, then 
+\begin_inset Formula $\cay\left(G,S\right)=\left(G,\left\{ \left(g,gs\right)\bmid\left(g\in G\right)\land\left(s\in S\right)\right\} \right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Vertex-transitive graph)
+\series default
+\color inherit
+: A directed graph 
+\begin_inset Formula $G$
+\end_inset
+
+ satisfying that 
+\begin_inset Formula $\aut\left(G\right)$
+\end_inset
+
+ acts transitively on 
+\begin_inset Formula $V\left(G\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Regular graph)
+\series default
+\color inherit
+: A directed graph 
+\begin_inset Formula $G$
+\end_inset
+
+ satisfying that for all 
+\begin_inset Formula $v,u\in V\left(G\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $\deg\left(v\right)=\deg\left(u\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $S\subseteq G$
+\end_inset
+
+ be a generating set, then 
+\begin_inset Formula $\cay\left(G,S\right)$
+\end_inset
+
+ is a vertex-transitive and regular graph.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Words in the generators)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $S\subseteq G$
+\end_inset
+
+ be a generating set, then 
+\begin_inset Formula $\bigcup_{n=0}^{\infty}\left(S\cup S^{-1}\right)^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Relation in the generators)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $S\subseteq G$
+\end_inset
+
+ be a generating set, then a word 
+\begin_inset Formula $w$
+\end_inset
+
+ such that 
+\begin_inset Formula $\prod_{i=1}^{\text{len}\left(w\right)}w_{i}=e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Group of relations in the generators)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $S\subseteq G$
+\end_inset
+
+ be a generating set, then 
+\begin_inset Formula $R=\left\{ w\mid w\text{ is a relation in }S\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Reduced word in the generators)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $S\subseteq G$
+\end_inset
+
+ be a generating set, then a word 
+\begin_inset Formula $w$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in S$
+\end_inset
+
+ it does not hold that 
+\begin_inset Formula $xx^{-1}$
+\end_inset
+
+ is a subword of 
+\begin_inset Formula $w$
+\end_inset
+
+ and it does not hold that 
+\begin_inset Formula $x^{-1}x$
+\end_inset
+
+ is a subword of 
+\begin_inset Formula $w$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Free group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $F\left(X\right)=\left\{ w\mid w\text{ is a reduced word in }X\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $F\left(X\right)$
+\end_inset
+
+ equipped with word concatenation is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Remark
+\series default
+\color inherit
+: When concatenating words, one must reduce subwords of the form 
+\begin_inset Formula $xx^{-1}$
+\end_inset
+
+ and words of the form 
+\begin_inset Formula $x^{-1}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, define 
+\begin_inset Formula $\hat{x}\in S\left(F\left(X\right)\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $\hat{x}\left(\ell_{1}\ldots\ell_{n}\right)=\left\{ \begin{smallmatrix}x\ell_{1}\ldots\ell_{n} &  & \ell_{1}\ne x^{-1}\\
+\ell_{2}\ldots\ell_{n} &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, define 
+\begin_inset Formula $\widehat{x^{-1}}\in S\left(F\left(X\right)\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $\widehat{x^{-1}}\left(\ell_{1}\ldots\ell_{n}\right)=\left\{ \begin{smallmatrix}x^{-1}\ell_{1}\ldots\ell_{n} &  & \ell_{1}\ne x\\
+\ell_{2}\ldots\ell_{n} &  & \text{else}
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\hat{F}\left(X\right)=\left<\left\{ \hat{x}\bmid x\in X\right\} \cup\left\{ \widehat{x^{-1}}\bmid x\in X\right\} \right>$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim (Universal property of free groups)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $f:X\to G$
+\end_inset
+
+, then there exists a unique homomorphism 
+\begin_inset Formula $\varphi:F\left(X\right)\to G$
+\end_inset
+
+ such that 
+\begin_inset Formula $\varphi_{\upharpoonright_{X}}=f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $S\subseteq G$
+\end_inset
+
+ be a generating set, then 
+\begin_inset Formula $R$
+\end_inset
+
+ is a group.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $S\subseteq G$
+\end_inset
+
+ be a generating set, then 
+\begin_inset Formula $G\cong\nicefrac{F\left(S\right)}{R}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a group and let 
+\begin_inset Formula $S\subseteq G$
+\end_inset
+
+ be a generating set, then 
+\begin_inset Formula $\left<S\mid R\right>=\nicefrac{F\left(S\right)}{R}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

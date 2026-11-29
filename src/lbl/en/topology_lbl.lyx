@@ -1,0 +1,9350 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{centernot}
+\usepackage{enumitem}
+\usepackage{chngcntr}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usepackage{wrapfig}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usepackage{xcolor}
+% \usepackage[cm]{fullpage}
+\usepackage{polynom}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+
+% it's here?
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+
+% tikz
+\usetikzlibrary{math}
+\usetikzlibrary{shadows,trees}
+\tikzset{edge from parent fork down, level distance=2cm, every node/.style= {rectangle,rounded corners, minimum height=8mm, very thick, align=center}}
+
+% enumarte
+\counterwithin*{section}{part}
+\setlist{nosep, noitemsep}
+\setlist[enumerate,1]{label = \arabic*., ref = \arabic*}
+\setlist[enumerate,2]{label = \alph*), ref = \theenumi.\emph{\alph*}}
+\setlist[enumerate,3]{label = .\roman*, ref = \theenumii.\roman*}
+\setlist[itemize,1]{label={\textbullet}}
+
+% colors
+\definecolor{blue}{RGB}{14,107,217}
+\definecolor{green}{RGB}{0,158,40}
+\definecolor{red}{RGB}{235,16,16}
+\definecolor{brown}{RGB}{164,66,0}
+\definecolor{orange}{RGB}{231,135,26}
+\definecolor{purple}{RGB}{94,53,177}
+\definecolor{keywordcolor}{RGB}{255,117,0}
+\definecolor{commentcolor}{RGB}{128,128,128}
+\definecolor{stringcolor}{RGB}{0,168,0}
+\definecolor{remarkcolor}{RGB}{150,145,91} % 255,225,88
+
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{gray}{#1}}
+\SetCommentSty{mycommfont}
+
+% hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+\newcommand\colorAutoref[1]{{\hypersetup{linkcolor=blue}\autoref{#1}}}  %% allows for calls to \autoref{} that have a different color from other links.
+
+% math font and implies arrow
+% \setmathfont{NewCMMath-Regular.otf}
+\let\RonMikhelmanLol\implies
+\renewcommand{\implies}{\negthickspace\RonMikhelmanLol\negthickspace}
+\let\RonMikhelmanLoll\iff
+\renewcommand{\iff}{\negthickspace\RonMikhelmanLoll\negthickspace}
+\let\RonMikhelmanLolll\impliedby
+\renewcommand{\impliedby}{\negthickspace\RonMikhelmanLolll\negthickspace}
+
+%for defnos
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{1pt}
+\def\columnseprulecolor{\color{black}}
+\AtBeginDocument{\newfontfamily\hebrewfont{David CLM}}
+\end_preamble
+\options no-math
+\use_default_options true
+\begin_modules
+algorithm2e
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 66
+PackageOptions algorithm2e vlined
+\end_local_layout
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "Times New Roman"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Topology lbl"
+\pdf_author "Ron Mikhelman"
+\pdf_subject "Math Summeries"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 2
+\use_package mathdots 2
+\use_package mathtools 2
+\use_package mhchem 2
+\use_package stackrel 2
+\use_package stmaryrd 2
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle empty
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand include
+filename "../../macros.lyx"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\u}{\mathcal{U}}
+{\mathcal{U}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\v}{\mathcal{V}}
+{\mathcal{V}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\t}{\mathcal{T}}
+{\mathcal{T}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\s}{\mathcal{S}}
+{\mathcal{S}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Topology)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\mathcal{T}\subseteq\P\left(X\right)$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $X,\emptyset\in\mathcal{T}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\mathcal{U}\subseteq\mathcal{T}$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcup\mathcal{U}\in\mathcal{T}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\left\{ U_{i}\right\} _{i=1}^{n}\subseteq\mathcal{T}$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcap_{i=1}^{n}U_{i}\in\mathcal{T}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Topological space)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\mathcal{T}\subseteq\P\left(X\right)$
+\end_inset
+
+ be a topology on 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Open set)
+\series default
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $U\subseteq X$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $U\in\mathcal{T}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Closed set)
+\series default
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $E\subseteq X$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $X\backslash E\in\mathcal{T}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\mathcal{T}\subseteq\P\left(X\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $X,\emptyset\in\mathcal{T}$
+\end_inset
+
+ and 
+\begin_inset Formula $\forall\mathcal{U}\subseteq\mathcal{T}.\left(\bigcup\mathcal{U}\in\mathcal{T}\right)$
+\end_inset
+
+, then (
+\begin_inset Formula $\mathcal{T}$
+\end_inset
+
+ is a topology)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $U,V\in\mathcal{T}$
+\end_inset
+
+ we have 
+\begin_inset Formula $U\cap V\in\mathcal{T}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Trivial topology)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\left\{ X,\emptyset\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Discrete topology)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\P\left(X\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Topology induced by a metric)
+\series default
+: Let 
+\begin_inset Formula $\left(X,\rho\right)$
+\end_inset
+
+ be a metric space, then 
+\begin_inset Formula $\mathcal{T}\left(X,\rho\right)=\left\{ U\subseteq X\mid\forall x\in U.\exists r>0.B_{r}\left(x\right)\subseteq U\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Metrizable space)
+\series default
+: A topological space 
+\begin_inset Formula $\left(X,\mathcal{T}_{X}\right)$
+\end_inset
+
+ such that there exists a metric space 
+\begin_inset Formula $\left(X,\rho\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\mathcal{T}\left(X,\rho\right)=\mathcal{T}_{X}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Cofinite topology)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\left\{ A\subseteq X\mid\left|X\backslash A\right|<\aleph_{0}\right\} \cup\left\{ \emptyset\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $\mathcal{C}=\left\{ E\subseteq X\mid X\backslash E\in\mathcal{T}\right\} $
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $X,\emptyset\in\mathcal{C}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\left\{ E_{\a}\right\} _{\a\in\Lambda}\subseteq\mathcal{C}$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcap_{\a\in\Lambda}E_{\a}\in\mathcal{C}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\left\{ E_{i}\right\} _{i=1}^{n}\subseteq\mathcal{C}$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcup_{i=1}^{n}E_{i}\in\mathcal{C}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Basis for a topology)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\mathcal{B}\subseteq\P\left(X\right)$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\bigcup\mathcal{B}=X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $B_{1},B_{2}\in\mathcal{B}$
+\end_inset
+
+ such that 
+\begin_inset Formula $B_{1}\cap B_{2}\ne\emptyset$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in B_{1}\cap B_{2}$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $B_{3}\in\mathcal{B}$
+\end_inset
+
+ such that 
+\begin_inset Formula $x\in B_{3}$
+\end_inset
+
+ and 
+\begin_inset Formula $B_{3}\subseteq B_{1}\cap B_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Topology generated by a basis)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\mathcal{B}\subseteq\P\left(X\right)$
+\end_inset
+
+ be a basis, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\mathcal{T}\left(\mathcal{B}\right)=\left\{ U\subseteq X\mid\forall x\in U.\exists B\in\mathcal{B}.\left(x\in B\right)\land\left(B\subseteq U\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\mathcal{B}\subseteq\P\left(X\right)$
+\end_inset
+
+ be a basis, then 
+\begin_inset Formula $\mathcal{T}\left(\mathcal{B}\right)$
+\end_inset
+
+ is a topology on 
+\begin_inset Formula $X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\mathcal{B}_{E}=\left\{ \left(a,b\right)\mid a<b\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{B}_{\text{Sorg}}=\left\{ \left[a,b\right)\mid a<b\right\} $
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{B}_{K}=\mathcal{B}_{E}\cup\left\{ \left(a,b\right)\backslash\left\{ \frac{1}{n}\mid n\in\bbn_{+}\right\} \mid a<b\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\mathcal{B}_{E},\mathcal{B}_{\text{Sorg}},\mathcal{B}_{K}$
+\end_inset
+
+ are bases of 
+\begin_inset Formula $\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Euclidean/standard topology)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr=\left(\bbr,\mathcal{T}\left(\mathcal{B}_{E}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Sorgenfrey line)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{\text{Sorg}}=\left(\bbr,\mathcal{T}\left(\mathcal{B}_{\text{Sorg}}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (
+\begin_inset Formula $K$
+\end_inset
+
+-topology)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{K}=\left(\bbr,\mathcal{T}\left(\mathcal{B}_{K}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Equivalent characterization of the generated topology)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{B}\subseteq\P\left(X\right)$
+\end_inset
+
+ be a basis, then 
+\begin_inset Formula $\mathcal{T}\left(\mathcal{B}\right)=\left\{ U\subseteq X\mid\exists A\subseteq\mathcal{B}.U=\bigcup A\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{B}_{1},\mathcal{B}_{2}\subseteq\P\left(X\right)$
+\end_inset
+
+ be bases such that 
+\begin_inset Formula $\mathcal{B}_{1}\subseteq\mathcal{T}\left(\mathcal{B}_{2}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{B}_{2}\subseteq\mathcal{T}\left(\mathcal{B}_{1}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{T}\left(\mathcal{B}_{1}\right)=\mathcal{T}\left(\mathcal{B}_{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Finer topology)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\mathcal{T}_{1},\mathcal{T}_{2}$
+\end_inset
+
+ be topologies on 
+\begin_inset Formula $X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\mathcal{T}_{1}\subseteq\mathcal{T}_{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{T}_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Coarser topology)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\mathcal{T}_{1},\mathcal{T}_{2}$
+\end_inset
+
+ be topologies on 
+\begin_inset Formula $X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\mathcal{T}_{1}\subseteq\mathcal{T}_{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{T}_{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $\mathcal{A}\subseteq\mathcal{T}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall U\in\mathcal{T}.\forall x\in U.\exists A\in\mathcal{A}.\left(x\in A\right)\land\left(A\subseteq U\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ is a basis of 
+\begin_inset Formula $\mathcal{T}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set with a total order relation, then 
+\begin_inset Formula $\left\{ \left(a,b\right)\mid a<b\right\} \cup\left\{ \left[a,b\right)\mid\forall x\in X.a\le x\right\} \cup\left\{ \left(a,b\right]\mid\forall x\in X.x\le b\right\} $
+\end_inset
+
+ is a basis.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Order topology)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set with a total order relation, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\mathcal{T}\left(\left\{ \left(a,b\right)\mid a<b\right\} \cup\left\{ \left[a,b\right)\mid\forall x\in X.a\le x\right\} \cup\left\{ \left(a,b\right]\mid\forall x\in X.x\le b\right\} \right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ equipped with the order topology is identical to 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ equipped with the standard topology.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Subbasis)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\mathcal{S}\subseteq\P\left(X\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bigcup\mathcal{S}=X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Topology generated by a subbasis)
+\color inherit
+: 
+\series default
+Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\mathcal{S}\subseteq\P\left(X\right)$
+\end_inset
+
+ be a subbasis, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\mathcal{T}\left(\mathcal{S}\right)=\left\{ U\subseteq X\mid\exists\left\{ S_{\a,i}\right\} _{\substack{\a\in\Lambda\\
+i\in\left[k_{\a}\right]
+}
+}\subseteq\mathcal{S}.U=\bigcup_{\a\in\Lambda}\left(\bigcap_{i=1}^{k_{\a}}S_{\a,i}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\mathcal{S}\subseteq\P\left(X\right)$
+\end_inset
+
+ be a subbasis, then 
+\begin_inset Formula $\mathcal{T}\left(\mathcal{S}\right)$
+\end_inset
+
+ is a topology on 
+\begin_inset Formula $X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Zariski topology)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbf$
+\end_inset
+
+ be a field and let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{T}\left(\left\{ \left\{ a\in\bbf^{n}\mid f\left(a\right)\ne0\right\} \mid f\in\bbf\left[x_{1},\ldots,x_{n}\right]\right\} \right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Neighborhood)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $U\in\mathcal{T}$
+\end_inset
+
+ such that 
+\begin_inset Formula $x\in U$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Interior of a set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{int}\left(A\right)=\mathring{A}=\bigcup_{\substack{U\subseteq A\\
+U\in\mathcal{T}
+}
+}U$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Closure of a set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{cl}\left(A\right)=\overline{A}=\bigcap_{\substack{A\subseteq E\\
+E^{\mathcal{C}}\in\mathcal{T}
+}
+}E$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Boundary of a set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $\partial A=\overline{A}\backslash\text{int}\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{int}\left(A\right)\subseteq A\subseteq\overline{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\text{int}\left(A\right)=\max_{\subseteq}\left\{ \u\in\t\mid\u\subseteq A\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\overline{A}=\min_{\subseteq}\left\{ E\mid\left(A\subseteq E\right)\land\left(E^{\mathcal{C}}\in\t\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space, let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $x\in\overline{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $U\in\mathcal{T}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $x\in U$
+\end_inset
+
+ we have 
+\begin_inset Formula $U\cap A\ne\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+ be a basis of 
+\begin_inset Formula $\mathcal{T}$
+\end_inset
+
+, then for all 
+\begin_inset Formula $B\in\mathcal{B}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $x\in B$
+\end_inset
+
+ we have 
+\begin_inset Formula $B\cap A\ne\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $\partial A=\overline{A}\cap\left(\overline{X\backslash A}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space, let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, then (
+\begin_inset Formula $x\in\partial A$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $U\in\mathcal{T}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $x\in U$
+\end_inset
+
+ we have 
+\begin_inset Formula $U\cap A\ne\emptyset$
+\end_inset
+
+ and 
+\begin_inset Formula $U\cap A^{\mathcal{C}}\ne\emptyset$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Dense set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $X=\overline{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Particular point topology)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $p\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $\t_{p}=\left\{ \u\subseteq X\mid p\in\u\right\} \cup\left\{ \emptyset\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Accumulation point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ such that for every neighborhood 
+\begin_inset Formula $U$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ we have 
+\begin_inset Formula $U\cap A\backslash\left\{ x\right\} \ne\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Convergent sequence/limit)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $x\in X^{\bbn}$
+\end_inset
+
+, then 
+\begin_inset Formula $y\in X$
+\end_inset
+
+ such that for every neighborhood 
+\begin_inset Formula $U$
+\end_inset
+
+ of 
+\begin_inset Formula $y$
+\end_inset
+
+ we eventually have 
+\begin_inset Formula $x_{n}\in U$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $A\subseteq\left\{ x\in X\mid\text{there exists }a\in A^{\bbn}\text{ converging to }x\right\} \subseteq\overline{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $A\cup\left\{ x\in X\mid x\text{ is an accumulation point of }A\right\} =\overline{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then (
+\begin_inset Formula $A$
+\end_inset
+
+ is closed)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left\{ x\in X\mid x\text{ is an accumulation point of }A\right\} \subseteq A$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Function continuous at a point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right),\left(Y,\mathcal{S}\right)$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ such that for every neighborhood 
+\begin_inset Formula $\mathcal{V}\subseteq Y$
+\end_inset
+
+ of 
+\begin_inset Formula $f\left(x\right)$
+\end_inset
+
+ there exists a neighborhood 
+\begin_inset Formula $\mathcal{U}\subseteq X$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(\mathcal{U}\right)\subseteq\mathcal{V}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Continuous function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right),\left(Y,\mathcal{S}\right)$
+\end_inset
+
+ be topological spaces, then 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall U\in\mathcal{S}.f^{-1}\left(U\right)\in\mathcal{T}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right),\left(Y,\mathcal{S}\right)$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Itemize
+For every open 
+\begin_inset Formula $U\subseteq Y$
+\end_inset
+
+ we have that 
+\begin_inset Formula $f^{-1}\left(U\right)$
+\end_inset
+
+ is open.
+\end_layout
+
+\begin_layout Itemize
+For every closed 
+\begin_inset Formula $E\subseteq Y$
+\end_inset
+
+ we have that 
+\begin_inset Formula $f^{-1}\left(E\right)$
+\end_inset
+
+ is closed.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ we have 
+\begin_inset Formula $f\left(\overline{A}\right)\subseteq\overline{f\left(A\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ the function 
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous at 
+\begin_inset Formula $x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Homeomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right),\left(Y,\mathcal{S}\right)$
+\end_inset
+
+ be topological spaces, then a continuous injective and surjective 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ such that 
+\begin_inset Formula $f^{-1}$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right),\left(Y,\mathcal{S}\right)$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be injective and surjective, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f$
+\end_inset
+
+ is a homeomorphism.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $U\subseteq Y$
+\end_inset
+
+, then (
+\begin_inset Formula $U$
+\end_inset
+
+ is open)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f^{-1}\left(U\right)$
+\end_inset
+
+ is open).
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $E\subseteq Y$
+\end_inset
+
+, then (
+\begin_inset Formula $E$
+\end_inset
+
+ is closed)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f^{-1}\left(E\right)$
+\end_inset
+
+ is closed).
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ we have 
+\begin_inset Formula $f\left(\overline{A}\right)=\overline{f\left(A\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Topology induced on a set by a function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\left(Y,\mathcal{S}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{T}_{f}=\left\{ f^{-1}\left(U\right)\mid U\in\mathcal{S}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\left(Y,\mathcal{S}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(X,\mathcal{T}_{f}\right)$
+\end_inset
+
+ is a topological space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\left(Y,\mathcal{S}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous on 
+\begin_inset Formula $\left(X,\mathcal{T}_{f}\right),\left(Y,\mathcal{S}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Subspace topology)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{T}_{A}=\left\{ U\subseteq A\mid\exists V\in\mathcal{T}.U=\id^{-1}\left(V\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(A,\mathcal{T}_{A}\right)$
+\end_inset
+
+ is a topological space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{T}_{A}=\left\{ A\cap U\mid U\in\mathcal{T}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+ be a basis of 
+\begin_inset Formula $\mathcal{T}$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{B}_{A}=\left\{ A\cap B\mid B\in\mathcal{B}\right\} $
+\end_inset
+
+ is a basis of 
+\begin_inset Formula $\mathcal{T}_{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $U\subseteq A$
+\end_inset
+
+, then (
+\begin_inset Formula $U$
+\end_inset
+
+ is open with respect to 
+\begin_inset Formula $\mathcal{T}_{A}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists 
+\begin_inset Formula $V$
+\end_inset
+
+ open with respect to 
+\begin_inset Formula $\mathcal{T}$
+\end_inset
+
+ such that 
+\begin_inset Formula $V\cap A=U$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $E\subseteq A$
+\end_inset
+
+, then (
+\begin_inset Formula $E$
+\end_inset
+
+ is closed with respect to 
+\begin_inset Formula $\mathcal{T}_{A}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists 
+\begin_inset Formula $F$
+\end_inset
+
+ closed with respect to 
+\begin_inset Formula $\mathcal{T}$
+\end_inset
+
+ such that 
+\begin_inset Formula $F\cap A=E$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $D\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{cl}_{X}\left(D\right)\cap A=\text{cl}_{A}\left(D\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $D\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{int}_{X}\left(D\right)\cap A\subseteq\text{int}_{A}\left(D\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\mathcal{T}_{X}\right)$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $\left(Y,\mathcal{T}_{Y}\right)$
+\end_inset
+
+ be a topological subspace, then
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $Y$
+\end_inset
+
+ is open in 
+\begin_inset Formula $X$
+\end_inset
+
+, let 
+\begin_inset Formula $A\subseteq Y$
+\end_inset
+
+ be open in 
+\begin_inset Formula $Y$
+\end_inset
+
+, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is open in 
+\begin_inset Formula $X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $Y$
+\end_inset
+
+ is closed in 
+\begin_inset Formula $X$
+\end_inset
+
+, let 
+\begin_inset Formula $A\subseteq Y$
+\end_inset
+
+ be closed in 
+\begin_inset Formula $Y$
+\end_inset
+
+, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is closed in 
+\begin_inset Formula $X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Z$
+\end_inset
+
+ be topological spaces, let 
+\begin_inset Formula $Y\subseteq Z$
+\end_inset
+
+ be a topological subspace and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, then 
+\begin_inset Formula $f:X\to Z$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces, let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ be a topological subspace and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, then 
+\begin_inset Formula $f_{\upharpoonright_{A}}:A\to Y$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces, let 
+\begin_inset Formula $Z\subseteq Y$
+\end_inset
+
+ be a topological subspace and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous such that 
+\begin_inset Formula $f\left(X\right)\subseteq Z$
+\end_inset
+
+, then 
+\begin_inset Formula $f:X\to Z$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exist open 
+\begin_inset Formula $\left\{ U_{\a}\right\} _{\a\in\Lambda}\subseteq\P\left(X\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bigcup_{\a\in\Lambda}U_{\a}=X$
+\end_inset
+
+ and 
+\begin_inset Formula $f_{\upharpoonright_{U_{\a}}}$
+\end_inset
+
+ is continuous for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y,Z$
+\end_inset
+
+ be topological spaces, let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous and let 
+\begin_inset Formula $g:Y\to Z$
+\end_inset
+
+ be continuous, then 
+\begin_inset Formula $g\circ f:X\to Z$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (Pasting lemma)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces, let 
+\begin_inset Formula $A,B\subseteq X$
+\end_inset
+
+ be closed such that 
+\begin_inset Formula $X=A\cup B$
+\end_inset
+
+, let 
+\begin_inset Formula $f:A\to Y$
+\end_inset
+
+ be continuous and let 
+\begin_inset Formula $g:B\to Y$
+\end_inset
+
+ be continuous such that 
+\begin_inset Formula $f=g$
+\end_inset
+
+ on 
+\begin_inset Formula $A\cap B$
+\end_inset
+
+, then 
+\begin_inset Formula $f\cup g:X\to Y$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be injective and continuous, define 
+\begin_inset Formula $\hat{f}:X\to f\left(X\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $\hat{f}=f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Embedding)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces, then an injective and continuous 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ such that 
+\begin_inset Formula $\hat{f}$
+\end_inset
+
+ is a homeomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be an embedding, then we identify 
+\begin_inset Formula $X$
+\end_inset
+
+ with 
+\begin_inset Formula $f\left(X\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Topological property)
+\series default
+\color inherit
+: A property 
+\begin_inset Formula $P$
+\end_inset
+
+ of topological spaces where for all topological spaces 
+\begin_inset Formula $\left(X,\t\right),\left(Y,\s\right)$
+\end_inset
+
+ such that there exists a homeomorphism 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ we have (
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ satisfies 
+\begin_inset Formula $P$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(Y,\s\right)$
+\end_inset
+
+ satisfies 
+\begin_inset Formula $P$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Topological space with the intermediate value property)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ such that for every continuous 
+\begin_inset Formula $f:X\to\bbr$
+\end_inset
+
+, for all 
+\begin_inset Formula $a,b\in X$
+\end_inset
+
+ and for all 
+\begin_inset Formula $t\in\left[f\left(a\right),f\left(b\right)\right]$
+\end_inset
+
+ there exists 
+\begin_inset Formula $c\in X$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(c\right)=t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: The intermediate value property is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Quotient map)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces, then a surjective function 
+\begin_inset Formula $f:Y\to X$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall\mathcal{U}\subseteq X.\left(\mathcal{U}\in\mathcal{T}_{X}\right)\iff\left(f^{-1}\left(\mathcal{U}\right)\in\mathcal{T}_{Y}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $f:Y\to X$
+\end_inset
+
+ be a quotient map, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y,Z$
+\end_inset
+
+ be topological spaces, let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be a quotient map and let 
+\begin_inset Formula $g:Y\to Z$
+\end_inset
+
+ be a quotient map, then 
+\begin_inset Formula $g\circ f:X\to Z$
+\end_inset
+
+ is a quotient map.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $f:X\to A$
+\end_inset
+
+ be surjective, then there exists a unique topology 
+\begin_inset Formula $\mathcal{T}_{A}$
+\end_inset
+
+ on 
+\begin_inset Formula $A$
+\end_inset
+
+ such that 
+\begin_inset Formula $f$
+\end_inset
+
+ is a quotient map.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Quotient topology)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, let 
+\begin_inset Formula $A$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $f:X\to A$
+\end_inset
+
+ be surjective, then a topology 
+\begin_inset Formula $\mathcal{T}_{A}$
+\end_inset
+
+ on 
+\begin_inset Formula $A$
+\end_inset
+
+ such that 
+\begin_inset Formula $f$
+\end_inset
+
+ is a quotient map.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Quotient space)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, let 
+\begin_inset Formula $\sim$
+\end_inset
+
+ be an equivalence relation on 
+\begin_inset Formula $X$
+\end_inset
+
+ and define 
+\begin_inset Formula $f:X\to\nicefrac{X}{\sim}$
+\end_inset
+
+ by 
+\begin_inset Formula $f\left(x\right)=\left[x\right]_{\sim}$
+\end_inset
+
+, then 
+\begin_inset Formula $\nicefrac{X}{\sim}$
+\end_inset
+
+ equipped with the quotient topology.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem (Universal property of quotient maps)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be a quotient map and let 
+\begin_inset Formula $g:X\to Z$
+\end_inset
+
+ such that 
+\begin_inset Formula $g_{\upharpoonright_{f^{-1}\left(\left\{ y\right\} \right)}}$
+\end_inset
+
+ is constant for all 
+\begin_inset Formula $y\in Y$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $h:Y\to Z$
+\end_inset
+
+ such that
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $g=h\circ f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $h$
+\end_inset
+
+ is continuous)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $g$
+\end_inset
+
+ is continuous).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $h$
+\end_inset
+
+ is a quotient map)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $g$
+\end_inset
+
+ is a quotient map).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be a quotient map and let 
+\begin_inset Formula $g:X\to Z$
+\end_inset
+
+ such that 
+\begin_inset Formula $g_{\upharpoonright_{f^{-1}\left(\left\{ y\right\} \right)}}$
+\end_inset
+
+ is constant for all 
+\begin_inset Formula $y\in Y$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $g\circ f^{-1}$
+\end_inset
+
+ is continuous)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $g$
+\end_inset
+
+ is continuous).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $g\circ f^{-1}$
+\end_inset
+
+ is a quotient map)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $g$
+\end_inset
+
+ is a quotient map).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $g:X\to Z$
+\end_inset
+
+ be continuous and surjective and let 
+\begin_inset Formula $f:X\to\left\{ g^{-1}\left(\left\{ z\right\} \right)\mid z\in Z\right\} $
+\end_inset
+
+ be a quotient map, then (
+\begin_inset Formula $g\circ f^{-1}$
+\end_inset
+
+ is a homeomorphism)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $g$
+\end_inset
+
+ is a quotient map).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Saturated set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+, then 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $y\in Y$
+\end_inset
+
+ if 
+\begin_inset Formula $A\cap f^{-1}\left(\left\{ y\right\} \right)\ne\emptyset$
+\end_inset
+
+, then 
+\begin_inset Formula $f^{-1}\left(\left\{ y\right\} \right)\subseteq A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is a quotient map)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is surjective and for every saturated 
+\begin_inset Formula $\mathcal{U}\in\mathcal{T}_{X}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $f\left(\mathcal{U}\right)$
+\end_inset
+
+ is open).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Open map)
+\series default
+\color inherit
+: A map 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\mathcal{U}\in\mathcal{T}_{X}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $f\left(\mathcal{U}\right)$
+\end_inset
+
+ is open.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Closed map)
+\series default
+\color inherit
+: A map 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ such that for every closed 
+\begin_inset Formula $E\subseteq X$
+\end_inset
+
+ we have that 
+\begin_inset Formula $f\left(E\right)$
+\end_inset
+
+ is closed.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be injective and surjective, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f$
+\end_inset
+
+ is open.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f$
+\end_inset
+
+ is closed.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f^{-1}$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be injective and surjective, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f$
+\end_inset
+
+ is a homeomorphism.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous and open.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous and closed.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, open and surjective, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is a quotient map.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, closed and surjective, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is a quotient map.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Real projective space)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and define 
+\begin_inset Formula $\sim=\left\{ \left(x,y\right)\in\left(\bbr^{n+1}\backslash\left\{ 0\right\} \right)^{2}\bmid\exists\lambda\in\bbr\left(x=\lambda y\right)\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\bbr\bbp^{n}=\nicefrac{\left(\bbr^{n+1}\backslash\left\{ 0\right\} \right)}{\sim}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Product of sets)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\prod_{\a\in\Lambda}X_{\a}=\left\{ f:\Lambda\to\bigcup_{\a\in\Lambda}X_{\a}\mid f\left(\a\right)\in X_{\a}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ \left(X_{\a},\t_{\a}\right)\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then 
+\begin_inset Formula $\mathcal{B}_{\text{box}}=\left\{ \prod_{\a\in\Lambda}\u_{\a}\mid\u_{\a}\in\t_{\a}\right\} $
+\end_inset
+
+ is a basis of 
+\begin_inset Formula $\prod_{\a\in\Lambda}X_{\a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Box topology)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ \left(X_{\a},\t_{\a}\right)\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then 
+\begin_inset Formula $\t_{\text{box}}=\t\left(\mathcal{B}_{\text{box}}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Projection)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be sets, then 
+\begin_inset Formula $\pi_{\b}:\prod_{\a\in\Lambda}X_{\a}\to X_{\b}$
+\end_inset
+
+ defined by 
+\begin_inset Formula $\pi_{\b}\left(f\right)=f\left(\b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ \left(X_{\a},\t_{\a}\right)\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then 
+\begin_inset Formula $\mathcal{S}_{\text{prod}}=\bigcup_{\a\in\Lambda}\left\{ \pi_{\a}^{-1}\left(\u_{\a}\right)\mid\u_{\a}\in\t_{\a}\right\} $
+\end_inset
+
+ is a subbasis of 
+\begin_inset Formula $\prod_{\a\in\Lambda}X_{\a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Product topology)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ \left(X_{\a},\t_{\a}\right)\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then 
+\begin_inset Formula $\t_{\text{prod}}=\t\left(\mathcal{S}_{\text{prod}}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ \left(X_{\a},\t_{\a}\right)\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces where 
+\begin_inset Formula $\left|\Lambda\right|<\aleph_{0}$
+\end_inset
+
+, then 
+\begin_inset Formula $\t_{\text{prod}}=\t_{\text{box}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ \left(X_{\a},\t_{\a}\right)\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces where 
+\begin_inset Formula $\left|\Lambda\right|\ge\aleph_{0}$
+\end_inset
+
+, then 
+\begin_inset Formula $\t_{\text{prod}}\subseteq\t_{\text{box}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ \left(X_{\a},\t_{\a}\right)\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $\left(\prod_{\a\in\Lambda}X_{\a},\t\right)$
+\end_inset
+
+ be a topological space such that 
+\begin_inset Formula $\pi_{\a}$
+\end_inset
+
+ is continuous for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+, then 
+\begin_inset Formula $\t_{\text{prod}}\subseteq\t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ \left(X_{\a},\t_{\a}\right)\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then 
+\begin_inset Formula $\t_{\text{prod}}=\left\{ \prod_{\a\in\Lambda}\u_{\a}\mid\left(\forall\a\in\Lambda.\u_{\a}\in\t_{\a}\right)\land\left(\left|\left\{ \a\in\Lambda\mid\u_{\a}\ne X_{\a}\right\} \right|\in\bbn\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:Y\to\left(\prod_{\a}X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\pi_{\a}\circ f$
+\end_inset
+
+ is continuous for all 
+\begin_inset Formula $\a$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left|\Lambda\right|\ge\aleph_{0}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\bbr^{\Lambda},\t_{\text{box}}\right)$
+\end_inset
+
+ is not metrizable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left|\Lambda\right|\ge\aleph_{0}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\bbr^{\Lambda},\t_{\text{\ensuremath{\text{prod}}}}\right)$
+\end_inset
+
+ is not metrizable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Metrizability is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ \left(X_{\a},\t_{\a}\right)\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $\left\{ A_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ where 
+\begin_inset Formula $A_{\a}\subseteq X_{\a}$
+\end_inset
+
+ for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+, then 
+\begin_inset Formula $\prod_{\a\in\Lambda}\overline{A_{\a}}=\overline{\prod_{\a\in\Lambda}A_{\a}}$
+\end_inset
+
+ in the product topology.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ \left(X_{\a},\t_{\a}\right)\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $\left\{ A_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ where 
+\begin_inset Formula $A_{\a}\subseteq X_{\a}$
+\end_inset
+
+ for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+, then 
+\begin_inset Formula $\prod_{\a\in\Lambda}\overline{A_{\a}}=\overline{\prod_{\a\in\Lambda}A_{\a}}$
+\end_inset
+
+ in the box topology.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Separation of a topological space)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $\left(\u,\v\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $\u,\v\in\t$
+\end_inset
+
+ and 
+\begin_inset Formula $\u\cap\v=\emptyset$
+\end_inset
+
+ and 
+\begin_inset Formula $\u\cup\v=X$
+\end_inset
+
+ and 
+\begin_inset Formula $\u,\v\ne\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Connected topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ such that there does not exist a separation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Disconnected topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ such that there exists a separation.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be a homeomorphism, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is connected)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $Y$
+\end_inset
+
+ is connected).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Connectedness is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $X$
+\end_inset
+
+ is disconnected.
+\end_layout
+
+\begin_layout Itemize
+There exist disjoint nonempty closed 
+\begin_inset Formula $E,F\subseteq X$
+\end_inset
+
+ such that 
+\begin_inset Formula $X=E\cup F$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists a closed and open 
+\begin_inset Formula $D\in\P\left(X\right)\backslash\left\{ X,\emptyset\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a connected topological space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, then 
+\begin_inset Formula $f\left(X\right)$
+\end_inset
+
+ is connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+ be a subspace, then (
+\begin_inset Formula $Y$
+\end_inset
+
+ is disconnected)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exist 
+\begin_inset Formula $H,K\in\P\left(X\right)\backslash\left\{ X,\emptyset\right\} $
+\end_inset
+
+ such that 
+\begin_inset Formula $Y=H\cup K$
+\end_inset
+
+ and 
+\begin_inset Formula $\overline{H}\cap K=H\cap\overline{K}=\emptyset$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(\u,\v\right)$
+\end_inset
+
+ be a separation of 
+\begin_inset Formula $X$
+\end_inset
+
+ and let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+ be a connected subspace, then 
+\begin_inset Formula $\left(Y\subseteq\u\right)\oplus\left(Y\subseteq\v\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq X$
+\end_inset
+
+ where 
+\begin_inset Formula $A$
+\end_inset
+
+ is connected and 
+\begin_inset Formula $A\subseteq B\subseteq\overline{A}$
+\end_inset
+
+, then 
+\begin_inset Formula $B$
+\end_inset
+
+ is connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ be connected, then 
+\begin_inset Formula $\overline{A}$
+\end_inset
+
+ is connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}\subseteq\P\left(X\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $A\in\mathcal{A}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A$
+\end_inset
+
+ is connected and 
+\begin_inset Formula $\bigcap\mathcal{A}\ne\emptyset$
+\end_inset
+
+ and 
+\begin_inset Formula $\bigcup\mathcal{A}=X$
+\end_inset
+
+, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{n}\right\} _{n=0}^{\infty}\subseteq\P\left(X\right)\backslash\left\{ \emptyset\right\} $
+\end_inset
+
+ where 
+\begin_inset Formula $X_{n}$
+\end_inset
+
+ is connected and 
+\begin_inset Formula $X_{n}\cap X_{n+1}\ne\emptyset$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcup_{n=0}^{\infty}X_{n}$
+\end_inset
+
+ is connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ with the standard topology is connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left(-1,1\right)$
+\end_inset
+
+ with the topology induced from the standard 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ is connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+ where 
+\begin_inset Formula $a<b$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(a,b\right),\left[a,b\right],\left(a,b\right],\left[a,b\right)$
+\end_inset
+
+ are connected with the topology induced from the standard 
+\begin_inset Formula $\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(-\infty,a\right),\left(-\infty,a\right],\left(-\infty,\infty\right),\left[a,\infty\right),\left(a,\infty\right)$
+\end_inset
+
+ are connected with the topology induced from the standard 
+\begin_inset Formula $\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{\text{Sorg}}$
+\end_inset
+
+ is not connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then (
+\begin_inset Formula $X_{\a}$
+\end_inset
+
+ is connected for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+ is connected).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left(\prod_{i=1}^{\infty}\bbr,\t_{\text{box}}\right)$
+\end_inset
+
+ is not connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbr^{n}$
+\end_inset
+
+ is connected with the standard topology.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be connected topological spaces, let 
+\begin_inset Formula $A\subset X$
+\end_inset
+
+ and let 
+\begin_inset Formula $B\subset Y$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(X\times Y\right)\backslash\left(A\times B\right)$
+\end_inset
+
+ is a connected topological space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $x,y\in X$
+\end_inset
+
+, then a continuous 
+\begin_inset Formula $\g:\left[0,1\right]\to X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\g\left(0\right)=x$
+\end_inset
+
+ and 
+\begin_inset Formula $\g\left(1\right)=y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Path-connected topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x,y\in X$
+\end_inset
+
+ there exists a path from 
+\begin_inset Formula $x$
+\end_inset
+
+ to 
+\begin_inset Formula $y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a path-connected topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n>1$
+\end_inset
+
+, then 
+\begin_inset Formula $\bbr^{n}$
+\end_inset
+
+ is not homeomorphic to 
+\begin_inset Formula $\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a path-connected topological space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, then 
+\begin_inset Formula $f\left(X\right)$
+\end_inset
+
+ is path-connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Path-connectedness is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\bbc^{n}$
+\end_inset
+
+ with the standard topology on 
+\begin_inset Formula $\bbr^{2n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $p\in\bbc\left[x_{1}\ldots x_{n}\right]\backslash\left\{ 0\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\bbc^{n}\backslash\left\{ x\in\bbc^{n}\mid p\left(x\right)=0\right\} $
+\end_inset
+
+ is path-connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $\M[n\times n][\bbc]$
+\end_inset
+
+ with the standard topology on 
+\begin_inset Formula $\bbc^{n^{2}}$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{GL}_{n}\left(\bbc\right)$
+\end_inset
+
+ is a path-connected subspace.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Notation
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $x,y\in X$
+\end_inset
+
+, then (
+\begin_inset Formula $x\sim_{\text{connected}}y$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a connected 
+\begin_inset Formula $D\subseteq X$
+\end_inset
+
+ such that 
+\begin_inset Formula $x,y\in D$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $\sim_{\text{connected}}$
+\end_inset
+
+ is an equivalence relation on 
+\begin_inset Formula $X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Connected components)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $\nicefrac{X}{\sim_{\text{connected}}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Notation
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $x,y\in X$
+\end_inset
+
+, then (
+\begin_inset Formula $x\sim_{\text{path-connected}}y$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a path from 
+\begin_inset Formula $x$
+\end_inset
+
+ to 
+\begin_inset Formula $y$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $\sim_{\text{path-connected}}$
+\end_inset
+
+ is an equivalence relation on 
+\begin_inset Formula $X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Path components)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $\nicefrac{X}{\sim_{\text{path-connected}}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $\left\{ D_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be the connected components of 
+\begin_inset Formula $X$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+ we have that 
+\begin_inset Formula $D_{\a}$
+\end_inset
+
+ is connected.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\a,\b\in\Lambda$
+\end_inset
+
+ where 
+\begin_inset Formula $\a\ne\b$
+\end_inset
+
+, then 
+\begin_inset Formula $D_{\a}\cap D_{\b}=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+We have 
+\begin_inset Formula $X=\bigcup_{\a\in\Lambda}D_{\a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every connected subspace 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+ there exists a unique 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+ such that 
+\begin_inset Formula $Y\subseteq D_{\a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $\left\{ D_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be the path components of 
+\begin_inset Formula $X$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+ we have that 
+\begin_inset Formula $D_{\a}$
+\end_inset
+
+ is path-connected.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\a,\b\in\Lambda$
+\end_inset
+
+ where 
+\begin_inset Formula $\a\ne\b$
+\end_inset
+
+, then 
+\begin_inset Formula $D_{\a}\cap D_{\b}=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+We have 
+\begin_inset Formula $X=\bigcup_{\a\in\Lambda}D_{\a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every path-connected subspace 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+ there exists a unique 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+ such that 
+\begin_inset Formula $Y\subseteq D_{\a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $D$
+\end_inset
+
+ be a connected component of 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $D$
+\end_inset
+
+ is closed.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Topological space locally connected at a point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ satisfying that for every neighborhood 
+\begin_inset Formula $\u\subseteq X$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ there exists a connected neighborhood 
+\begin_inset Formula $\v\subseteq\u$
+\end_inset
+
+ such that 
+\begin_inset Formula $x\in\v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Locally connected topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ we have that 
+\begin_inset Formula $X$
+\end_inset
+
+ is locally connected at 
+\begin_inset Formula $x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Local connectedness is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Topological space locally path-connected at a point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ satisfying that for every neighborhood 
+\begin_inset Formula $\u\subseteq X$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ there exists a path-connected neighborhood 
+\begin_inset Formula $\v\subseteq\u$
+\end_inset
+
+ such that 
+\begin_inset Formula $x\in\v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Locally path-connected topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ we have that 
+\begin_inset Formula $X$
+\end_inset
+
+ is locally path-connected at 
+\begin_inset Formula $x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Local path-connectedness is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{\text{Sorg}}$
+\end_inset
+
+ is not locally connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is locally connected)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $\u\in\t$
+\end_inset
+
+ and for every connected component 
+\begin_inset Formula $D$
+\end_inset
+
+ of 
+\begin_inset Formula $\u$
+\end_inset
+
+ we have 
+\begin_inset Formula $D\in\t$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is locally path-connected)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $\u\in\t$
+\end_inset
+
+ and for every path component 
+\begin_inset Formula $D$
+\end_inset
+
+ of 
+\begin_inset Formula $\u$
+\end_inset
+
+ we have 
+\begin_inset Formula $D\in\t$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a connected and locally path-connected topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is path-connected.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Countable neighborhood basis at a point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ such that there exist neighborhoods 
+\begin_inset Formula $\left\{ \u_{n}\right\} _{n=0}^{\infty}$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ such that for every neighborhood 
+\begin_inset Formula $\v$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ there exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ such that 
+\begin_inset Formula $\u_{n}\subseteq\v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (First-countable topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ there exists a countable neighborhood basis at 
+\begin_inset Formula $x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space induced by a metric space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is first-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{\text{Sorg}}$
+\end_inset
+
+ is first-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $X$
+\end_inset
+
+ equipped with the discrete topology is first-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ equipped with the cocountable topology is not first-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Sequence lemma)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a first-countable topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ be a subset, then 
+\begin_inset Formula $\overline{A}=\left\{ x\in X\mid\text{there exists }a\in A^{\bbn}\text{ converging to }x\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces where 
+\begin_inset Formula $X$
+\end_inset
+
+ is first-countable and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $\left\{ x_{n}\right\} \subseteq X$
+\end_inset
+
+ converging to 
+\begin_inset Formula $a$
+\end_inset
+
+ for 
+\begin_inset Formula $a\in X$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\left\{ f\left(x_{n}\right)\right\} $
+\end_inset
+
+ converges to 
+\begin_inset Formula $f\left(a\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Second-countable topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that there exists an at most countable basis generating 
+\begin_inset Formula $\t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a second-countable topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is first-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr^{n}$
+\end_inset
+
+ is second-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr^{\aleph_{0}}=\prod_{i=1}^{\infty}\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left(\bbr^{\aleph_{0}},\t_{\text{prod}}\right)$
+\end_inset
+
+ is second-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left(\bbr^{\aleph_{0}},\t_{\text{box}}\right)$
+\end_inset
+
+ is not first-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{\text{Sorg}}$
+\end_inset
+
+ is not second-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be equipped with the discrete topology, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is second-countable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\aleph_{0}\ge\left|X\right|$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $X$
+\end_inset
+
+ equipped with the trivial topology is second-countable.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Define 
+\begin_inset Formula $d_{u}:\bbr^{\aleph_{0}}\times\bbr^{\aleph_{0}}\to\bbr$
+\end_inset
+
+ by 
+\begin_inset Formula $d_{u}\left(\left(a_{k}\right)_{k=1}^{\infty},\left(b_{k}\right)_{k=1}^{\infty}\right)=\min\left\{ \sup_{k\in\bbn}\left|a_{k}-b_{k}\right|,1\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $d_{u}$
+\end_inset
+
+ is a metric.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Uniform topology)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left(\bbr^{\aleph_{0}},\t\left(d_{u}\right)\right)$
+\end_inset
+
+ is first-countable and is not second-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a first-countable topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ be a subspace, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is first-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a second-countable topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ be a subspace, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is second-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a first-countable topological space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous and open, then 
+\begin_inset Formula $f\left(X\right)$
+\end_inset
+
+ is first-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: First-countability is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a second-countable topological space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous and open, then 
+\begin_inset Formula $f\left(X\right)$
+\end_inset
+
+ is second-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Second-countability is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Separable topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that there exists a countable dense 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Lindelöf topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\left\{ \u_{\a}\right\} _{\a\in\Lambda}\subseteq\t$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\bigcup\u_{\a}=X$
+\end_inset
+
+ there exists 
+\begin_inset Formula $f:\bbn\to\Lambda$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bigcup_{i=0}^{\infty}\u_{f\left(i\right)}=X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{\text{Sorg}}$
+\end_inset
+
+ is separable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be equipped with the discrete topology, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is separable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\aleph_{0}\ge\left|X\right|$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be equipped with the trivial topology, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is separable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ equipped with the cocountable topology is not separable.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a second-countable topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is Lindelöf and separable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ equipped with the cofinite topology is not first-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+ be a basis of 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is Lindelöf)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $\left\{ \mathcal{B}_{\a}\right\} _{\a\in\Lambda}\subseteq\mathcal{B}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\bigcup\mathcal{B}_{\a}=X$
+\end_inset
+
+ there exists 
+\begin_inset Formula $f:\bbn\to\Lambda$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bigcup_{i=0}^{\infty}\mathcal{B}_{f\left(i\right)}=X$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{\text{Sorg}}$
+\end_inset
+
+ is Lindelöf.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a separable topological space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, then 
+\begin_inset Formula $f\left(X\right)$
+\end_inset
+
+ is separable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Separability is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a Lindelöf topological space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, then 
+\begin_inset Formula $f\left(X\right)$
+\end_inset
+
+ is Lindelöf.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Being Lindelöf is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a separable topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ be open, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is separable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a Lindelöf topological space and let 
+\begin_inset Formula $E\subseteq X$
+\end_inset
+
+ be closed, then 
+\begin_inset Formula $E$
+\end_inset
+
+ is Lindelöf.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be first-countable topological spaces where 
+\begin_inset Formula $\left|\Lambda\right|\le\aleph_{0}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\prod X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+ is first-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be second-countable topological spaces where 
+\begin_inset Formula $\left|\Lambda\right|\le\aleph_{0}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\prod X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+ is second-countable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be separable topological spaces where 
+\begin_inset Formula $\left|\Lambda\right|\le\aleph_{0}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\prod X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+ is separable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a metric space, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $X$
+\end_inset
+
+ is second-countable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $X$
+\end_inset
+
+ is separable.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $X$
+\end_inset
+
+ is Lindelöf.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (
+\begin_inset Formula $T_{0}$
+\end_inset
+
+ topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all distinct 
+\begin_inset Formula $x,y\in X$
+\end_inset
+
+ there exists a neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ such that 
+\begin_inset Formula $y\notin\u$
+\end_inset
+
+ or there exists a neighborhood 
+\begin_inset Formula $\v$
+\end_inset
+
+ of 
+\begin_inset Formula $y$
+\end_inset
+
+ such that 
+\begin_inset Formula $x\notin\v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (
+\begin_inset Formula $T_{1}$
+\end_inset
+
+ topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all distinct 
+\begin_inset Formula $x,y\in X$
+\end_inset
+
+ there exists a neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ such that 
+\begin_inset Formula $y\notin\u$
+\end_inset
+
+ and there exists a neighborhood 
+\begin_inset Formula $\v$
+\end_inset
+
+ of 
+\begin_inset Formula $y$
+\end_inset
+
+ such that 
+\begin_inset Formula $x\notin\v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (
+\begin_inset Formula $T_{2}$
+\end_inset
+
+/Hausdorff topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all distinct 
+\begin_inset Formula $x,y\in X$
+\end_inset
+
+ there exists a neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ and a neighborhood 
+\begin_inset Formula $\v$
+\end_inset
+
+ of 
+\begin_inset Formula $y$
+\end_inset
+
+ such that 
+\begin_inset Formula $\u\cap\v=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $T_{0},T_{1},T_{2}$
+\end_inset
+
+ are topological properties.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+ topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is a 
+\begin_inset Formula $T_{0}$
+\end_inset
+
+ topological space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a 
+\begin_inset Formula $T_{2}$
+\end_inset
+
+ topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is a 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+ topological space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,d\right)$
+\end_inset
+
+ be a metric space, then 
+\begin_inset Formula $\left(X,\t\left(d\right)\right)$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\t,\s$
+\end_inset
+
+ be topologies on 
+\begin_inset Formula $X$
+\end_inset
+
+ where 
+\begin_inset Formula $\s$
+\end_inset
+
+ is finer than 
+\begin_inset Formula $\t$
+\end_inset
+
+ and 
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ is a 
+\begin_inset Formula $T_{i}$
+\end_inset
+
+ space, then 
+\begin_inset Formula $\left(X,\s\right)$
+\end_inset
+
+ is a 
+\begin_inset Formula $T_{i}$
+\end_inset
+
+ space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{\text{Sorg}}$
+\end_inset
+
+ is Hausdorff.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbq$
+\end_inset
+
+ equipped with the cofinite topology is 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+ and is not 
+\begin_inset Formula $T_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ equipped with the cocountable topology is 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+ and is not 
+\begin_inset Formula $T_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a 
+\begin_inset Formula $T_{i}$
+\end_inset
+
+ topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ be a subspace, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is a 
+\begin_inset Formula $T_{i}$
+\end_inset
+
+ space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then (
+\begin_inset Formula $X_{\a}$
+\end_inset
+
+ is a 
+\begin_inset Formula $T_{i}$
+\end_inset
+
+ space for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+ is a 
+\begin_inset Formula $T_{i}$
+\end_inset
+
+ space).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Line with two origins)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\bbr\times\left\{ 0,1\right\} $
+\end_inset
+
+ with the topology induced from the standard 
+\begin_inset Formula $\bbr^{2}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\sim=\id\cup\left\{ \left(\left(\begin{smallmatrix}a\\
+0
+\end{smallmatrix}\right),\left(\begin{smallmatrix}a\\
+1
+\end{smallmatrix}\right)\right)\bmid a\ne0\right\} $
+\end_inset
+
+ be an equivalence relation on 
+\begin_inset Formula $\bbr\times\left\{ 0,1\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\nicefrac{\bbr\times\left\{ 0,1\right\} }{\sim}$
+\end_inset
+
+ with the quotient topology.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $\t$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{0}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all distinct 
+\begin_inset Formula $a,b\in X$
+\end_inset
+
+ we have 
+\begin_inset Formula $\overline{\left\{ a\right\} }\ne\overline{\left\{ b\right\} }$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $\t$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left\{ x\right\} $
+\end_inset
+
+ is a closed set for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $\t$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ we have 
+\begin_inset Formula $A=\bigcap_{\substack{A\subseteq\u\\
+\u\in\mathcal{T}
+}
+}\u$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a Hausdorff topological space and let 
+\begin_inset Formula $\left\{ x_{n}\right\} \subseteq X$
+\end_inset
+
+ be a convergent sequence, then there exists a unique 
+\begin_inset Formula $y\in X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left\{ x_{n}\right\} $
+\end_inset
+
+ converges to 
+\begin_inset Formula $y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Locally 
+\begin_inset Formula $T_{i}$
+\end_inset
+
+ topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ there exists a neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ such that 
+\begin_inset Formula $\u$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a locally 
+\begin_inset Formula $T_{0}$
+\end_inset
+
+ topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a locally 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+ topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: The line with two origins is locally 
+\begin_inset Formula $T_{2}$
+\end_inset
+
+ and is not 
+\begin_inset Formula $T_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (
+\begin_inset Formula $G_{\d}$
+\end_inset
+
+ set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $\left\{ \u_{n}\right\} _{n=1}^{\infty}\subseteq\t$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $A=\bigcap_{n=1}^{\infty}\u_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+ and first-countable topological space and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ x\right\} $
+\end_inset
+
+ is 
+\begin_inset Formula $G_{\d}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Retraction)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then a continuous 
+\begin_inset Formula $r:X\to A$
+\end_inset
+
+ such that 
+\begin_inset Formula $r\left(a\right)=a$
+\end_inset
+
+ for all 
+\begin_inset Formula $a\in A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Retract)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ such that there exists a retraction 
+\begin_inset Formula $r:X\to A$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ be a retract, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is closed.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+ topological space, let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+, then (
+\begin_inset Formula $x$
+\end_inset
+
+ is an accumulation point of 
+\begin_inset Formula $A$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|A\cap\u\right|\ge\aleph_{0}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is a Hausdorff space)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left\{ \left(a,a\right)\mid a\in X\right\} $
+\end_inset
+
+ is a closed set).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Regular topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ and for every closed 
+\begin_inset Formula $E\subseteq X$
+\end_inset
+
+ where 
+\begin_inset Formula $x\notin E$
+\end_inset
+
+ there exist 
+\begin_inset Formula $\u,\v\in\t$
+\end_inset
+
+ such that 
+\begin_inset Formula $x\in\u$
+\end_inset
+
+ and 
+\begin_inset Formula $E\subseteq\v$
+\end_inset
+
+ and 
+\begin_inset Formula $\u\cap\v=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Normal topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all closed 
+\begin_inset Formula $E,F\subseteq X$
+\end_inset
+
+ where 
+\begin_inset Formula $E\cap F=\emptyset$
+\end_inset
+
+ there exist 
+\begin_inset Formula $\u,\v\in\t$
+\end_inset
+
+ such that 
+\begin_inset Formula $E\subseteq\u$
+\end_inset
+
+ and 
+\begin_inset Formula $F\subseteq\v$
+\end_inset
+
+ and 
+\begin_inset Formula $\u\cap\v=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (
+\begin_inset Formula $T_{3}$
+\end_inset
+
+ topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ that is regular and 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (
+\begin_inset Formula $T_{4}$
+\end_inset
+
+ topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ that is normal and 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $T_{3},T_{4}$
+\end_inset
+
+ are topological properties.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a 
+\begin_inset Formula $T_{3}$
+\end_inset
+
+ topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is a 
+\begin_inset Formula $T_{2}$
+\end_inset
+
+ topological space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a 
+\begin_inset Formula $T_{4}$
+\end_inset
+
+ topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is a 
+\begin_inset Formula $T_{3}$
+\end_inset
+
+ topological space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{K}$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{2}$
+\end_inset
+
+ and is not regular.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Right ray topology)
+\series default
+\color inherit
+: Define 
+\begin_inset Formula $\t=\left\{ \left(a,\infty\right)\mid a\in\bbr\right\} \cup\left\{ \emptyset,\bbr\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\bbr,\t\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ equipped with the right ray topology is 
+\begin_inset Formula $T_{0}$
+\end_inset
+
+ and is not 
+\begin_inset Formula $T_{1}$
+\end_inset
+
+ and is not regular and is normal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{\text{Sorg}}$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{4}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\u,\v\subseteq X$
+\end_inset
+
+ such that 
+\begin_inset Formula $\v\subseteq\u$
+\end_inset
+
+ and 
+\begin_inset Formula $\overline{\v}\subseteq\u$
+\end_inset
+
+, then 
+\begin_inset Formula $\v\Subset\u$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is regular)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ and for every neighborhood 
+\begin_inset Formula $\u\subseteq X$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ there exists a neighborhood 
+\begin_inset Formula $\v$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ such that 
+\begin_inset Formula $\v\Subset\u$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is normal)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every closed 
+\begin_inset Formula $E\subseteq X$
+\end_inset
+
+ and for every open 
+\begin_inset Formula $\u\subseteq X$
+\end_inset
+
+ where 
+\begin_inset Formula $E\subseteq\u$
+\end_inset
+
+ there exists an open 
+\begin_inset Formula $\v\subseteq X$
+\end_inset
+
+ such that 
+\begin_inset Formula $E\subseteq\v\Subset\u$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem (Urysohn's lemma) [Urysohn 1925]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is normal)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all closed and disjoint 
+\begin_inset Formula $A,B\subseteq X$
+\end_inset
+
+ and for all 
+\begin_inset Formula $\left[a,b\right]\subseteq\bbr$
+\end_inset
+
+ there exists a continuous 
+\begin_inset Formula $f:X\to\left[a,b\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $f_{\upharpoonright_{A}}=a$
+\end_inset
+
+ and 
+\begin_inset Formula $f_{\upharpoonright_{B}}=b$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a regular topological space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then 
+\begin_inset Formula $A$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a normal topological space and let 
+\begin_inset Formula $E\subseteq X$
+\end_inset
+
+ be closed, then 
+\begin_inset Formula $E$
+\end_inset
+
+ is normal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then (
+\begin_inset Formula $X_{\a}$
+\end_inset
+
+ is regular for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+ is regular).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then (
+\begin_inset Formula $X_{\a}$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{3}$
+\end_inset
+
+ for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+ is 
+\begin_inset Formula $T_{3}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr_{\text{Sorg}}^{2}$
+\end_inset
+
+ is regular and is not normal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a metrizable topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is normal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,\prec\right)$
+\end_inset
+
+ be a well-order relation, then 
+\begin_inset Formula $X$
+\end_inset
+
+ equipped with the order topology is normal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Completely normal topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A$
+\end_inset
+
+ is normal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Separated sets)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $A,B\subseteq X$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\cap\overline{B}=\emptyset$
+\end_inset
+
+ and 
+\begin_inset Formula $\overline{A}\cap B=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is completely normal)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all separated 
+\begin_inset Formula $A,B\subseteq X$
+\end_inset
+
+ there exist disjoint 
+\begin_inset Formula $\u,\v\in\t$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\subseteq\u$
+\end_inset
+
+ and 
+\begin_inset Formula $B\subseteq\v$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\mathcal{B}_{\text{moore},1}=\left\{ B_{r}\left(p\right)\mid\left(p\in\bbr\times\bbr_{\ge0}\right)\land\left(p_{2}>r>0\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\mathcal{B}_{\text{moore},2}=\left\{ B_{p_{2}}\left(p\right)\cup\left\{ \left(p_{1},0\right)\right\} \mid\left(p\in\bbr\times\bbr_{>0}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Moore plane)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr\times\bbr_{\ge0}$
+\end_inset
+
+ equipped with the topology 
+\begin_inset Formula $\t\left(\mathcal{B}_{\text{moore},1}\cup\mathcal{B}_{\text{moore},2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: The Moore plane is connected, Hausdorff and regular and is not normal.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a regular and second-countable topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is normal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a regular and Lindelöf topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is normal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space where 
+\begin_inset Formula $\t_{X}$
+\end_inset
+
+ is induced by the metric 
+\begin_inset Formula $d$
+\end_inset
+
+, then there exists a metric 
+\begin_inset Formula $d^{\prime}$
+\end_inset
+
+ of 
+\begin_inset Formula $X$
+\end_inset
+
+ such that 
+\begin_inset Formula $d^{\prime}\le1$
+\end_inset
+
+ and 
+\begin_inset Formula $d^{\prime}$
+\end_inset
+
+ induces 
+\begin_inset Formula $\t_{X}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{n}\right\} _{n=0}^{\infty}$
+\end_inset
+
+ be topological spaces, then (
+\begin_inset Formula $X_{n}$
+\end_inset
+
+ is metrizable for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod X_{n},\t_{\text{prod}}\right)$
+\end_inset
+
+ is metrizable).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left(\bbr^{\aleph_{0}},\t_{\text{prod}}\right)$
+\end_inset
+
+ is metrizable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem (Urysohn's metrization theorem) [Urysohn 1925]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a 
+\begin_inset Formula $T_{0}$
+\end_inset
+
+, regular and second-countable topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is metrizable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Locally metrizable topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ there exists a neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ such that 
+\begin_inset Formula $\u$
+\end_inset
+
+ is metrizable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a 
+\begin_inset Formula $T_{0}$
+\end_inset
+
+, regular, Lindelöf and locally metrizable topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is metrizable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Compact topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\left\{ \u_{\a}\right\} _{\a\in\Lambda}\subseteq\t$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\bigcup\u_{\a}=X$
+\end_inset
+
+ there exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $f:\left[n\right]\to\Lambda$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bigcup_{i=1}^{n}\u_{f\left(i\right)}=X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+ be a basis of 
+\begin_inset Formula $\left(X,\mathcal{T}\right)$
+\end_inset
+
+, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is compact)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $\left\{ \mathcal{B}_{\a}\right\} _{\a\in\Lambda}\subseteq\mathcal{B}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\bigcup\mathcal{B}_{\a}=X$
+\end_inset
+
+ there exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $f:\left[n\right]\to\Lambda$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bigcup_{i=1}^{n}\mathcal{B}_{f\left(i\right)}=X$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $X$
+\end_inset
+
+ equipped with the trivial topology is compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be equipped with the discrete topology, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is compact)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $X$
+\end_inset
+
+ is finite).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a finite set and let 
+\begin_inset Formula $\t$
+\end_inset
+
+ be a topology on 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(X,\t\right)$
+\end_inset
+
+ is compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ equipped with the cofinite topology is compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr$
+\end_inset
+
+ equipped with the standard topology is not compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(a,b\right)$
+\end_inset
+
+ equipped with the standard topology is not compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[a,b\right]$
+\end_inset
+
+ equipped with the standard topology is compact.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+, then (
+\begin_inset Formula $Y$
+\end_inset
+
+ is compact)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $\left\{ \u_{\a}\right\} _{\a\in\Lambda}\subseteq\t_{X}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $Y\subseteq\bigcup\u_{\a}$
+\end_inset
+
+ there exists 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $f:\left[n\right]\to\Lambda$
+\end_inset
+
+ such that 
+\begin_inset Formula $Y\subseteq\bigcup_{i=1}^{n}\u_{f\left(i\right)}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a compact topological space and let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+ be closed, then 
+\begin_inset Formula $Y$
+\end_inset
+
+ is compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff, let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+ be compact and let 
+\begin_inset Formula $x\notin Y$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $\u,\v\in\t_{X}$
+\end_inset
+
+ such that 
+\begin_inset Formula $x\in\u$
+\end_inset
+
+ and 
+\begin_inset Formula $Y\subseteq\v$
+\end_inset
+
+ and 
+\begin_inset Formula $\u\cap\v=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff and let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+ be compact, then 
+\begin_inset Formula $Y$
+\end_inset
+
+ is closed.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff and compact, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff and compact, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is normal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be compact and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, then 
+\begin_inset Formula $f\left(X\right)$
+\end_inset
+
+ is compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Compactness is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be compact, let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be Hausdorff and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous and invertible, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is a homeomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be compact, let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be Hausdorff and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous and injective, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is an embedding.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Finite intersection property)
+\series default
+:
+\color inherit
+ Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then 
+\begin_inset Formula $\left\{ A_{\a}\right\} _{\a\in\Lambda}\subseteq\P\left(X\right)$
+\end_inset
+
+ satisfying that for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and for all 
+\begin_inset Formula $f:\left[n\right]\to\Lambda$
+\end_inset
+
+ we have 
+\begin_inset Formula $\bigcap_{i=1}^{n}A_{f\left(i\right)}\ne\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is compact)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every family of closed sets 
+\begin_inset Formula $\mathcal{A}\subseteq\P\left(X\right)$
+\end_inset
+
+ satisfying the finite intersection property we have 
+\begin_inset Formula $\bigcap\mathcal{A}\ne\emptyset$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff, compact and locally metrizable, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is metrizable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be compact and metrizable, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is separable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff and compact, then (
+\begin_inset Formula $X$
+\end_inset
+
+ is metrizable)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $X$
+\end_inset
+
+ is second-countable).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be compact and metrizable, let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be Hausdorff and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous and surjective, then 
+\begin_inset Formula $Y$
+\end_inset
+
+ is metrizable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim (Closed graph theorem)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be Hausdorff and compact and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\Gamma_{f}$
+\end_inset
+
+ is closed in 
+\begin_inset Formula $X\times Y$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be compact, let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $\mathcal{A}\subseteq\P\left(X\times Y\right)$
+\end_inset
+
+ be an open cover of 
+\begin_inset Formula $X\times Y$
+\end_inset
+
+ without a finite subcover, then there exists 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ such that for every neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\u\times Y$
+\end_inset
+
+ cannot be finitely covered by elements of 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma
+\series default
+: Let 
+\begin_inset Formula $X,Z$
+\end_inset
+
+ be topological spaces, let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be compact, let 
+\begin_inset Formula $\mathcal{A}\subseteq\P\left(X\times Y\times Z\right)$
+\end_inset
+
+ be an open cover of 
+\begin_inset Formula $X\times Y\times Z$
+\end_inset
+
+ without a finite subcover and let 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ such that for every neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\u\times Y\times Z$
+\end_inset
+
+ cannot be finitely covered by elements of 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $y\in Y$
+\end_inset
+
+ such that for every neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ and for every neighborhood 
+\begin_inset Formula $\v$
+\end_inset
+
+ of 
+\begin_inset Formula $y$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\u\times\v\times Z$
+\end_inset
+
+ cannot be finitely covered.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be topological spaces, then (
+\begin_inset Formula $X_{i}$
+\end_inset
+
+ is compact for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod_{i=1}^{n}X_{i},\t_{\text{prod}}\right)$
+\end_inset
+
+ is compact).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{\infty}$
+\end_inset
+
+ be topological spaces, then (
+\begin_inset Formula $X_{i}$
+\end_inset
+
+ is compact for all 
+\begin_inset Formula $i\in\bbn$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod_{i=1}^{\infty}X_{i},\t_{\text{prod}}\right)$
+\end_inset
+
+ is compact).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: (Axiom of choice)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $\left|\Lambda\right|>\aleph_{0}$
+\end_inset
+
+ and for all topological spaces 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ we have (
+\begin_inset Formula $X_{\a}$
+\end_inset
+
+ is compact for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+ is compact)).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary (Tychonoff's theorem) [Tychonoff 1930]
+\series default
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then (
+\begin_inset Formula $X_{\a}$
+\end_inset
+
+ is compact for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+ is compact).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\left\{ 0,1\right\} $
+\end_inset
+
+ be equipped with the discrete topology, then 
+\begin_inset Formula $\left\{ 0,1\right\} $
+\end_inset
+
+ is compact and 
+\begin_inset Formula $\left(\prod_{n=1}^{\infty}\left\{ 0,1\right\} ,\t_{\text{box}}\right)$
+\end_inset
+
+ is not compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be compact, let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be a topological space equipped with the order topology 
+\begin_inset Formula $\prec$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, then there exist 
+\begin_inset Formula $a,b\in X$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(a\right)\preceq f\left(x\right)\preceq f\left(b\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Lebesgue number)
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a compact metric space and let 
+\begin_inset Formula $\mathcal{A}\subseteq\P\left(X\right)$
+\end_inset
+
+ be an open cover of 
+\begin_inset Formula $X$
+\end_inset
+
+, then 
+\begin_inset Formula $\d>0$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+ if 
+\begin_inset Formula $\text{diam}\left(A\right)<\d$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $\u\in\mathcal{A}$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\subseteq\u$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a compact metric space and let 
+\begin_inset Formula $\mathcal{A}\subseteq\P\left(X\right)$
+\end_inset
+
+ be an open cover of 
+\begin_inset Formula $X$
+\end_inset
+
+, then there exists a Lebesgue number.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary (Heine-Cantor theorem) [Heine 1872, Cantor 187?]
+\series default
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a compact metric space, let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be a metric space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is uniformly continuous.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Locally compact topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ there exists a compact 
+\begin_inset Formula $D\subseteq X$
+\end_inset
+
+ and there exists an open 
+\begin_inset Formula $\u\subseteq D$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $x\in\u$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a compact topological space, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is a locally compact topological space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff, the following are equivalent
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $X$
+\end_inset
+
+ is locally compact.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ there exists a neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ where 
+\begin_inset Formula $\overline{\u}$
+\end_inset
+
+ is compact.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+ and for every neighborhood 
+\begin_inset Formula $\u$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ there exists a neighborhood 
+\begin_inset Formula $\v$
+\end_inset
+
+ of 
+\begin_inset Formula $x$
+\end_inset
+
+ such that 
+\begin_inset Formula $\overline{\v}$
+\end_inset
+
+ is compact and 
+\begin_inset Formula $\v\Subset\u$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff and locally compact, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbr^{n}$
+\end_inset
+
+ equipped with the standard topology is locally compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left(\bbr^{\aleph_{0}},\t_{\text{prod}}\right)$
+\end_inset
+
+ is not locally compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbq$
+\end_inset
+
+ equipped with the standard topology is not locally compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be locally compact, let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be continuous and open, then 
+\begin_inset Formula $f\left(X\right)$
+\end_inset
+
+ is locally compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Local compactness is a topological property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be locally compact and let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+ be closed, then 
+\begin_inset Formula $Y$
+\end_inset
+
+ is locally compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff and locally compact and let 
+\begin_inset Formula $Y\subseteq X$
+\end_inset
+
+ be open, then 
+\begin_inset Formula $Y$
+\end_inset
+
+ is locally compact.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{i}\right\} _{i=1}^{n}$
+\end_inset
+
+ be topological spaces, then (
+\begin_inset Formula $X_{i}$
+\end_inset
+
+ is locally compact for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod_{i=1}^{n}X_{i},\t_{\text{prod}}\right)$
+\end_inset
+
+ is locally compact).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Proper map)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces, then 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ such that for every compact 
+\begin_inset Formula $C\subseteq Y$
+\end_inset
+
+ we have that 
+\begin_inset Formula $f^{-1}\left(C\right)$
+\end_inset
+
+ is compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be Hausdorff and locally compact and let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ be injective, surjective, continuous and proper, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is a homeomorphism.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Compactification)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then a compact and Hausdorff topological space 
+\begin_inset Formula $Y$
+\end_inset
+
+ such that there exists an embedding 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\overline{f\left(X\right)}=Y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: A compactification is sometimes the topological space and sometimes the embedding.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $Y$
+\end_inset
+
+ be a compactification, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is dense in 
+\begin_inset Formula $Y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (One-point/Alexandroff compactification)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then a compactification 
+\begin_inset Formula $Y$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|Y\backslash X\right|=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff and locally compact which is not compact, then 
+\begin_inset Formula $X$
+\end_inset
+
+ has a one-point compactification.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Hausdorff and locally compact which is not compact and let 
+\begin_inset Formula $Y,Z$
+\end_inset
+
+ be one-point compactifications, then 
+\begin_inset Formula $Z,Y$
+\end_inset
+
+ are homeomorphic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Stone-Čech compactification)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, then a compactification 
+\begin_inset Formula $i:X\to Y$
+\end_inset
+
+ such that for every Hausdorff topological space 
+\begin_inset Formula $Z$
+\end_inset
+
+ and for every continuous 
+\begin_inset Formula $f:X\to Z$
+\end_inset
+
+ there exists a continuous 
+\begin_inset Formula $g:Y\to Z$
+\end_inset
+
+ such that 
+\begin_inset Formula $g\circ i=f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $Y,Z$
+\end_inset
+
+ be Stone-Čech compactifications, then 
+\begin_inset Formula $Z,Y$
+\end_inset
+
+ are homeomorphic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Sequentially compact topological space)
+\series default
+\color inherit
+: A topological space 
+\begin_inset Formula $X$
+\end_inset
+
+ such that for every sequence 
+\begin_inset Formula $a_{n}$
+\end_inset
+
+ there exists a convergent subsequence 
+\begin_inset Formula $a_{k_{n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, let 
+\begin_inset Formula $a:\bbn\to\prod_{\a\in\Lambda}X_{\a}$
+\end_inset
+
+ be a sequence and let 
+\begin_inset Formula $b\in\prod_{\a\in\Lambda}X_{\a}$
+\end_inset
+
+, then (
+\begin_inset Formula $a$
+\end_inset
+
+ converges to 
+\begin_inset Formula $b$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\pi_{\a}\left(a_{n}\right)\right)_{n=0}^{\infty}$
+\end_inset
+
+ converges to 
+\begin_inset Formula $\pi_{\a}\left(a\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left\{ x\in\left[0,1\right]\to\left\{ 0,1\right\} \mid\left|\left\{ x_{\a}=1\right\} \right|\le\aleph_{0}\right\} $
+\end_inset
+
+ is sequentially compact and is not compact.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left[0,1\right]\to\left[0,1\right]$
+\end_inset
+
+ equipped with the product topology is compact and is not sequentially compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left[0,1\right]^{2}$
+\end_inset
+
+ equipped with the lexicographic order topology is compact and is sequentially compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be compact and first-countable, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is sequentially compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be Lindelöf and sequentially compact, then 
+\begin_inset Formula $X$
+\end_inset
+
+ is compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Long line)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\omega_{1}$
+\end_inset
+
+ be the minimal uncountable ordinal, then 
+\begin_inset Formula $\omega_{1}\times\left[0,1\right)$
+\end_inset
+
+ equipped with the order topology of the lexicographic order.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: The long line is sequentially compact and is not compact and is not metrizable.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ X_{\a}\right\} _{\a\in\Lambda}$
+\end_inset
+
+ be topological spaces, then (
+\begin_inset Formula $X_{\a}$
+\end_inset
+
+ is locally compact for all 
+\begin_inset Formula $\a\in\Lambda$
+\end_inset
+
+ and there exists a finite 
+\begin_inset Formula $\Delta\subseteq\Lambda$
+\end_inset
+
+ such that 
+\begin_inset Formula $X_{\b}$
+\end_inset
+
+ is compact for all 
+\begin_inset Formula $\b\in\Lambda\backslash\Delta$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(\prod_{\a\in\Lambda}X_{\a},\t_{\text{prod}}\right)$
+\end_inset
+
+ is locally compact).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,d\right)$
+\end_inset
+
+ be a complete metric space and let 
+\begin_inset Formula $A\subseteq X$
+\end_inset
+
+, then (
+\begin_inset Formula $A$
+\end_inset
+
+ is closed)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\left(A,d\right)$
+\end_inset
+
+ is a complete metric space).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,d\right)$
+\end_inset
+
+ be a complete metric space, then 
+\begin_inset Formula $\left(X,\min\left\{ d,1\right\} \right)$
+\end_inset
+
+ is a complete metric space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Uniform metric)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,d\right)$
+\end_inset
+
+ be a metric space and let 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\rho\left(d\right):X^{\Lambda}\times X^{\Lambda}\to\bbr$
+\end_inset
+
+ defined by
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\rho\left(d\right)\left(x,y\right)=\sup_{\a\in\Lambda}\left\{ \min\left\{ d\left(x_{\a},y_{\a}\right),1\right\} \right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,d\right)$
+\end_inset
+
+ be a metric space and let 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\rho\left(d\right)$
+\end_inset
+
+ is a metric on 
+\begin_inset Formula $X^{\Lambda}$
+\end_inset
+
+ and 
+\begin_inset Formula $\rho\left(d\right)\le1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(X,d\right)$
+\end_inset
+
+ be a complete metric space and let 
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\left(X^{\Lambda},\rho\left(d\right)\right)$
+\end_inset
+
+ is a complete metric space.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma (Uniform limit theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space, let 
+\begin_inset Formula $\left(Y,d\right)$
+\end_inset
+
+ be a metric space, let 
+\begin_inset Formula $f:X\to Y$
+\end_inset
+
+ and let 
+\begin_inset Formula $\left\{ f_{n}\right\} _{n=0}^{\infty}\subseteq X\to Y$
+\end_inset
+
+ be continuous such that 
+\begin_inset Formula $f_{n}\limu f$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $\left(Y,d\right)$
+\end_inset
+
+ be a metric space, then 
+\begin_inset Formula $C\left(X,Y\right)$
+\end_inset
+
+ is closed in the metric space 
+\begin_inset Formula $\left(Y^{X},\rho\left(d\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $\left(Y,d\right)$
+\end_inset
+
+ be a complete metric space, then 
+\begin_inset Formula $C\left(X,Y\right)$
+\end_inset
+
+ is a complete metric space.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Homotopic maps)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces, then continuous 
+\begin_inset Formula $f,g:X\to Y$
+\end_inset
+
+ such that there exists a continuous 
+\begin_inset Formula $F:X\times\left[0,1\right]\to Y$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $F\left(x,0\right)=f\left(x\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $F\left(x,1\right)=g\left(x\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $x\in X$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces and let 
+\begin_inset Formula $f,g:X\to Y$
+\end_inset
+
+ be homotopic, then 
+\begin_inset Formula $f\sim_{\text{homotopy}}g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ be topological spaces, then 
+\begin_inset Formula $\sim_{\text{homotopy}}$
+\end_inset
+
+ is an equivalence relation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Fundamental group of a topological space)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $a\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $\pi_{1}\left(X,a\right)=\nicefrac{\left\{ f\in C\left(\left[0,1\right],X\right)\mid f\left(0\right)=f\left(1\right)=a\right\} }{\sim_{\text{homotopy}}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $a\in X$
+\end_inset
+
+, then 
+\begin_inset Formula $\pi_{1}\left(X,a\right)$
+\end_inset
+
+ is a group with respect to path concatenation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary (Jordan curve theorem) [Jordan 1887]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ be a simple closed path on 
+\begin_inset Formula $\bbs^{2}$
+\end_inset
+
+, then the number of connected components of 
+\begin_inset Formula $\bbs^{2}\backslash\gamma$
+\end_inset
+
+ is
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+ 
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\numeric on
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+2
+\numeric off
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $K_{3,3}$
+\end_inset
+
+ is not planar.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem [Kuratowski 1930]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $G$
+\end_inset
+
+ be a graph, then (
+\begin_inset Formula $G$
+\end_inset
+
+ is not planar)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a subgraph of 
+\begin_inset Formula $G$
+\end_inset
+
+ that is a subdivision of 
+\begin_inset Formula $K_{3,3}$
+\end_inset
+
+ or a subdivision of 
+\begin_inset Formula $K_{5}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Free group)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then 
+\begin_inset Formula $G\left(\Sigma\right)=\left\{ \left(w_{1}^{\sigma\left(1\right)},\ldots,w_{n}^{\sigma\left(n\right)}\right)\bmid\left(w_{1},\ldots,w_{n}\in\Sigma\right)\land\left(\sigma:\left[n\right]\to\left\{ \pm1\right\} \right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then 
+\begin_inset Formula $G\left(\Sigma\right)$
+\end_inset
+
+ is a group with respect to word concatenation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet where 
+\begin_inset Formula $\left|\Sigma\right|=4$
+\end_inset
+
+, let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a torus with
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+ 
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\numeric on
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+4
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\numeric off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+ 
+\family default
+\series default
+\shape default
+\size default
+\emph default
+\nospellcheck default
+\bar default
+\strikeout default
+\xout default
+\uuline default
+\uwave default
+\noun default
+\color inherit
+holes cut by a plane on the side and let 
+\begin_inset Formula $a\in T$
+\end_inset
+
+ be on the cut, then 
+\begin_inset Formula $G\left(\Sigma\right)\cong\pi_{1}\left(T,a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a torus with 
+\begin_inset Formula $\left|\Sigma\right|$
+\end_inset
+
+ holes cut in a certain way and let 
+\begin_inset Formula $a\in T$
+\end_inset
+
+ be on a certain cut, then 
+\begin_inset Formula $G\left(\Sigma\right)\cong\pi_{1}\left(T,a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a topological space and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\pi_{n}\left(X\right)=\nicefrac{\left\{ f\in C\left(\bbs^{n},X\right)\right\} }{\sim_{\text{homotopy}}}$
+\end_inset
+
+.
+\end_layout
+
+\end_body
+\end_document

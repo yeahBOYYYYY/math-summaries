@@ -1,0 +1,7048 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{centernot}
+\usepackage{enumitem}
+\usepackage{chngcntr}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usepackage{wrapfig}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usepackage{xcolor}
+% \usepackage[cm]{fullpage}
+\usepackage{polynom}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+
+% it's here?
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+
+% tikz
+\usetikzlibrary{math}
+\usetikzlibrary{shadows,trees}
+\tikzset{edge from parent fork down, level distance=2cm, every node/.style= {rectangle,rounded corners, minimum height=8mm, very thick, align=center}}
+
+% enumarte
+\counterwithin*{section}{part}
+\setlist{nosep, noitemsep}
+\setlist[enumerate,1]{label = \arabic*., ref = \arabic*}
+\setlist[enumerate,2]{label = \alph*), ref = \theenumi.\emph{\alph*}}
+\setlist[enumerate,3]{label = .\roman*, ref = \theenumii.\roman*}
+\setlist[itemize,1]{label={\textbullet}}
+
+% colors
+\definecolor{blue}{RGB}{14,107,217}
+\definecolor{green}{RGB}{0,158,40}
+\definecolor{red}{RGB}{235,16,16}
+\definecolor{brown}{RGB}{164,66,0}
+\definecolor{orange}{RGB}{231,135,26}
+\definecolor{purple}{RGB}{94,53,177}
+\definecolor{keywordcolor}{RGB}{255,117,0}
+\definecolor{commentcolor}{RGB}{128,128,128}
+\definecolor{stringcolor}{RGB}{0,168,0}
+\definecolor{remarkcolor}{RGB}{150,145,91} % 255,225,88
+
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{gray}{#1}}
+\SetCommentSty{mycommfont}
+
+% hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+\newcommand\colorAutoref[1]{{\hypersetup{linkcolor=blue}\autoref{#1}}}  %% allows for calls to \autoref{} that have a different color from other links.
+
+% math font and implies arrow
+% \setmathfont{NewCMMath-Regular.otf}
+\let\RonMikhelmanLol\implies
+\renewcommand{\implies}{\negthickspace\RonMikhelmanLol\negthickspace}
+\let\RonMikhelmanLoll\iff
+\renewcommand{\iff}{\negthickspace\RonMikhelmanLoll\negthickspace}
+\let\RonMikhelmanLolll\impliedby
+\renewcommand{\impliedby}{\negthickspace\RonMikhelmanLolll\negthickspace}
+
+%for defnos
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{1pt}
+\def\columnseprulecolor{\color{black}}
+\AtBeginDocument{\newfontfamily\hebrewfont{David CLM}}
+\end_preamble
+\options no-math
+\use_default_options true
+\begin_modules
+algorithm2e
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 66
+PackageOptions algorithm2e vlined
+\end_local_layout
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "Times New Roman"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Automata Logic and Games lbl"
+\pdf_author "Ron Mikhelman"
+\pdf_subject "Math Summeries"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 2
+\use_package mathdots 2
+\use_package mathtools 2
+\use_package mhchem 2
+\use_package stackrel 2
+\use_package stmaryrd 2
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\branch LogicRep
+\selected 1
+\filename_suffix 0
+\color background background
+\end_branch
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle empty
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand include
+filename "../../macros.lyx"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Labeled transition system, 
+\begin_inset Formula $\text{LTS}$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\Delta\subseteq V\times\Sigma\times V$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\Graph}{\text{Graph}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\LGraph}{\text{LabelledGraph}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Labeled graphs)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a set, then 
+\begin_inset Formula $\LGraph\left(V\right)=\left\{ \left(G,f\right)\mid\left(G\in\Graph\left(V\right)\right)\land\left(f:E\left(G\right)\to\Sigma\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a set and define 
+\begin_inset Formula $\Psi:\LGraph\left(V\right)\to\text{LTS}$
+\end_inset
+
+ by 
+\begin_inset Formula $\Psi\left(G,f\right)=\left\{ \left(v,f\left(v,u\right),u\right)\mid\left(v,u\right)\in E\left(G\right)\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\Psi$
+\end_inset
+
+ is invertible.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $V$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system and let 
+\begin_inset Formula $\left(v,\sigma,u\right)\in\Delta$
+\end_inset
+
+, then 
+\begin_inset Formula $v\xrightarrow{\sigma}u$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (States of a labeled transition system)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system, then 
+\begin_inset Formula $Q_{\Delta}=\left\{ u\in V\mid\exists\d\in\Delta.\left(\d_{1}=u\right)\lor\left(\d_{3}=u\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Remark
+\series default
+\color inherit
+: From here on we assume that the set on which a labeled transition system is defined is its set of states.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Deterministic labeled transition system)
+\series default
+\color inherit
+: A labeled transition system 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|\left\{ u\in Q\mid v\xrightarrow{\sigma}u\right\} \right|\le1$
+\end_inset
+
+ for all 
+\begin_inset Formula $v\in Q$
+\end_inset
+
+ and for all 
+\begin_inset Formula $\sigma\in\Sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Complete labeled transition system)
+\series default
+\color inherit
+: A labeled transition system 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|\left\{ u\in Q\mid v\xrightarrow{\sigma}u\right\} \right|\ge1$
+\end_inset
+
+ for all 
+\begin_inset Formula $v\in Q$
+\end_inset
+
+ and for all 
+\begin_inset Formula $\sigma\in\Sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Run/path)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system, then 
+\begin_inset Formula $\rho\in Q\times\left(\Sigma\times Q\right)^{n}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left(\rho_{i},\rho_{i+1},\rho_{i+2}\right)\in\Delta$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[2n\right]\cap\bbn_{\text{odd}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Projection of a run onto the set of states)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system and let 
+\begin_inset Formula $\rho\in Q\times\left(\Sigma\times Q\right)^{n}$
+\end_inset
+
+ be a run, then 
+\begin_inset Formula $\pi_{Q}\left(\rho\right)\in Q^{n+1}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\pi_{Q}\left(\rho\right)_{i}=\rho_{2i-1}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[n+1\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Projection of a run onto the alphabet)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system and let 
+\begin_inset Formula $\rho\in Q\times\left(\Sigma\times Q\right)^{n}$
+\end_inset
+
+ be a run, then 
+\begin_inset Formula $\pi_{\Sigma}\left(\rho\right)\in\Sigma^{n}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\pi_{\Sigma}\left(\rho\right)_{i}=\rho_{2i}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Run on a string)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system and let 
+\begin_inset Formula $w\in\Sigma^{*}$
+\end_inset
+
+, then a run 
+\begin_inset Formula $\rho$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\pi_{\Sigma}\left(\rho\right)=w$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Finite automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system where 
+\begin_inset Formula $\left|\Delta\right|<\aleph_{0}$
+\end_inset
+
+ and let 
+\begin_inset Formula $S,F\subseteq Q$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(Q,\Sigma,\Delta,S,F\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\len}{\text{len}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Run accepted by a finite automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a finite automaton, then a run 
+\begin_inset Formula $\rho$
+\end_inset
+
+ of 
+\begin_inset Formula $\Delta_{\mathcal{A}}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\rho_{1}\in S_{\mathcal{A}}$
+\end_inset
+
+ and 
+\begin_inset Formula $\rho_{\len\left(\rho\right)}\in F_{\mathcal{A}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (String accepted by a finite automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a finite automaton, then 
+\begin_inset Formula $w\in\Sigma_{\mathcal{A}}^{*}$
+\end_inset
+
+ such that there exists a run 
+\begin_inset Formula $\rho$
+\end_inset
+
+ on 
+\begin_inset Formula $w$
+\end_inset
+
+ where 
+\begin_inset Formula $\rho$
+\end_inset
+
+ is accepted.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\lan}{\text{Lan}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Language of a finite automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a finite automaton, then 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=\left\{ w\in\Sigma_{\mathcal{A}}^{*}\bmid w\text{ is accepted by }\mathcal{A}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Equivalent finite automata)
+\series default
+\color inherit
+: Finite automata 
+\begin_inset Formula $\mathcal{A},\mathcal{B}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=\lan\left(\mathcal{B}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Deterministic finite automaton, 
+\begin_inset Formula $\text{DFA}$
+\end_inset
+
+)
+\series default
+\color inherit
+: A finite automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|S_{\mathcal{A}}\right|=1$
+\end_inset
+
+ and 
+\begin_inset Formula $\Delta_{\mathcal{A}}$
+\end_inset
+
+ is deterministic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Nondeterministic finite automaton, 
+\begin_inset Formula $\text{NFA}$
+\end_inset
+
+)
+\series default
+\color inherit
+: A finite automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ where 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ is not deterministic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Equivalent models)
+\series default
+\color inherit
+: Models of computation 
+\begin_inset Formula $M,N$
+\end_inset
+
+ such that for every language 
+\begin_inset Formula $L$
+\end_inset
+
+ we have (there exists 
+\begin_inset Formula $\mathcal{M}$
+\end_inset
+
+ of type 
+\begin_inset Formula $M$
+\end_inset
+
+ such that 
+\begin_inset Formula $\lan\left(\mathcal{M}\right)=L$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists 
+\begin_inset Formula $\mathcal{N}$
+\end_inset
+
+ of type 
+\begin_inset Formula $N$
+\end_inset
+
+ such that 
+\begin_inset Formula $\lan\left(\mathcal{N}\right)=L$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: NFA and DFA are equivalent models.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then there exists a language 
+\begin_inset Formula $L$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+There exists an NFA 
+\begin_inset Formula $\mathcal{N}$
+\end_inset
+
+ with 
+\begin_inset Formula $\O\left(n\right)$
+\end_inset
+
+ states such that 
+\begin_inset Formula $\lan\left(\mathcal{N}\right)=L$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every DFA 
+\begin_inset Formula $\mathcal{D}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lan\left(\mathcal{D}\right)=L$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\mathcal{D}$
+\end_inset
+
+ has 
+\begin_inset Formula $\Omega\left(2^{n}\right)$
+\end_inset
+
+ states.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Definition (Regular language)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then 
+\begin_inset Formula $L\subseteq\Sigma^{*}$
+\end_inset
+
+ such that there exists a finite automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=L$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+:
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+\backslash
+begin{minipage}[t]{
+\backslash
+linewidth-
+\backslash
+widthof{Theorem:}}
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Argument listpreamble:1
+status collapsed
+
+\begin_layout Plain Layout
+
+[leftmargin=1.5em]
+\end_layout
+
+\end_inset
+
+Let 
+\begin_inset Formula $L_{1},L_{2}$
+\end_inset
+
+ be regular languages, then 
+\begin_inset Formula $L_{1}\cup L_{2}$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $L_{1},L_{2}$
+\end_inset
+
+ be regular languages, then 
+\begin_inset Formula $L_{1}\cap L_{2}$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\Sigma_{1},\Sigma_{2}$
+\end_inset
+
+ be alphabets, let 
+\begin_inset Formula $f:\Sigma_{1}\to\Sigma_{2}$
+\end_inset
+
+ and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a regular language over 
+\begin_inset Formula $\Sigma_{1}$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(L\right)$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\Sigma_{1},\Sigma_{2}$
+\end_inset
+
+ be alphabets and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a regular language over 
+\begin_inset Formula $\Sigma_{1}\times\Sigma_{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\pi_{1}\left(L\right),\pi_{2}\left(L\right)$
+\end_inset
+
+ are regular.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a regular language, then 
+\begin_inset Formula $\text{co}L$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{minipage}
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+:
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+\backslash
+begin{minipage}[t]{
+\backslash
+linewidth-
+\backslash
+widthof{Theorem:}}
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Argument listpreamble:1
+status collapsed
+
+\begin_layout Plain Layout
+
+[leftmargin=1.5em]
+\end_layout
+
+\end_inset
+
+There exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for all finite automata 
+\begin_inset Formula $\mathcal{A},\mathcal{B}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\mathcal{A},\mathcal{B}\right)$
+\end_inset
+
+ is a finite automaton and
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\lan\left(A\left(\mathcal{A},\mathcal{B}\right)\right)=\lan\left(\mathcal{A}\right)\cup\lan\left(\mathcal{B}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $A\left(\mathcal{A},\mathcal{B}\right)$
+\end_inset
+
+ has 
+\begin_inset Formula $\left|Q_{\mathcal{A}}\right|+\left|Q_{\mathcal{B}}\right|$
+\end_inset
+
+ states.
+\end_layout
+
+\begin_layout Itemize
+There exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for all finite automata 
+\begin_inset Formula $\mathcal{A},\mathcal{B}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\mathcal{A},\mathcal{B}\right)$
+\end_inset
+
+ is a finite automaton and
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\lan\left(A\left(\mathcal{A},\mathcal{B}\right)\right)=\lan\left(\mathcal{A}\right)\cap\lan\left(\mathcal{B}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $A\left(\mathcal{A},\mathcal{B}\right)$
+\end_inset
+
+ has 
+\begin_inset Formula $\left|Q_{\mathcal{A}}\right|\cdot\left|Q_{\mathcal{B}}\right|$
+\end_inset
+
+ states.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\Sigma_{1},\Sigma_{2}$
+\end_inset
+
+ be alphabets and let 
+\begin_inset Formula $f:\Sigma_{1}\to\Sigma_{2}$
+\end_inset
+
+, then there exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for every finite automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ over 
+\begin_inset Formula $\Sigma_{1}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\mathcal{A}\right)$
+\end_inset
+
+ is a finite automaton over 
+\begin_inset Formula $\Sigma_{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $\lan\left(A\left(\mathcal{A}\right)\right)=\lan\left(f\left(\mathcal{A}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for every finite automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\mathcal{A}\right)$
+\end_inset
+
+ is a finite automaton and 
+\begin_inset Formula $\lan\left(A\left(\mathcal{A}\right)\right)=\lan\left(\text{co}\mathcal{A}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{minipage}
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: There exists a language 
+\begin_inset Formula $L$
+\end_inset
+
+ such that for every finite automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ where 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=\text{co}L$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ has 
+\begin_inset Formula $2^{\min\left\{ \left|Q_{\mathcal{B}}\right|\mid\lan\left(\mathcal{B}\right)=L\right\} }$
+\end_inset
+
+ states.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L_{1},L_{2}$
+\end_inset
+
+ be regular languages, then 
+\begin_inset Formula $L_{1}\cup L_{2}$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Plain Layout
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: There exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for all finite automata 
+\begin_inset Formula $\mathcal{A},\mathcal{B}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\mathcal{A},\mathcal{B}\right)$
+\end_inset
+
+ is a finite automaton and
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\lan\left(A\left(\mathcal{A},\mathcal{B}\right)\right)=\lan\left(\mathcal{A}\right)\cup\lan\left(\mathcal{B}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $A\left(\mathcal{A},\mathcal{B}\right)$
+\end_inset
+
+ has 
+\begin_inset Formula $\left|Q_{\mathcal{A}}\right|+\left|Q_{\mathcal{B}}\right|$
+\end_inset
+
+ states.
+\end_layout
+
+\begin_layout Plain Layout
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L_{1},L_{2}$
+\end_inset
+
+ be regular languages, then 
+\begin_inset Formula $L_{1}\cap L_{2}$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Plain Layout
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: There exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for all finite automata 
+\begin_inset Formula $\mathcal{A},\mathcal{B}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\mathcal{A},\mathcal{B}\right)$
+\end_inset
+
+ is a finite automaton and
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\lan\left(A\left(\mathcal{A},\mathcal{B}\right)\right)=\lan\left(\mathcal{A}\right)\cap\lan\left(\mathcal{B}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $A\left(\mathcal{A},\mathcal{B}\right)$
+\end_inset
+
+ has 
+\begin_inset Formula $\left|Q_{\mathcal{A}}\right|\cdot\left|Q_{\mathcal{B}}\right|$
+\end_inset
+
+ states.
+\end_layout
+
+\begin_layout Plain Layout
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma_{1},\Sigma_{2}$
+\end_inset
+
+ be alphabets, let 
+\begin_inset Formula $f:\Sigma_{1}\to\Sigma_{2}$
+\end_inset
+
+ and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a regular language over 
+\begin_inset Formula $\Sigma_{1}$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(L\right)$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Plain Layout
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma_{1},\Sigma_{2}$
+\end_inset
+
+ be alphabets and let 
+\begin_inset Formula $f:\Sigma_{1}\to\Sigma_{2}$
+\end_inset
+
+, then there exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for every finite automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ over 
+\begin_inset Formula $\Sigma_{1}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\mathcal{A}\right)$
+\end_inset
+
+ is a finite automaton over 
+\begin_inset Formula $\Sigma_{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $\lan\left(A\left(\mathcal{A}\right)\right)=\lan\left(f\left(\mathcal{A}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Plain Layout
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma_{1},\Sigma_{2}$
+\end_inset
+
+ be alphabets and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a regular language over 
+\begin_inset Formula $\Sigma_{1}\times\Sigma_{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\pi_{1}\left(L\right),\pi_{2}\left(L\right)$
+\end_inset
+
+ are regular.
+\end_layout
+
+\begin_layout Plain Layout
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a regular language, then 
+\begin_inset Formula $\text{co}L$
+\end_inset
+
+ is regular.
+\end_layout
+
+\begin_layout Plain Layout
+\series bold
+\color black
+Theorem
+\series default
+\color inherit
+: There exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for every finite automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\mathcal{A}\right)$
+\end_inset
+
+ is a finite automaton and 
+\begin_inset Formula $\lan\left(A\left(\mathcal{A}\right)\right)=\lan\left(\text{co}\mathcal{A}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Plain Layout
+\series bold
+\color black
+Claim
+\series default
+\color inherit
+: There exists a language 
+\begin_inset Formula $L$
+\end_inset
+
+ such that for every finite automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ where 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=\text{co}L$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ has 
+\begin_inset Formula $2^{\min\left\{ \left|Q_{\mathcal{B}}\right|\mid\lan\left(\mathcal{B}\right)=L\right\} }$
+\end_inset
+
+ states.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-run)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system, then 
+\begin_inset Formula $\rho\in\left(Q\times\Sigma\right)^{\omega}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left(\rho_{i},\rho_{i+1},\rho_{i+2}\right)\in\Delta$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\bbn_{\text{odd}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Projection of an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run onto the set of states)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system and let 
+\begin_inset Formula $\rho$
+\end_inset
+
+ be an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run, then 
+\begin_inset Formula $\pi_{Q}\left(\rho\right)\in Q^{\omega}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\pi_{Q}\left(\rho\right)_{i}=\rho_{2i-1}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\bbn_{+}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Projection of an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run onto the alphabet)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system and let 
+\begin_inset Formula $\rho$
+\end_inset
+
+ be an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run, then 
+\begin_inset Formula $\pi_{\Sigma}\left(\rho\right)\in\Sigma^{\omega}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\pi_{\Sigma}\left(\rho\right)_{i}=\rho_{2i}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\bbn_{+}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-run on a string)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system and let 
+\begin_inset Formula $s\in\Sigma^{\omega}$
+\end_inset
+
+, then an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run 
+\begin_inset Formula $\rho$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\pi_{\Sigma}\left(\rho\right)=s$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\buchi}{\text{\textsf{Büchi}}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system where 
+\begin_inset Formula $\left|\Delta\right|<\aleph_{0}$
+\end_inset
+
+ and let 
+\begin_inset Formula $S,F\subseteq Q$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(Q,\Sigma,\Delta,S,F\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-run accepted by a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton, then an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run 
+\begin_inset Formula $\rho$
+\end_inset
+
+ of 
+\begin_inset Formula $\Delta_{\mathcal{A}}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\rho_{1}\in S_{\mathcal{A}}$
+\end_inset
+
+ and
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left|\left\{ i\in\bbn_{+}\mid\rho_{i}\in F_{\mathcal{A}}\right\} \right|=\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (String accepted by a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton, then 
+\begin_inset Formula $w\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+ such that there exists an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run 
+\begin_inset Formula $\rho$
+\end_inset
+
+ on 
+\begin_inset Formula $w$
+\end_inset
+
+ where 
+\begin_inset Formula $\rho$
+\end_inset
+
+ is accepted.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Language of a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton, then 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=\left\{ w\in\Sigma_{\mathcal{A}}^{\omega}\bmid w\text{ is accepted by }\mathcal{A}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Equivalent 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automata)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automata 
+\begin_inset Formula $\mathcal{A},\mathcal{B}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=\lan\left(\mathcal{B}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\dba}{\mathrm{DBA}}
+{\text{DBA}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Deterministic 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton, 
+\begin_inset Formula $\dba$
+\end_inset
+
+)
+\series default
+\color inherit
+: A 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|S_{\mathcal{A}}\right|=1$
+\end_inset
+
+ and 
+\begin_inset Formula $\Delta_{\mathcal{A}}$
+\end_inset
+
+ is deterministic.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\nba}{\mathrm{NBA}}
+{\text{NBA}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Nondeterministic 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton, 
+\begin_inset Formula $\nba$
+\end_inset
+
+)
+\series default
+\color inherit
+: A 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ where 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ is not deterministic.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition
+\series default
+\color inherit
+: 
+\begin_inset Formula $L_{\text{fin},a}=\left\{ w\in\left\{ a,b\right\} ^{\omega}\bmid\left|w^{-1}\left[\left\{ a\right\} \right]\right|<\aleph_{0}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: There exists an NBA 
+\begin_inset Formula $\mathcal{N}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lan\left(\mathcal{N}\right)=L_{\text{fin},a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: There does not exist a DBA 
+\begin_inset Formula $\mathcal{D}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lan\left(\mathcal{D}\right)=L_{\text{fin},a}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\muller}{\text{\textsf{Muller}}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\Inf}{\text{Inf}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system where 
+\begin_inset Formula $\left|\Delta\right|<\aleph_{0}$
+\end_inset
+
+, let 
+\begin_inset Formula $S\subseteq Q$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathfrak{J}\subseteq2^{Q}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(Q,\Sigma,\Delta,S,\mathfrak{J}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton and let 
+\begin_inset Formula $\rho$
+\end_inset
+
+ be an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run, then 
+\begin_inset Formula $\Inf\left(\rho\right)=\left\{ q\in Q_{\mathcal{A}}\mid\left|\rho^{-1}\left[\left\{ q\right\} \right]\right|=\aleph_{0}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-run accepted by a 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton, then an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run 
+\begin_inset Formula $\rho$
+\end_inset
+
+ of 
+\begin_inset Formula $\Delta_{\mathcal{A}}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\rho_{1}\in S_{\mathcal{A}}$
+\end_inset
+
+ and 
+\begin_inset Formula $\Inf\left(\rho\right)\in\mathfrak{J}_{\mathcal{A}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (String accepted by a 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton, then 
+\begin_inset Formula $w\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+ such that there exists an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run 
+\begin_inset Formula $\rho$
+\end_inset
+
+ on 
+\begin_inset Formula $w$
+\end_inset
+
+ where 
+\begin_inset Formula $\rho$
+\end_inset
+
+ is accepted.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Language of a 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton, then 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=\left\{ w\in\Sigma_{\mathcal{A}}^{\omega}\bmid w\text{ is accepted by }\mathcal{A}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Equivalent 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automata)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automata 
+\begin_inset Formula $\mathcal{A},\mathcal{B}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=\lan\left(\mathcal{B}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\dma}{\mathrm{DMA}}
+{\text{DMA}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Deterministic 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton, 
+\begin_inset Formula $\dma$
+\end_inset
+
+)
+\series default
+\color inherit
+: A 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|S_{\mathcal{A}}\right|=1$
+\end_inset
+
+ and 
+\begin_inset Formula $\Delta_{\mathcal{A}}$
+\end_inset
+
+ is deterministic.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\nma}{\mathrm{NMA}}
+{\text{NMA}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Nondeterministic 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton, 
+\begin_inset Formula $\nma$
+\end_inset
+
+)
+\series default
+\color inherit
+: A 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ where 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ is not deterministic.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\emp}{\text{Emp}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Problem (Emptiness problem)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\emp=\left\{ \left<\mathcal{A}\right>\mid\left(\mathcal{A}\text{ is a }\buchi\text{ automaton}\right)\land\left(\lan\left(\mathcal{A}\right)=\emptyset\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\renewcommand{\poly}{\text{poly}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: There exists a deterministic algorithm deciding 
+\begin_inset Formula $\emp$
+\end_inset
+
+ with time complexity 
+\begin_inset Formula $\poly\left(n\right)$
+\end_inset
+
+ and space complexity 
+\begin_inset Formula $\poly\left(n\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: There exists a nondeterministic algorithm deciding 
+\begin_inset Formula $\emp$
+\end_inset
+
+ with time complexity 
+\begin_inset Formula $\poly\left(n\right)$
+\end_inset
+
+ and space complexity 
+\begin_inset Formula $\O\left(\log^{2}\left(n\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Eventually periodic string)
+\series default
+\color inherit
+: A string 
+\begin_inset Formula $s\in\Sigma^{\omega}$
+\end_inset
+
+ such that there exist 
+\begin_inset Formula $p,N\in\bbn$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $s\left(i\right)=s\left(i+p\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $i>N$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\up}{\mathrm{UP}}
+{\text{UP}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then 
+\begin_inset Formula $\up=\left\{ s\in\Sigma^{\omega}\mid s\text{ is eventually periodic}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton where 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)\ne\emptyset$
+\end_inset
+
+, then 
+\begin_inset Formula $\up\cap\lan\left(\mathcal{A}\right)\ne\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\uni}{\text{Uni}}
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\inc}{\text{Inc}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Problem (Universality problem)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\uni=\left\{ \left<\mathcal{A}\right>\mid\left(\mathcal{A}\text{ is a }\buchi\text{ automaton}\right)\land\left(\lan\left(\mathcal{A}\right)=\Sigma^{\omega}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Problem (Inclusion problem)
+\series default
+\color inherit
+: 
+\begin_inset Formula $\inc=\left\{ \left<\mathcal{A},\mathcal{B}\right>\mid\left(\mathcal{A},\mathcal{B}\text{ are }\buchi\text{ automata}\right)\land\left(\lan\left(\mathcal{A}\right)\subseteq\lan\left(\mathcal{B}\right)\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\pspace}{\text{PSPACE}}
+{\text{PSPACE}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: 
+\begin_inset Formula $\uni,\inc$
+\end_inset
+
+ are 
+\begin_inset Formula $\pspace$
+\end_inset
+
+-complete.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (
+\begin_inset Formula $\text{Transducer}$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma,\Pi$
+\end_inset
+
+ be alphabets, let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a complete and deterministic labeled transition system over 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+, let 
+\begin_inset Formula $s\in Q_{\Delta}$
+\end_inset
+
+ and let 
+\begin_inset Formula $O:\Delta\to\Pi$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(Q_{\Delta},\Sigma,\Pi,\Delta,s,O\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(Q_{\Delta},\Sigma,\Pi,\Delta,s,O\right)$
+\end_inset
+
+ be a transducer, let 
+\begin_inset Formula $q,p\in Q_{\Delta}$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\Sigma$
+\end_inset
+
+ where 
+\begin_inset Formula $q\xrightarrow{a}p$
+\end_inset
+
+ and let 
+\begin_inset Formula $b\in\Pi$
+\end_inset
+
+ where 
+\begin_inset Formula $O\left(q,a,p\right)=b$
+\end_inset
+
+, then 
+\begin_inset Formula $q\xrightarrow{a/b}p$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Finite transducer)
+\series default
+\color inherit
+: A transducer 
+\begin_inset Formula $T$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|\Delta_{T}\right|<\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Function induced by a transducer)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a transducer, let 
+\begin_inset Formula $w\in\Sigma_{T}^{\omega}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\rho$
+\end_inset
+
+ be an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run on 
+\begin_inset Formula $w$
+\end_inset
+
+ where 
+\begin_inset Formula $\rho_{1}=s_{T}$
+\end_inset
+
+, then define 
+\begin_inset Formula $f:\Sigma_{T}^{\omega}\to\Pi_{T}^{\omega}$
+\end_inset
+
+ by 
+\begin_inset Formula $\left(f\left(w\right)\right)_{n}=O_{T}\left(\rho_{2n-1},\rho_{2n},\rho_{2n+1}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a transducer and let 
+\begin_inset Formula $f:\Sigma_{T}^{\omega}\to\Pi_{T}^{\omega}$
+\end_inset
+
+ be the function induced by 
+\begin_inset Formula $T$
+\end_inset
+
+, then we denote 
+\begin_inset Formula $f$
+\end_inset
+
+ by 
+\begin_inset Formula $T$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (
+\begin_inset Formula $\text{Causal function}$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma,\Pi$
+\end_inset
+
+ be alphabets, then 
+\begin_inset Formula $f:\Sigma^{\omega}\to\Pi^{\omega}$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $g:\Sigma^{*}\to\Pi$
+\end_inset
+
+ satisfying
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(f\left(a\right)\right)_{t}=g\left(a_{1}\ldots a_{t}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $a\in\Sigma^{\omega}$
+\end_inset
+
+ and for all 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Strictly causal function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma,\Pi$
+\end_inset
+
+ be alphabets, then 
+\begin_inset Formula $f:\Sigma^{\omega}\to\Pi^{\omega}$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $g:\Sigma^{*}\to\Pi$
+\end_inset
+
+ satisfying
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left(f\left(a\right)\right)_{t}=g\left(a_{1}\ldots a_{t-1}\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $a\in\Sigma^{\omega}$
+\end_inset
+
+ and for all 
+\begin_inset Formula $t\in\bbn_{+}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a transducer, then 
+\begin_inset Formula $T$
+\end_inset
+
+ is causal.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Pointwise transducer)
+\series default
+\color inherit
+: A transducer 
+\begin_inset Formula $T$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|Q_{T}\right|=1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Transducer computing a function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma,\Pi$
+\end_inset
+
+ be alphabets and let 
+\begin_inset Formula $f:\Sigma^{\omega}\to\Pi^{\omega}$
+\end_inset
+
+, then a transducer 
+\begin_inset Formula $T$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $T=f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\delay}{\text{Delay}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $b\in\Sigma$
+\end_inset
+
+, then define 
+\begin_inset Formula $\delay^{b}:\Sigma^{\omega}\to\Sigma^{\omega}$
+\end_inset
+
+ by 
+\begin_inset Formula $\delay^{b}\left(w\right)=bw$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $b\in\Sigma$
+\end_inset
+
+, then 
+\begin_inset Formula $\delay^{b}$
+\end_inset
+
+ is a strictly causal function.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $b\in\Sigma$
+\end_inset
+
+, then 
+\begin_inset Formula $\delay^{b}$
+\end_inset
+
+ is computable by a finite transducer.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma,\Pi$
+\end_inset
+
+ be alphabets and let 
+\begin_inset Formula $f:\Sigma^{\omega}\to\Pi^{\omega}$
+\end_inset
+
+ be causal, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is computable by a finite transducer)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $b\in\Pi$
+\end_inset
+
+ we have that 
+\begin_inset Formula $\bigcup_{i=1}^{\omega}\left\{ \left(a_{1}\ldots a_{i}\right)\mid\left(f\left(a\right)\right)_{i}=b\right\} $
+\end_inset
+
+ is regular).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a transducer, then (
+\begin_inset Formula $T$
+\end_inset
+
+ is strictly causal)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $q\in Q_{T}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left|\left\{ \pi\in\Pi_{T}\mid\exists p\in Q_{T}.\exists\sigma\in\Sigma_{T}.\left(q\xrightarrow{\sigma/\pi}p\right)\right\} \right|=1$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (
+\begin_inset Formula $\text{Net of transducers}$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma_{1}\ldots\Sigma_{n+1}$
+\end_inset
+
+ be alphabets and let 
+\begin_inset Formula $T_{1}\ldots T_{n}$
+\end_inset
+
+ be transducers where 
+\begin_inset Formula $T_{i}:\Sigma_{i}^{\omega}\to\Sigma_{i+1}^{\omega}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $T_{n}\circ\ldots\circ T_{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma,\Pi$
+\end_inset
+
+ be alphabets and let 
+\begin_inset Formula $f:\Sigma^{\omega}\to\Pi^{\omega}$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is computable by a finite transducer)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a net of transducers composed of pointwise transducers and 
+\begin_inset Formula $\delay$
+\end_inset
+
+ computing 
+\begin_inset Formula $f$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\rabin}{\text{\textsf{Rabin}}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (
+\begin_inset Formula $\rabin$
+\end_inset
+
+ condition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $F_{1}\ldots F_{n},G_{1}\ldots G_{n}\subseteq Q$
+\end_inset
+
+, then define 
+\begin_inset Formula $\mathfrak{J}_{\rabin}=\left\{ P\subseteq Q\mid\exists i\in\left[n\right].\left(P\cap F_{i}\ne\emptyset\right)\land\left(P\cap G_{i}=\emptyset\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (
+\begin_inset Formula $\rabin$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system where 
+\begin_inset Formula $\left|\Delta\right|<\aleph_{0}$
+\end_inset
+
+ and let 
+\begin_inset Formula $S,F_{1}\ldots F_{n},G_{1}\ldots G_{n}\subseteq Q$
+\end_inset
+
+, then a 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\left(Q,\Sigma,\Delta,S,\mathfrak{J}_{\rabin}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\dra}{\mathrm{DRA}}
+{\text{DRA}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Deterministic 
+\begin_inset Formula $\rabin$
+\end_inset
+
+ automaton, 
+\begin_inset Formula $\dra$
+\end_inset
+
+)
+\series default
+\color inherit
+: A 
+\begin_inset Formula $\rabin$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|S_{\mathcal{A}}\right|=1$
+\end_inset
+
+ and 
+\begin_inset Formula $\Delta_{\mathcal{A}}$
+\end_inset
+
+ is deterministic.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\nra}{\mathrm{NRA}}
+{\text{NRA}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Nondeterministic 
+\begin_inset Formula $\rabin$
+\end_inset
+
+ automaton, 
+\begin_inset Formula $\nra$
+\end_inset
+
+)
+\series default
+\color inherit
+: A 
+\begin_inset Formula $\rabin$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ where 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ is not deterministic.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\street}{\text{\textsf{Streett}}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (
+\begin_inset Formula $\text{\textsf{Streett}}$
+\end_inset
+
+ condition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $F_{1}\ldots F_{n},G_{1}\ldots G_{n}\subseteq Q$
+\end_inset
+
+, then define 
+\begin_inset Formula $\mathfrak{J}_{\street}=\left\{ P\subseteq Q\mid\forall i\in\left[n\right].\left(P\cap F_{i}=\emptyset\right)\lor\left(P\cap G_{i}\ne\emptyset\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (
+\begin_inset Formula $\text{\textsf{Streett}}$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system where 
+\begin_inset Formula $\left|\Delta\right|<\aleph_{0}$
+\end_inset
+
+ and let 
+\begin_inset Formula $S,F_{1}\ldots F_{n},G_{1}\ldots G_{n}\subseteq Q$
+\end_inset
+
+, then a 
+\begin_inset Formula $\muller$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\left(Q,\Sigma,\Delta,S,\mathfrak{J}_{\street}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\dsa}{\mathrm{DSA}}
+{\text{DSA}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Deterministic 
+\begin_inset Formula $\text{\textsf{Streett}}$
+\end_inset
+
+ automaton, 
+\begin_inset Formula $\dsa$
+\end_inset
+
+)
+\series default
+\color inherit
+: A 
+\begin_inset Formula $\text{\textsf{Streett}}$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left|S_{\mathcal{A}}\right|=1$
+\end_inset
+
+ and 
+\begin_inset Formula $\Delta_{\mathcal{A}}$
+\end_inset
+
+ is deterministic.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\nsa}{\mathrm{NSA}}
+{\text{NSA}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Nondeterministic 
+\begin_inset Formula $\text{\textsf{Streett}}$
+\end_inset
+
+ automaton, 
+\begin_inset Formula $\nsa$
+\end_inset
+
+)
+\series default
+\color inherit
+: A 
+\begin_inset Formula $\text{\textsf{Streett}}$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ where 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ is not deterministic.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\cyl}{\text{Cyl}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (
+\begin_inset Formula $\text{Cylindrification}$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B$
+\end_inset
+
+ be sets and let 
+\begin_inset Formula $S\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $\cyl_{B}\left(S\right)=S\times B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+:
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+\backslash
+begin{minipage}[t]{
+\backslash
+linewidth-
+\backslash
+widthof{Theorem:}}
+\end_layout
+
+\end_inset
+
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Argument listpreamble:1
+status collapsed
+
+\begin_layout Plain Layout
+
+[leftmargin=1.5em]
+\end_layout
+
+\end_inset
+
+Let 
+\begin_inset Formula $L_{1},L_{2}$
+\end_inset
+
+ be languages accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+, then 
+\begin_inset Formula $L_{1}\cup L_{2}$
+\end_inset
+
+ is accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $L_{1},L_{2}$
+\end_inset
+
+ be languages accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+, then 
+\begin_inset Formula $L_{1}\cap L_{2}$
+\end_inset
+
+ is accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\Sigma_{1},\Sigma_{2}$
+\end_inset
+
+ be alphabets and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a language over 
+\begin_inset Formula $\Sigma_{1}\times\Sigma_{2}$
+\end_inset
+
+ accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+, then 
+\begin_inset Formula $\pi_{1}\left(L\right),\pi_{2}\left(L\right)$
+\end_inset
+
+ are accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $\Sigma_{1},\Sigma_{2}$
+\end_inset
+
+ be alphabets and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a language over 
+\begin_inset Formula $\Sigma_{1}$
+\end_inset
+
+ accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+, then 
+\begin_inset Formula $\cyl_{\Sigma_{2}^{*}}\left(L\right)$
+\end_inset
+
+ is accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{minipage}
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: 
+\begin_inset Formula $\nba,\nra,\nsa,\nma$
+\end_inset
+
+ are equivalent models.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Branch)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\a$
+\end_inset
+
+ be an ordinal and let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a directed tree, then a sequence 
+\begin_inset Formula $\left<v_{i}\in V\left(T\right)\bmid i<\a\right>$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left(v_{i},v_{i+1}\right)\in E\left(T\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $i<\a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma [Kőnig 1927]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a directed tree where 
+\begin_inset Formula $\left|V\left(T\right)\right|\ge\aleph_{0}$
+\end_inset
+
+, then one of the following holds
+\end_layout
+
+\begin_layout Itemize
+There exists 
+\begin_inset Formula $v\in V\left(T\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\deg^{+}\left(v\right)\ge\aleph_{0}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists a branch of length 
+\begin_inset Formula $\omega$
+\end_inset
+
+ in 
+\begin_inset Formula $T$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\prefix}{\mathrm{Prefix}}
+{\text{Prefix}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Prefix of an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-string)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $v\in\Sigma^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $\prefix\left(v\right)=\left\{ v\left(\left[n\right]\right)\mid n\in\bbn\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\CF}{\mathrm{CF}}
+{\text{CF}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton and let 
+\begin_inset Formula $\a\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $V_{\CF}=\bigcup\left\{ \prefix\left(\pi_{Q}\left(\rho\right)\right)\bmid\rho\text{ is an }\omega\text{-run on }\a\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton and let 
+\begin_inset Formula $\a\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $E_{\CF}=\left\{ \left(\rho,r\right)\in V_{\CF}^{2}\mid\left({\small \len\left(r\right)=\len\left(\rho\right)+1}\right)\land\left(\rho_{\len\left(\rho\right)-1}\xrightarrow{\a_{\len\left(\rho\right)-1}}r_{\len\left(\rho\right)}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Computation forest of a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton and let 
+\begin_inset Formula $\a\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $\CF_{\a,\mathcal{A}}=\left(V_{\CF},E_{\CF}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton and let 
+\begin_inset Formula $\a\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+, then (
+\begin_inset Formula $\a\in\lan\left(\mathcal{A}\right)$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a branch 
+\begin_inset Formula $b$
+\end_inset
+
+ of 
+\begin_inset Formula $\CF_{\a,\mathcal{A}}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\Inf\left(b\right)\cap F_{\mathcal{A}}\ne\emptyset$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\renewcommand{\dag}{\text{Dag}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton and let 
+\begin_inset Formula $\a\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $Q_{0}^{\dag}=S$
+\end_inset
+
+ and 
+\begin_inset Formula $Q_{n+1}^{\dag}=\left\{ q\in Q\mid\exists p\in Q_{n}^{\dag}.\left(p,\a_{n+1},q\right)\in\Delta\right\} $
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton and let 
+\begin_inset Formula $\a\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $V_{\dag}=\bigcup_{i=1}^{\omega}\left(Q_{i}^{\dag}\times\left\{ i\right\} \right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton and let 
+\begin_inset Formula $\a\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $E_{\dag}=\left\{ \left(\left(q,\ell\right),\left(p,n\right)\right)\in V_{\dag}^{2}\mid\left(n=\ell+1\right)\land\left(q\xrightarrow{\a_{n}}p\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Computation directed acyclic graph of a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton and let 
+\begin_inset Formula $\a\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $\dag_{\a,\mathcal{A}}=\left(V_{\dag},E_{\dag}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton and let 
+\begin_inset Formula $\a\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $\dag_{\a,\mathcal{A}}$
+\end_inset
+
+ is a directed acyclic graph.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\level}{\mathrm{Level}}
+{\text{Level}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Level in a tree)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a tree and let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\level_{T}\left(n\right)=\left\{ v\in V\left(T\right)\mid v\text{ is at level }n\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Narrow forest)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $T$
+\end_inset
+
+ be a forest and let 
+\begin_inset Formula $f:V\left(T\right)\to X$
+\end_inset
+
+ satisfying that 
+\begin_inset Formula $f_{\upharpoonright_{\level_{T}\left(n\right)}}$
+\end_inset
+
+ is injective for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(T,f\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\child}{\mathrm{child}}
+{\text{child}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Code of a narrow forest)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $X$
+\end_inset
+
+ be a set and let 
+\begin_inset Formula $\left(T,f\right)$
+\end_inset
+
+ be an 
+\begin_inset Formula $X$
+\end_inset
+
+-narrow forest, then define 
+\begin_inset Formula $c\in\left(X\to X\right)^{\omega}$
+\end_inset
+
+ by 
+\begin_inset Formula $c_{n}\left(q\right)=f\left(\child\left(f_{\upharpoonright_{\level_{T}\left(n\right)}}^{-1}\left(q\right)\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\nba$
+\end_inset
+
+, then there exists a transducer 
+\begin_inset Formula $T$
+\end_inset
+
+ with 
+\begin_inset Formula $\left|Q_{\mathcal{A}}\right|!$
+\end_inset
+
+ states such that for all 
+\begin_inset Formula $\a\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $T\left(\a\right)$
+\end_inset
+
+ is a code of an 
+\begin_inset Formula $\left|Q_{\mathcal{A}}\right|$
+\end_inset
+
+-narrow forest satisfying 
+\begin_inset Formula $T\left(\a\right)\le\CF_{\a,\mathcal{A}}$
+\end_inset
+
+ and (
+\begin_inset Formula $\a\in\lan\left(\mathcal{A}\right)$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a branch 
+\begin_inset Formula $b$
+\end_inset
+
+ of 
+\begin_inset Formula $T\left(\a\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $b$
+\end_inset
+
+ is accepted by 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\nba$
+\end_inset
+
+, then there exists a 
+\begin_inset Formula $\dba$
+\end_inset
+
+ 
+\begin_inset Formula $\mathcal{D}$
+\end_inset
+
+ over 
+\begin_inset Formula $\left(Q_{\mathcal{A}}\to Q_{\mathcal{A}}\right)^{\omega}$
+\end_inset
+
+ with 
+\begin_inset Formula $4^{\left|Q_{\mathcal{A}}\right|}$
+\end_inset
+
+ states such that for every 
+\begin_inset Formula $\left|Q_{\mathcal{A}}\right|$
+\end_inset
+
+-narrow forest 
+\begin_inset Formula $T$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $T\le\CF_{\a,\mathcal{A}}$
+\end_inset
+
+ we have (
+\begin_inset Formula $\mathcal{D}$
+\end_inset
+
+ accepts the code of 
+\begin_inset Formula $T$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every branch 
+\begin_inset Formula $b$
+\end_inset
+
+ of 
+\begin_inset Formula $T$
+\end_inset
+
+ we have 
+\begin_inset Formula $b\cap F_{\mathcal{A}}=\emptyset$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\nba$
+\end_inset
+
+, then there exists an 
+\begin_inset Formula $\nba$
+\end_inset
+
+ 
+\begin_inset Formula $\mathcal{N}$
+\end_inset
+
+ over 
+\begin_inset Formula $\left(Q_{\mathcal{A}}\to Q_{\mathcal{A}}\right)^{\omega}$
+\end_inset
+
+ with 
+\begin_inset Formula $\O\left(4^{\left|Q_{\mathcal{A}}\right|}\right)$
+\end_inset
+
+ states such that for every 
+\begin_inset Formula $\left|Q_{\mathcal{A}}\right|$
+\end_inset
+
+-narrow forest 
+\begin_inset Formula $T$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $T\le\CF_{\a,\mathcal{A}}$
+\end_inset
+
+ we have (
+\begin_inset Formula $\mathcal{N}$
+\end_inset
+
+ accepts the code of 
+\begin_inset Formula $T$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for every branch 
+\begin_inset Formula $b$
+\end_inset
+
+ of 
+\begin_inset Formula $T$
+\end_inset
+
+ we have that 
+\begin_inset Formula $b$
+\end_inset
+
+ is not accepted by 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a language accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+ with 
+\begin_inset Formula $n$
+\end_inset
+
+ states, then there exists an 
+\begin_inset Formula $\nba$
+\end_inset
+
+ with 
+\begin_inset Formula $\O\left(n!\cdot4^{n}\right)$
+\end_inset
+
+ states accepting 
+\begin_inset Formula $\text{co}L$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary (
+\begin_inset Formula $\buchi$
+\end_inset
+
+'s theorem) [
+\begin_inset Formula $\buchi$
+\end_inset
+
+ 1962]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a language accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{co}L$
+\end_inset
+
+ is accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary (Safra's theorem) [Safra 1988]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a language accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+ with 
+\begin_inset Formula $n$
+\end_inset
+
+ states, then there exists an 
+\begin_inset Formula $\nba$
+\end_inset
+
+ with 
+\begin_inset Formula $n^{\O\left(n\right)}$
+\end_inset
+
+ states accepting 
+\begin_inset Formula $\text{co}L$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem [Michel 1988]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then there exists a language 
+\begin_inset Formula $L$
+\end_inset
+
+ accepted by an 
+\begin_inset Formula $\nba$
+\end_inset
+
+ with 
+\begin_inset Formula $n$
+\end_inset
+
+ states such that every 
+\begin_inset Formula $\nba$
+\end_inset
+
+ accepting 
+\begin_inset Formula $\text{co}L$
+\end_inset
+
+ has 
+\begin_inset Formula $n^{\Omega\left(n\right)}$
+\end_inset
+
+ states.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\gba}{\mathrm{GBA}}
+{\text{GBA}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Generalized 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton, 
+\begin_inset Formula $\gba$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $\Delta$
+\end_inset
+
+ be a labeled transition system where 
+\begin_inset Formula $\left|\Delta\right|<\aleph_{0}$
+\end_inset
+
+, let 
+\begin_inset Formula $S\subseteq Q$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathfrak{J}\subseteq2^{Q}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(Q,\Sigma,\Delta,S,\mathfrak{J}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-run accepted by a generalized 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a generalized 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton, then an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run 
+\begin_inset Formula $\rho$
+\end_inset
+
+ of 
+\begin_inset Formula $\Delta_{\mathcal{A}}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\rho_{1}\in S_{\mathcal{A}}$
+\end_inset
+
+ and 
+\begin_inset Formula $\Inf\left(\rho\right)\cap F\ne\emptyset$
+\end_inset
+
+ for all 
+\begin_inset Formula $F\in\mathfrak{J}_{\mathcal{A}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (String accepted by a generalized 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a generalized 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton, then 
+\begin_inset Formula $w\in\Sigma_{\mathcal{A}}^{\omega}$
+\end_inset
+
+ such that there exists an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-run 
+\begin_inset Formula $\rho$
+\end_inset
+
+ on 
+\begin_inset Formula $w$
+\end_inset
+
+ where 
+\begin_inset Formula $\rho$
+\end_inset
+
+ is accepted.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Language of a generalized 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ be a generalized 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton, then 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=\left\{ w\in\Sigma_{\mathcal{A}}^{\omega}\bmid w\text{ is accepted by }\mathcal{A}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a language accepted by a 
+\begin_inset Formula $\gba$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{co}L$
+\end_inset
+
+ is accepted by a 
+\begin_inset Formula $\gba$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Regular expression)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $a\in\Sigma\backslash\left\{ \e\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $a$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $R_{1},R_{2}$
+\end_inset
+
+ be regular expressions, then 
+\begin_inset Formula $R_{1}\cup R_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $R_{1},R_{2}$
+\end_inset
+
+ be regular expressions, then 
+\begin_inset Formula $R_{1}\|R_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $R$
+\end_inset
+
+ be a regular expression, then 
+\begin_inset Formula $R^{*}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Language generated by a regular expression)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\lan\left(\emptyset\right)=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $a\in\Sigma\backslash\left\{ \e\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $\lan\left(a\right)=\left\{ a\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $R_{1},R_{2}$
+\end_inset
+
+ be regular expressions, then 
+\begin_inset Formula $\lan\left(R_{1}\cup R_{2}\right)=\lan\left(R_{1}\right)\cup\lan\left(R_{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $R_{1},R_{2}$
+\end_inset
+
+ be regular expressions, then 
+\begin_inset Formula $\lan\left(R_{1}\|R_{2}\right)=\lan\left(R_{1}\right)\|\lan\left(R_{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $R$
+\end_inset
+
+ be a regular expression, then 
+\begin_inset Formula $\lan\left(R^{*}\right)=\lan\left(R\right)^{*}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem [Kleene 1956]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L\subseteq\Sigma^{*}$
+\end_inset
+
+ be a language, then (
+\begin_inset Formula $L$
+\end_inset
+
+ is regular)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists a regular expression 
+\begin_inset Formula $R$
+\end_inset
+
+ such that 
+\begin_inset Formula $\lan\left(R\right)=L$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular language)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then 
+\begin_inset Formula $L\subseteq\Sigma^{\omega}$
+\end_inset
+
+ such that there exists an 
+\begin_inset Formula $\nba$
+\end_inset
+
+ 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lan\left(\mathcal{A}\right)=L$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular expression)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $R$
+\end_inset
+
+ be a regular expression, then 
+\begin_inset Formula $R^{\omega}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $R$
+\end_inset
+
+ be a regular expression and let 
+\begin_inset Formula $E$
+\end_inset
+
+ be an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular expression, then 
+\begin_inset Formula $R\|E$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $E_{1},E_{2}$
+\end_inset
+
+ be 
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular expressions, then 
+\begin_inset Formula $E_{1}\cup E_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Language generated by an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular expression)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $R$
+\end_inset
+
+ be a regular expression, then 
+\begin_inset Formula $\lan\left(R^{\omega}\right)=\lan\left(R\right)^{\omega}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $R$
+\end_inset
+
+ be a regular expression and let 
+\begin_inset Formula $E$
+\end_inset
+
+ be an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular expression, then 
+\begin_inset Formula $\lan\left(R\|E\right)=\lan\left(R\right)\|\lan\left(E\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $E_{1},E_{2}$
+\end_inset
+
+ be 
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular expressions, then 
+\begin_inset Formula $\lan\left(E_{1}\cup E_{2}\right)=\lan\left(E_{1}\right)\cup\lan\left(E_{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L\subseteq\Sigma^{\omega}$
+\end_inset
+
+ be a language, then (
+\begin_inset Formula $L$
+\end_inset
+
+ is 
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular expression 
+\begin_inset Formula $E$
+\end_inset
+
+ such that 
+\begin_inset Formula $\lan\left(E\right)=L$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\suffix}{\mathrm{Suffix}}
+{\text{Suffix}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Suffix of an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-string)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $v\in\Sigma^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $\suffix\left(v\right)=\left\{ v\left(\bbn_{\ge n}\right)\mid n\in\bbn\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\factor}{\mathrm{Factor}}
+{\text{Factor}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Factor of an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-string)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $v\in\Sigma^{\omega}$
+\end_inset
+
+, then 
+\begin_inset Formula $\factor\left(v\right)=\bigcup_{w\in\prefix\left(v\right)}\suffix\left(w\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L,\mathcal{L}\subseteq\Sigma^{\omega}$
+\end_inset
+
+ be 
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular languages where 
+\begin_inset Formula $L\cap\up=\mathcal{L}\cap\up$
+\end_inset
+
+, then 
+\begin_inset Formula $L=\mathcal{L}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\ind}{\mathrm{Ind}}
+{\text{Ind}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Inductively defined set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $B\subseteq\Sigma^{*}$
+\end_inset
+
+ and let 
+\begin_inset Formula $F\subseteq\bigcup_{n=0}^{\infty}\left(\left(\Sigma^{*}\right)^{n}\to\Sigma^{*}\right)$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\ind\left(B,F\right)=\min_{\subseteq}\left\{ X\subseteq\Sigma^{*}\bmid\left(B\subseteq X\right)\land\left(\forall f\in F:f\left(X\cap\dom\left(f\right)\right)\subseteq X\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $C\subseteq\Sigma$
+\end_inset
+
+, let 
+\begin_inset Formula $R\subseteq\bigcup_{n=0}^{\infty}\P\left(\Sigma^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $F\subseteq\bigcup_{n=0}^{\infty}\left(\Sigma^{n}\to\Sigma\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(C,R,F\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Constant symbols of a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(C,R,F\right)$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $C$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Relation symbols of a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(C,R,F\right)$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Function symbols of a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(C,R,F\right)$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $F$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Structure of a vocabulary)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(C,R,F\right)$
+\end_inset
+
+ be a vocabulary, let 
+\begin_inset Formula $D\ne\emptyset$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $\mathcal{C}:C\to D$
+\end_inset
+
+, let 
+\begin_inset Formula $\mathcal{R}:R\to\P\left(D^{*}\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\mathcal{R}\left(r\right)\subseteq D^{n}$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and for every 
+\begin_inset Formula $n$
+\end_inset
+
+-ary 
+\begin_inset Formula $r\in R$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{F}:F\to\bigcup_{n=1}^{\infty}\left(D^{n}\to D\right)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\mathcal{F}\left(f\right)\in D^{n}\to D$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and for every 
+\begin_inset Formula $n$
+\end_inset
+
+-ary 
+\begin_inset Formula $f\in F$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(D,\mathcal{C},\mathcal{R},\mathcal{F}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Domain of a structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\left(D,\mathcal{C},\mathcal{R},\mathcal{F}\right)$
+\end_inset
+
+ be a structure over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then 
+\begin_inset Formula $\dom\left(D,\mathcal{C},\mathcal{R},\mathcal{F}\right)=D$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure over 
+\begin_inset Formula $\sigma$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $c\in\sigma_{C}$
+\end_inset
+
+ we have 
+\begin_inset Formula $c^{M}=M_{\mathcal{C}}\left(c\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $r\in\sigma_{R}$
+\end_inset
+
+ we have 
+\begin_inset Formula $r^{M}=M_{\mathcal{R}}\left(r\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $f\in\sigma_{F}$
+\end_inset
+
+ we have 
+\begin_inset Formula $f^{M}=M_{\mathcal{F}}\left(f\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Interpretation of the symbols of a vocabulary by a structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary and let 
+\begin_inset Formula $\left(D,\mathcal{C},\mathcal{R},\mathcal{F}\right)$
+\end_inset
+
+ be a structure, then 
+\begin_inset Formula $\left(\mathcal{C},\mathcal{R},\mathcal{F}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (First-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $\left(V,P,C,A,\sigma\right)$
+\end_inset
+
+ where
+\end_layout
+
+\begin_layout Itemize
+Variables: 
+\begin_inset Formula $V=\left\{ x_{i}\mid i\in\bbn\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Auxiliary symbols: 
+\begin_inset Formula $P=\left\{ "(",")"\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Boolean connectives: 
+\begin_inset Formula $C=\left\{ \neg,\lor,\land,\implies\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Quantifiers: 
+\begin_inset Formula $A=\left\{ \forall,\exists\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Signature: 
+\begin_inset Formula $\sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Terms of first-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a first-order logic, then 
+\begin_inset Formula $\ind\left(V_{L}\cup C_{\sigma_{L}},F_{\sigma_{L}}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Atomic formulas of first-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a first-order logic, then 
+\begin_inset Formula $\left\{ P\left(t_{1}\ldots t_{n}\right)\mid\left(P\in R_{\sigma_{L}}\right)\land\left(t_{1}\ldots t_{n}\text{ are terms}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\atomicformula}{\mathrm{AFormula}}
+{\text{AFormula}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a logic, then 
+\begin_inset Formula $\atomicformula\left(L\right)=\left\{ \varphi\mid\varphi\text{ is an atomic formula in }L\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a first-order logic, let 
+\begin_inset Formula $x\in V_{L}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi\in\ind\left(\atomicformula\left(L\right),C_{L}\right)$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall\left(\varphi,x\right)="\forall x\varphi"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\exists\left(\varphi,x\right)="\exists x\varphi"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Formulas of first-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a first-order logic, then 
+\begin_inset Formula $\ind\left(\atomicformula\left(L\right),C_{L}\cup A_{L}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\formula}{\mathrm{Formula}}
+{\text{Formula}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a logic, then 
+\begin_inset Formula $\formula\left(L\right)=\left\{ \varphi\mid\varphi\text{ is a formula in }L\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Assignment of first-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a first-order logic and let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure over 
+\begin_inset Formula $\sigma_{L}$
+\end_inset
+
+, then 
+\begin_inset Formula $v:V_{L}\to\dom\left(M\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Second-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary, then 
+\begin_inset Formula $\left(V,S,F,P,C,A,\sigma\right)$
+\end_inset
+
+ where
+\end_layout
+
+\begin_layout Itemize
+First-order variables: 
+\begin_inset Formula $V=\left\{ x_{i}\mid i\in\bbn\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Relational variables: 
+\begin_inset Formula $S^{n}=\left\{ X_{n,i}\mid i\in\bbn\right\} $
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and 
+\begin_inset Formula $S=\bigcup_{n=1}^{\infty}S^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Functional variables: 
+\begin_inset Formula $F^{n}=\left\{ f_{n,i}\mid i\in\bbn\right\} $
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and 
+\begin_inset Formula $F=\bigcup_{n=1}^{\infty}F^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Auxiliary symbols: 
+\begin_inset Formula $P=\left\{ "(",")"\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Boolean connectives: 
+\begin_inset Formula $C=\left\{ \neg,\lor,\land,\implies\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Quantifiers: 
+\begin_inset Formula $A=\left\{ \forall,\exists\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Signature: 
+\begin_inset Formula $\sigma$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Terms of second-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a second-order logic, then 
+\begin_inset Formula $\ind\left(V_{L}\cup C_{\sigma_{L}},F_{L}\cup F_{\sigma_{L}}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Atomic formulas of second-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a second-order logic, then 
+\begin_inset Formula $\left\{ P\left(t_{1}\ldots t_{n}\right)\mid\left(P\in R_{\sigma_{L}}\cup S_{L}\right)\land\left(t_{1}\ldots t_{n}\text{ are terms}\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a second-order logic, let 
+\begin_inset Formula $v\in V_{L}\cup S_{L}\cup F_{L}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi\in\ind\left(\atomicformula\left(L\right),C_{L}\right)$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\forall\left(\varphi,v\right)="\forall v\varphi"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\exists\left(\varphi,v\right)="\exists v\varphi"$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Formulas of second-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a second-order logic, then 
+\begin_inset Formula $\ind\left(\atomicformula\left(L\right),C_{L}\cup A_{L}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Assignment of second-order logic)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a second-order logic, let 
+\begin_inset Formula $M$
+\end_inset
+
+ be a structure over 
+\begin_inset Formula $\sigma_{L}$
+\end_inset
+
+, let 
+\begin_inset Formula $v_{V}:V_{L}\to\dom\left(M\right)$
+\end_inset
+
+, let
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $v_{S}:S_{L}\to\P\left(\dom\left(M\right)^{*}\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $v_{S}\left(S_{L}^{n}\right)\subseteq\dom\left(M\right)^{n}$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+ and let 
+\begin_inset Formula $v_{F}:F_{L}\to\bigcup_{n=1}^{\infty}\left(\dom\left(M\right)^{n}\to\dom\left(M\right)\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $v_{F}\left(F_{L}^{n}\right)\subseteq\dom\left(M\right)^{n}\to\dom\left(M\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(v_{V},v_{S},v_{F}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Vocabulary of monadic logic of order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $P\subseteq\P\left(\Sigma\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\emptyset,P\cup\left\{ <,=\right\} ,\emptyset\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\fomlo}{\mathrm{FOMLO}}
+{\text{FOMLO}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (First-order monadic logic of order, 
+\begin_inset Formula $\fomlo$
+\end_inset
+
+)
+\series default
+\color inherit
+: A first-order logic equipped with a vocabulary of monadic logic of order.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Structure of a vocabulary of monadic logic of order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary of monadic logic of order, let 
+\begin_inset Formula $\mathcal{T}\ne\emptyset$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $<_{\mathcal{T}}$
+\end_inset
+
+ be a strict linear order relation on 
+\begin_inset Formula $\mathcal{T}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{I}:\sigma\to\P\left(\mathcal{T}^{*}\right)$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $p\in P_{\sigma}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\mathcal{I}\left(p\right)\in\P\left(\mathcal{T}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\mathcal{I}\left(=\right)=\id_{\mathcal{T}}$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{I}\left(<\right)=<_{\mathcal{T}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Then 
+\begin_inset Formula $\left(\mathcal{T},<_{\mathcal{T}},\mathcal{I}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (String structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary of monadic logic of order where 
+\begin_inset Formula $R_{\sigma}=\left\{ P_{\ell}\mid\ell\in\Sigma\right\} $
+\end_inset
+
+, let 
+\begin_inset Formula $s\in\Sigma^{*}$
+\end_inset
+
+ and define
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\mathcal{I}:R_{\sigma}\to\P\left(\left[\len\left(s\right)\right]\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $\mathcal{I}\left(P_{\ell}\right)=s^{-1}\left[\ell\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\left[\len\left(s\right)\right],<_{\bbn},\mathcal{I}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary of monadic logic of order where 
+\begin_inset Formula $R_{\sigma}=\left\{ P_{\ell}\mid\ell\in\Sigma\right\} $
+\end_inset
+
+, let 
+\begin_inset Formula $s\in\Sigma^{*}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{M}$
+\end_inset
+
+ be the string structure of 
+\begin_inset Formula $s$
+\end_inset
+
+, then 
+\begin_inset Formula $s=\mathcal{M}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Language of a formula in first-order monadic logic of order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\fomlo$
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a sentence over 
+\begin_inset Formula $L$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\lan\left(\varphi\right)=\left\{ s\in\Sigma^{*}\mid s\vDash\varphi\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Language definable in first-order monadic logic of order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then a language 
+\begin_inset Formula $\mathcal{L}\subseteq\Sigma^{*}$
+\end_inset
+
+ such that there exists an 
+\begin_inset Formula $\fomlo$
+\end_inset
+
+ 
+\begin_inset Formula $L$
+\end_inset
+
+ and there exists a sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ over 
+\begin_inset Formula $L$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lan\left(\varphi\right)=\mathcal{L}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\suc}{\mathrm{suc}}
+{\text{suc}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Vocabulary of first-order monadic logic of order with syntactic sugar)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $P\subseteq\P\left(\Sigma\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\left\{ \min,\max\right\} ,P\cup\left\{ <,=,\suc\right\} ,\emptyset\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Structure of a vocabulary of first-order monadic logic of order with syntactic sugar)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary of monadic logic of order with syntactic sugar, let 
+\begin_inset Formula $\mathcal{T}\ne\emptyset$
+\end_inset
+
+ be a set, let 
+\begin_inset Formula $<_{\mathcal{T}}$
+\end_inset
+
+ be a strict linear order relation on 
+\begin_inset Formula $\mathcal{T}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{I}:\sigma\to\P\left(\mathcal{T}^{*}\right)\cup\mathcal{T}$
+\end_inset
+
+ satisfying
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\mathcal{I}\left(\min\right)=\min_{<_{\mathcal{T}}}\left(\mathcal{T}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{I}\left(\max\right)=\max_{<_{\mathcal{T}}}\left(\mathcal{T}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For all 
+\begin_inset Formula $p\in P_{\sigma}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\mathcal{I}\left(p\right)\in\P\left(\mathcal{T}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\mathcal{I}\left(=\right)=\id_{\mathcal{T}}$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{I}\left(<\right)=<_{\mathcal{T}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\mathcal{I}\left(\suc\right)=\left\{ \left(a,b\right)\bmid\left(a<_{\mathcal{T}}b\right)\land\left(\forall x\in\mathcal{T}:\neg\left(a<_{\mathcal{T}}x<_{\mathcal{T}}b\right)\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Then 
+\begin_inset Formula $\left(\mathcal{T},<_{\mathcal{T}},\mathcal{I}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Remark
+\series default
+\color inherit
+: We extend the string structure to also work with first-order monadic logic of order with syntactic sugar.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\Tr}{\mathrm{Tr}}
+{\text{Tr}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\fomlo$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{L}$
+\end_inset
+
+ be a first-order monadic logic of order with syntactic sugar, then
+\end_layout
+
+\begin_layout Itemize
+For every formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ in 
+\begin_inset Formula $L$
+\end_inset
+
+ there exists a formula 
+\begin_inset Formula $\psi$
+\end_inset
+
+ in 
+\begin_inset Formula $\mathcal{L}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left(s\vDash\varphi\right)\iff\left(s\vDash\psi\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $s\in\Sigma^{*}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists 
+\begin_inset Formula $\Tr:\formula\left(L\right)\to\formula\left(\mathcal{L}\right)$
+\end_inset
+
+ computable in linear time satisfying 
+\begin_inset Formula $\left(s\vDash\varphi\right)\iff\left(s\vDash\Tr\left(\varphi\right)\right)$
+\end_inset
+
+ for every formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ in 
+\begin_inset Formula $L$
+\end_inset
+
+ and for all 
+\begin_inset Formula $s\in\Sigma^{*}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+For every formula 
+\begin_inset Formula $\psi$
+\end_inset
+
+ in 
+\begin_inset Formula $\mathcal{L}$
+\end_inset
+
+ there exists a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ in 
+\begin_inset Formula $L$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left(s\vDash\varphi\right)\iff\left(s\vDash\psi\right)$
+\end_inset
+
+ for all 
+\begin_inset Formula $s\in\Sigma^{*}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+There exists 
+\begin_inset Formula $\Tr:\formula\left(\mathcal{L}\right)\to\formula\left(L\right)$
+\end_inset
+
+ computable in linear time satisfying 
+\begin_inset Formula $\left(s\vDash\varphi\right)\iff\left(s\vDash\Tr\left(\varphi\right)\right)$
+\end_inset
+
+ for every formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ in 
+\begin_inset Formula $\mathcal{L}$
+\end_inset
+
+ and for all 
+\begin_inset Formula $s\in\Sigma^{*}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma,\Gamma$
+\end_inset
+
+ be alphabets, let 
+\begin_inset Formula $f:\Sigma\to\Gamma^{*}$
+\end_inset
+
+ be injective and let 
+\begin_inset Formula $L\subseteq\Sigma^{*}$
+\end_inset
+
+, then (
+\begin_inset Formula $L$
+\end_inset
+
+ is definable in 
+\begin_inset Formula $\fomlo$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(L\right)$
+\end_inset
+
+ is definable in 
+\begin_inset Formula $\fomlo$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\left\{ s\in\left\{ 0,1\right\} ^{*}\bmid\len\left(s\right)\in\bbn_{\mathrm{even}}\right\} $
+\end_inset
+
+ is not definable in 
+\begin_inset Formula $\fomlo$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\mlo}{\mathrm{MLO}}
+{\text{MLO}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Monadic second-order logic of order, 
+\begin_inset Formula $\mlo$
+\end_inset
+
+)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary of monadic logic of order, then a second-order logic 
+\begin_inset Formula $L$
+\end_inset
+
+ equipped with 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $F_{L}=\emptyset$
+\end_inset
+
+ and 
+\begin_inset Formula $S_{L}=S_{L}^{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Language of a formula in monadic second-order logic of order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a sentence over 
+\begin_inset Formula $L$
+\end_inset
+
+, then 
+\begin_inset Formula $\lan\left(\varphi\right)=\left\{ s\in\Sigma^{*}\mid s\vDash\varphi\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Language definable in monadic second-order logic of order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then a language 
+\begin_inset Formula $\mathcal{L}\subseteq\Sigma^{*}$
+\end_inset
+
+ such that there exists an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+ 
+\begin_inset Formula $L$
+\end_inset
+
+ and there exists a sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ over 
+\begin_inset Formula $L$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lan\left(\varphi\right)=\mathcal{L}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem [
+\begin_inset Formula $\buchi$
+\end_inset
+
+ 1960, Elgot 1961, Trakhtenbrot 1962]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L\subseteq\Sigma^{*}$
+\end_inset
+
+, then (
+\begin_inset Formula $L$
+\end_inset
+
+ is definable in 
+\begin_inset Formula $\mlo$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $L$
+\end_inset
+
+ is regular).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+, then there exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for every finite automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\mathcal{A}\right)$
+\end_inset
+
+ is a formula in 
+\begin_inset Formula $L$
+\end_inset
+
+ and 
+\begin_inset Formula $\lan\left(A\left(\mathcal{A}\right)\right)=\lan\left(\mathcal{A}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+, then there exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for every formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ in 
+\begin_inset Formula $L$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\varphi\right)$
+\end_inset
+
+ is a finite automaton and 
+\begin_inset Formula $\lan\left(A\left(\varphi\right)\right)=\lan\left(\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Problem (Satisfiability problem of monadic second-order logic of order over strings)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\mlo\text{-}\sat=\left\{ \left<\varphi\right>\mid\left(\varphi\in\formula\left(L\right)\right)\land\left(\exists s\in\Sigma^{*}:s\vDash\varphi\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+, then 
+\begin_inset Formula $\mlo\text{-}\sat$
+\end_inset
+
+ is decidable.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-string structure)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary of monadic logic of order where 
+\begin_inset Formula $R_{\sigma}=\left\{ P_{\ell}\mid\ell\in\Sigma\right\} $
+\end_inset
+
+, let 
+\begin_inset Formula $s\in\Sigma^{\omega}$
+\end_inset
+
+ and define
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\mathcal{I}:R_{\sigma}\to\P\left(\bbn_{+}\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $\mathcal{I}\left(P_{\ell}\right)=s^{-1}\left[\ell\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\bbn_{+},<_{\bbn_{+}},\mathcal{I}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $\sigma$
+\end_inset
+
+ be a vocabulary of monadic logic of order where 
+\begin_inset Formula $R_{\sigma}=\left\{ P_{\ell}\mid\ell\in\Sigma\right\} $
+\end_inset
+
+, let 
+\begin_inset Formula $s\in\Sigma^{\omega}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathcal{M}$
+\end_inset
+
+ be the 
+\begin_inset Formula $\omega$
+\end_inset
+
+-string structure of 
+\begin_inset Formula $s$
+\end_inset
+
+, then 
+\begin_inset Formula $s=\mathcal{M}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-language of a formula in first-order monadic logic of order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\fomlo$
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a sentence over 
+\begin_inset Formula $L$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\omega\lan\left(\varphi\right)=\left\{ s\in\Sigma^{\omega}\mid s\vDash\varphi\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-language definable in first-order monadic logic of order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-language 
+\begin_inset Formula $\mathcal{L}\subseteq\Sigma^{\omega}$
+\end_inset
+
+ such that there exists an 
+\begin_inset Formula $\fomlo$
+\end_inset
+
+ 
+\begin_inset Formula $L$
+\end_inset
+
+ and there exists a sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ over 
+\begin_inset Formula $L$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\omega\lan\left(\varphi\right)=\mathcal{L}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-language of a formula in monadic second-order logic of order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+ and let 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ be a sentence over 
+\begin_inset Formula $L$
+\end_inset
+
+, then 
+\begin_inset Formula $\omega\lan\left(\varphi\right)=\left\{ s\in\Sigma^{\omega}\mid s\vDash\varphi\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (
+\begin_inset Formula $\omega$
+\end_inset
+
+-language definable in monadic second-order logic of order)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, then an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-language 
+\begin_inset Formula $\mathcal{L}\subseteq\Sigma^{\omega}$
+\end_inset
+
+ such that there exists an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+ 
+\begin_inset Formula $L$
+\end_inset
+
+ and there exists a sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ over 
+\begin_inset Formula $L$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\omega\lan\left(\varphi\right)=\mathcal{L}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem [
+\begin_inset Formula $\buchi$
+\end_inset
+
+ 1962]
+\series default
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L\subseteq\Sigma^{\omega}$
+\end_inset
+
+, then (
+\begin_inset Formula $L$
+\end_inset
+
+ is definable in 
+\begin_inset Formula $\mlo$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $L$
+\end_inset
+
+ is 
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+, then there exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for every 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton 
+\begin_inset Formula $\mathcal{A}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\mathcal{A}\right)$
+\end_inset
+
+ is a formula in 
+\begin_inset Formula $L$
+\end_inset
+
+ and 
+\begin_inset Formula $\omega\lan\left(A\left(\mathcal{A}\right)\right)=\omega\lan\left(\mathcal{A}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Existential formula in monadic second-order logic of order)
+\series default
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+, then a formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ in 
+\begin_inset Formula $L$
+\end_inset
+
+ such that there exists a formula 
+\begin_inset Formula $\psi$
+\end_inset
+
+ in 
+\begin_inset Formula $\fomlo$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\varphi=\exists X_{1}\ldots\exists X_{k}\psi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $\mathcal{L}\subseteq\Sigma^{\omega}$
+\end_inset
+
+ be an 
+\begin_inset Formula $\omega$
+\end_inset
+
+-regular language, then there exists an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+ 
+\begin_inset Formula $L$
+\end_inset
+
+ and there exists an existential sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ over 
+\begin_inset Formula $L$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\omega\lan\left(\varphi\right)=\mathcal{L}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet and let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+, then there exists an algorithm 
+\begin_inset Formula $A$
+\end_inset
+
+ such that for every formula 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ in 
+\begin_inset Formula $L$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A\left(\varphi\right)$
+\end_inset
+
+ is a 
+\begin_inset Formula $\buchi$
+\end_inset
+
+ automaton and 
+\begin_inset Formula $\omega\lan\left(A\left(\varphi\right)\right)=\omega\lan\left(\varphi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\tower}{\mathrm{Tower}}
+{\text{Tower}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition
+\series default
+: Define 
+\begin_inset Formula $\tower:\bbn\times\bbn\to\bbn$
+\end_inset
+
+ by 
+\begin_inset Formula $\tower\left(0,n\right)=n$
+\end_inset
+
+ for all 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+ and 
+\begin_inset Formula $\tower\left(i+1,n\right)=2^{\tower\left(i,n\right)}$
+\end_inset
+
+ for all 
+\begin_inset Formula $i,n\in\bbn$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Elementary function)
+\series default
+: A function 
+\begin_inset Formula $f:\bbn\to\bbn$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $k\in\bbn$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\left(n\right)=\O\left(\tower\left(k,n\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem [Meyer 1975]
+\series default
+: Let 
+\begin_inset Formula $\Sigma$
+\end_inset
+
+ be an alphabet, let 
+\begin_inset Formula $L$
+\end_inset
+
+ be an 
+\begin_inset Formula $\mlo$
+\end_inset
+
+ and let 
+\begin_inset Formula $A$
+\end_inset
+
+ be an algorithm such that for every sentence 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ over 
+\begin_inset Formula $L$
+\end_inset
+
+ we have that 
+\begin_inset Formula $A$
+\end_inset
+
+ decides whether 
+\begin_inset Formula $\omega\lan\left(\varphi\right)=\emptyset$
+\end_inset
+
+, then the running time of 
+\begin_inset Formula $A$
+\end_inset
+
+ is not elementary.
+\end_layout
+
+\end_body
+\end_document

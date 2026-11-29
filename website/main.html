@@ -1,73 +1,68 @@
 <!DOCTYPE html>
-<html dir="rtl" lang="he">
+<html dir="ltr" lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <title>Math Summaries</title>
-    <meta name="description" content="סיכומי מתמטיקה על פי תוכנית הלימודים באוניברסיטת תל אביב.">
+    <meta name="description" content="Math summaries following the curriculum of Tel Aviv University.">
     <meta name="author" content="Ron Mikhelman">
     <meta name="google-site-verification" content="Qb-kq5sFlAFjPWGVKGtbtelsocrIRPMlqavcFAdwm_k" />
 
-    <link rel="stylesheet" href="main.css">
-    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+    <!-- main.js sets the theme before anything is drawn, so it isn't deferred -->
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#070b1d">
     <script src="main.js"></script>
-
-
-    <!--- Make MD files dark/light mode --->
-    <script type="module">
-      import ZeroMd, { STYLES } from 'https://cdn.jsdelivr.net/npm/zero-md@3'
-
-      customElements.define('zero-md', class extends ZeroMd {
-        async render() {
-          let whitemode = localStorage.getItem('whitemode');
-          whitemode = JSON.parse(whitemode);
-          if (whitemode) this.template = STYLES.preset('light');
-          else this.template = STYLES.preset('dark');
-
-          await super.render();
-        }
-      })
-    </script>
+    <link rel="stylesheet" href="main.css">
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
 
     <!--- Open Graph meta data --->
     <meta property="og:url" content="https://yeahboyyyyy.github.io/math-summaries/">
     <meta property="og:type" content="website">
-    <meta property="og:locale" content="he_IL">
+    <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Math Summaries">
     <meta property="og:title" content="Math Summaries">
-    <meta property="og:description" content="סיכומי מתמטיקה על פי תוכנית הלימודים באוניברסיטת תל אביב.">
-    <meta property="og:image" content="https://raw.githubusercontent.com/yeahBOYYYYY/math-summaries/refs/heads/main/website/math.png">
+    <meta property="og:description" content="Math summaries following the curriculum of Tel Aviv University.">
 </head>
 
 
 <body>
 
     <div class="container">
-        <div style="display: flex; align-items: center; justify-content: space-between;">
-            <h1>סיכומים במתמטיקה</h1>
-            <button id="theme-switch">
-                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/></svg>
-                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/></svg>
-            </button>
+        <div class="header">
+            <h1>Math Summaries</h1>
+            <div class="header-buttons">
+                <nav id="lang-switch" aria-label="Language">
+                    <details>
+                        <summary aria-label="Language">
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px"><path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>
+                        </summary>
+                        <ul class="lang-list"></ul>
+                    </details>
+                </nav>
+                <button id="theme-switch" type="button" aria-label="Light or dark mode">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/></svg>
+                </button>
+            </div>
         </div>
 
         
         <br>
-        סיכומי מתמטיקה על פי תוכנית הלימודים באוניברסיטת תל אביב.
+        Math summaries following the curriculum of Tel Aviv University.
         <br><br>
-        מטרת האתר היא לאפשר לסטודנטים לחזור וללמוד על החומר דרך מאגר של כל הטענות וההגדרות השונות בתואר.
+        The goal of this site is to let students review and learn the material through a collection of all the claims and definitions in the degree.
 
 
         <div style="display: flex; justify-content: space-evenly; margin-top: 20px;">
           <div class="pdf-button-container gradient-lightblue">
-              <a class="pdf-button" href="https://yeahboyyyyy.github.io/" target="_blank">לעמוד הראשי</a>
+              <a class="pdf-button" href="https://yeahboyyyyy.github.io/" target="_blank">Main page</a>
           </div>
         </div>
 
         <div class="mobile-contact">
             <br>
-            <h3>ליצירת קשר</h3>
+            <h3>Contact</h3>
             
             <div style="display: flex; justify-content: space-evenly; margin-top: 10px;">
                 <div class="pdf-button-container gradient-github">
@@ -91,28 +86,28 @@
 
     <div class="container">
         <h2>
-            סיכומי lbl מתמטיקה
+            Math lbl summaries
         </h2>
         <p>
-            סיכומי lbl אלו סיכומים של החומר ללא הוכחות, דוגמאות וכדומה. הסיכום הוא בעצם רשימה של כל המשפטים ההגדרות וכדומה אשר נועד למי שלמד את הקורס או בעל רקע מתמטי מספק בשביל ללמוד אותו לבד מהצורה הזאת.
+            lbl (line-by-line) summaries cover the material without proofs, examples and the like. Each one is a list of all the theorems, definitions and so on, meant for those who took the course or have enough mathematical background to learn it on their own in this form.
         </p>
 
 
         <br>
         <h3>
-            לוגיקה ותורת הקבוצות
+            Logic and set theory
         </h3>
         <div title="discrete_math_1_lbl"></div>
         <div title="discrete_math_2_lbl"></div>
         <div title="logic_for_computer_science_lbl"></div>
         <div title="set_theory_lbl"></div>
-        <div title="generic/קומבי"></div> <!--  קומבינטוריקה בסיסית -->
-        <!-- <div title="generic/תורת הגרפים"></div> תורת הגרפים -->
-        <!-- <div title="generic/קומבי אנליטית"></div> קומבינטוריקה אנליטית -->
+        <div title="generic/Combinatorics"></div> <!-- Basic combinatorics -->
+        <!-- <div title="generic/Graph Theory"></div> -->
+        <!-- <div title="generic/Analytic Combinatorics"></div> -->
 
         <br><br>
         <h3>
-            אנליזה
+            Analysis
         </h3>
         <div title="real_analysis_1a_lbl"></div>
         <div title="real_analysis_2a_lbl"></div>
@@ -121,42 +116,42 @@
         <div title="ordinary_differential_equations_1_lbl"></div>
         <div title="complex_functions1_lbl"></div>
         <div title="complex_functions2_lbl"></div>
-        <!-- <div title="generic/אנליזה הרמונית"></div> אנליזה הרמונית -->
+        <!-- <div title="generic/Harmonic Analysis"></div> -->
 
         <br><br>
         <h3>
-            אלגברה
+            Algebra
         </h3>
         <div title="linear_algebra_1a_lbl"></div>
         <div title="popup/linear_algebra_2a"></div>
         <div title="popup/group_theory"></div>
         <div title="fields_galois_lbl"></div>
         <div title="popup/number_theory"></div>
-        <!-- <div title="generic/הילברט ותורת האופרטורים"></div>  מרחבי הילברט ותורת האופרטורים -->
-        <!-- <div title="generic/אנליזה פונקציונלית"></div>  אנליזה פונקציונלית -->
-        <!-- <div title="generic/תורת ההצגות"></div>  תורת ההצגות -->
-        <!-- <div title="generic/אלגברה קומוטטיבית"></div>  אלגברה קומוטטיבית -->
+        <!-- <div title="generic/Hilbert Spaces and Operators"></div> -->
+        <!-- <div title="generic/Functional Analysis"></div> -->
+        <!-- <div title="generic/Representation Theory"></div> -->
+        <!-- <div title="generic/Commutative Algebra"></div> -->
 
         <br><br>
         <h3>
-            הסתברות ותורת המידה
+            Probability and measure theory
         </h3>
         <div title="introduction_to_probability_theory_lbl"></div>
         <div title="probability_for_sciences_lbl"></div>
         <div title="functions_of_a_real_variable"></div>
-        <!-- <div title="generic/הסתברות למתמטיקאים"></div>  הסתברות למתמטיקאים -->
+        <!-- <div title="generic/Probability for Mathematicians"></div> -->
 
         <br><br>
         <h3>
-            טופולוגיה וגאומטריה
+            Topology and geometry
         </h3>
         <div title="topology_lbl"></div>
-        <!-- <div title="generic/גיאודיף"></div>  גיאומטריה דיפרנציאלית -->
-        <!-- <div title="generic/אנליזה על יריעות"></div>  אנליזה על יריעות -->
+        <!-- <div title="generic/Differential Geometry"></div> -->
+        <!-- <div title="generic/Analysis on Manifolds"></div> -->
 
         <br><br>
         <h3>
-            שונות
+            Miscellaneous
         </h3>
         <div title="mathematical_methods_in_game_theory_lbl"></div>
     </div>
@@ -164,88 +159,88 @@
 
     <div class="container">
       <h2>
-        סיכומי lbl מדעי המחשב
+        Computer science lbl summaries
       </h2>
       <p>
-          סיכומי lbl אלו סיכומים של החומר ללא הוכחות, דוגמאות וכדומה. הסיכום הוא בעצם רשימה של כל המשפטים ההגדרות וכדומה אשר נועד למי שלמד את הקורס או בעל רקע מתמטי מספק בשביל ללמוד אותו לבד מהצורה הזאת.
+          lbl (line-by-line) summaries cover the material without proofs, examples and the like. Each one is a list of all the theorems, definitions and so on, meant for those who took the course or have enough mathematical background to learn it on their own in this form.
       </p>
       
       <br>
       <h3>
-        אלגוריתמיקה
+        Algorithms
       </h3>
       <div title="data_structures_lbl"></div>
       <div title="algorithms_lbl"></div>
-      <!-- <div title="generic/אלגוריתמים בפעולה"></div>  אלגוריתמים בפעולה -->
-      <!-- <div title="generic/מבוא לאופטימיזציה"></div>  מבוא לאופטימיזציה למדעי המחשב -->
-      <!-- <div title="generic/ניתוח מידע אדפטיבי"></div>  ניתוח מידע אדפטיבי -->
-      <!-- <div title="generic/שיטות קומבינטוריות באלגוריתמים"></div>  שיטות קומבינטוריות באלגוריתמים ובתאוריה של מדעי המחשב -->
-      <!-- <div title="generic/אלגוריתמים באלגברה לינארית"></div>  אלגוריתמים נבחרים באלגברה לינארית -->
+      <!-- <div title="generic/Algorithms in Action"></div> -->
+      <!-- <div title="generic/Intro to Optimization"></div> -->
+      <!-- <div title="generic/Adaptive Data Analysis"></div> -->
+      <!-- <div title="generic/Combinatorial Methods in Algorithms"></div> -->
+      <!-- <div title="generic/Algorithms in Linear Algebra"></div> -->
 
       <br><br>
       <h3>
-        תורת הסיבוכיות
+        Complexity theory
       </h3>
       <div title="computational_models_lbl"></div>
       <div title="computational_complexity_lbl"></div>
       <div title="computation_by_linear_algebra_lbl"></div>
       <div title="automata_logic_games_lbl"></div>
-      <!-- <div title="generic/קודים מתקני שגיאות קוונטים"></div>  קודים מתקני שגיאות קוונטים -->
-      <!-- <div title="generic/אלגוריתמים קוונטיים"></div>  אלגוריתמים קוונטיים -->
-      <!-- <div title="generic/תורת האינפורמציה הקוונטית"></div>  תורת האינפורמציה הקוונטית -->
+      <!-- <div title="generic/Quantum Error-Correcting Codes"></div> -->
+      <!-- <div title="generic/Quantum Algorithms"></div> -->
+      <!-- <div title="generic/Quantum Information Theory"></div> -->
 
       <br><br>
       <h3>
-        אבטחת מידע וקריפטוגרפיה
+        Information security and cryptography
       </h3>
       <div title="introduction_to_modern_cryptography_lbl"></div>
-      <!-- <div title="generic/אבטחה של פרוטוקולים כלכליים מבוזרים"></div>  אבטחה של פרוטוקולים כלכליים מבוזרים -->
+      <!-- <div title="generic/Security of Decentralized Financial Protocols"></div> -->
 
       <br><br>
       <h3>
-        למידת מכונה
+        Machine learning
       </h3>
       <div title="introduction_to_machine_learning_lbl"></div>
-      <!-- <div title="generic/למידה ממוחשבת מחיזוקים"></div>  למידה ממוחשבת מחיזוקים -->
-      <!-- <div title="generic/עיבוד שפה טבעית"></div>  עיבוד שפה טבעית -->
-      <!-- <div title="generic/גרפיקה מבוססת רשתות נוירונים"></div>  גרפיקה מבוססת רשתות נוירונים -->
-      <!-- <div title="generic/למידת מכונה עם גרפים"></div>  למידת מכונה עם גרפים -->
-      <!-- <div title="generic/עיבוד אודיו לפי למידה עמוקה"></div>  נושאים מתקדמים בעיבוד אודיו באמצעות למידה עמוקה -->
-      <!-- <div title="generic/למידת מכונה אמינה"></div>  למידת מכונה אמינה -->
+      <!-- <div title="generic/Reinforcement Learning"></div> -->
+      <!-- <div title="generic/Natural Language Processing"></div> -->
+      <!-- <div title="generic/Neural Graphics"></div> -->
+      <!-- <div title="generic/Machine Learning with Graphs"></div> -->
+      <!-- <div title="generic/Deep Learning for Audio Processing"></div> -->
+      <!-- <div title="generic/Trustworthy Machine Learning"></div> -->
 
       <br><br>
       <h3>
-          שונות
+          Miscellaneous
       </h3>
       <div title="numerical_analysis_lbl"></div>
-      <!-- <div title="generic/ניתוח ואימות תוכנה"></div>  ניתוח ואימות תוכנה -->
+      <!-- <div title="generic/Software Analysis and Verification"></div> -->
     </div>
 
 
     <div class="container">
         <h2>
-            חומרים נוספים
+            Additional material
         </h2>
         
         <br>
         <h3>
-            סיכומים מלאים
+            Full summaries
         </h3>
         <div title="discrete_math"></div>
 
         <br><br>
         <h3>
-            סיכומי lbl בגרות
+            Bagrut lbl summaries
         </h3>
-        <p>סיכומים לבגרויות אשר נלמדו במסגרת אקדמית תחת התוכנית "אודיסאה".</p>
+        <p>Summaries for the Bagrut (matriculation) exams that were studied in an academic setting under the "Odyssey" program.</p>
         <div title="course_A"></div>
         <div title="course_B"></div>
         <div title="physics_bagrut"></div>
 
         <h3>
-            דפי נוסחאות
+            Formula sheets
         </h3>
-        <p>דפי נוסחאות למבחן, אם לקורס מסויים קיים סיכום lbl אז דף הנוסחאות הוא פשוט הסיכום בכמות הדפים המותרת לבחינה.</p>
+        <p>Formula sheets for exams. If a course has an lbl summary, its formula sheet is simply that summary fitted to the number of pages allowed in the exam.</p>
         
         <br>
         <div title="calculus_3_defnos"></div>
@@ -257,22 +252,16 @@
     </div>
 
 
-    <div class="container" style="direction: ltr; text-align: left;">
-        <zero-md id="md-render" src="ToDo.md" no-auto></zero-md>
-    </div>
-
-
     <div class="container">
         <h2>
-            מידע נוסף
+            More information
         </h2>
 
-        <p style="direction: ltr; text-align: left;">
+        <p dir="auto">
             Last commit: <span id="lastCommitName" style="display: inline;"></span>
         </p>
-        <p>© 2025
-          רון מיכלמן, כל הזכויות שמורות כמפורט
-          <a href="https://github.com/yeahBOYYYYY/math-summaries/blob/main/LICENSE.md">בקישור זה.</a>
+        <p data-i18n-html>© 2025-2026-2027 Ron Mikhelman, all rights reserved as detailed
+          <a href="https://github.com/yeahBOYYYYY/math-summaries/blob/main/LICENSE.md">at this link.</a>
         </p>
     </div>
 
@@ -323,7 +312,7 @@
             </li>
 
             <li class="icon-content">
-                <a data-social="whatsapp" aria-label="Whatsapp" href="https://wa.me/+972586159753" target="_blank">
+                <a data-social="whatsapp" aria-label="WhatsApp" href="https://wa.me/+972586159753" target="_blank">
                   <div class="filled"></div>
                   <svg
                     xml:space="preserve"

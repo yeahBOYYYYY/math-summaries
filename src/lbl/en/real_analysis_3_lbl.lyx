@@ -1,0 +1,7850 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage{centernot}
+\usepackage{enumitem}
+\usepackage{chngcntr}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usepackage{wrapfig}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usepackage{xcolor}
+% \usepackage[cm]{fullpage}
+\usepackage{polynom}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+
+% it's here?
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+
+% tikz
+\usetikzlibrary{math}
+\usetikzlibrary{shadows,trees}
+\tikzset{edge from parent fork down, level distance=2cm, every node/.style= {rectangle,rounded corners, minimum height=8mm, very thick, align=center}}
+
+% enumarte
+\counterwithin*{section}{part}
+\setlist{nosep, noitemsep}
+\setlist[enumerate,1]{label = \arabic*., ref = \arabic*}
+\setlist[enumerate,2]{label = \alph*), ref = \theenumi.\emph{\alph*}}
+\setlist[enumerate,3]{label = .\roman*, ref = \theenumii.\roman*}
+\setlist[itemize,1]{label={\textbullet}}
+
+% colors
+\definecolor{blue}{RGB}{14,107,217}
+\definecolor{green}{RGB}{0,158,40}
+\definecolor{red}{RGB}{235,16,16}
+\definecolor{brown}{RGB}{164,66,0}
+\definecolor{orange}{RGB}{231,135,26}
+\definecolor{purple}{RGB}{94,53,177}
+\definecolor{keywordcolor}{RGB}{255,117,0}
+\definecolor{commentcolor}{RGB}{128,128,128}
+\definecolor{stringcolor}{RGB}{0,168,0}
+\definecolor{remarkcolor}{RGB}{150,145,91} % 255,225,88
+
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{gray}{#1}}
+\SetCommentSty{mycommfont}
+
+% hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+\newcommand\colorAutoref[1]{{\hypersetup{linkcolor=blue}\autoref{#1}}}  %% allows for calls to \autoref{} that have a different color from other links.
+
+% math font and implies arrow
+% \setmathfont{NewCMMath-Regular.otf}
+\let\RonMikhelmanLol\implies
+\renewcommand{\implies}{\negthickspace\RonMikhelmanLol\negthickspace}
+\let\RonMikhelmanLoll\iff
+\renewcommand{\iff}{\negthickspace\RonMikhelmanLoll\negthickspace}
+\let\RonMikhelmanLolll\impliedby
+\renewcommand{\impliedby}{\negthickspace\RonMikhelmanLolll\negthickspace}
+
+%for defnos
+\usepackage{multicol}
+\usepackage{color}
+\setlength{\columnseprule}{1pt}
+\def\columnseprulecolor{\color{black}}
+\AtBeginDocument{\newfontfamily\hebrewfont{David CLM}}
+\end_preamble
+\options no-math
+\use_default_options true
+\begin_modules
+algorithm2e
+\end_modules
+\maintain_unincluded_children no
+\begin_local_layout
+Format 66
+PackageOptions algorithm2e vlined
+\end_local_layout
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "Times New Roman"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement H
+\float_alignment class
+\paperfontsize default
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Real Analysis 3 lbl"
+\pdf_author "Ron Mikhelman"
+\pdf_subject "Math Summeries"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize letter
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 2
+\use_package mathdots 2
+\use_package mathtools 2
+\use_package mhchem 2
+\use_package stackrel 2
+\use_package stmaryrd 2
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0bp
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle empty
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset include
+LatexCommand include
+filename "../../macros.lyx"
+literal "true"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset FormulaMacro
+\newcommand{\grad}{\text{grad}}
+{\text{grad}}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Open ball)
+\series default
+: Let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $r\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $B_{r}\left(a\right)=\left\{ x\in\bbr^{n}\mid\norm{x-a}<r\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Closed ball)
+\series default
+: Let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $r\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{B}_{r}\left(a\right)=\left\{ x\in\bbr^{n}\mid\norm{x-a}\le r\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Sphere)
+\series default
+: Let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $r\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $S_{r}\left(a\right)=\left\{ x\in\bbr^{n}\mid\norm{x-a}=r\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Open box)
+\series default
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\Pi_{a,b}=\left\{ x\in\bbr^{n}\mid\forall j\in\left[n\right].a_{j}<x_{j}<b_{j}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Closed box)
+\series default
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{\Pi}_{a,b}=\left\{ x\in\bbr^{n}\mid\forall j\in\left[n\right].a_{j}\le x_{j}\le b_{j}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Interior point)
+\series default
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $x\in M$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\exists r>0.B_{r}\left(x\right)\subseteq M$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Interior of a set)
+\series default
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{int}\left(M\right)=\overset{\circ}{M}=\left\{ x\in M\mid x\text{ is an interior point of }M\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Open set)
+\series default
+: A set 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $M=\overset{\circ}{M}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Exterior point)
+\series default
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr^{n}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\exists r>0.B_{r}\left(x\right)\subseteq\bbr^{n}\backslash M$
+\end_inset
+
+, then 
+\begin_inset Formula $x$
+\end_inset
+
+ is an exterior point.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Isolated point)
+\series default
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in M$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\exists r>0.B_{r}\left(x\right)\cap M=\left\{ x\right\} $
+\end_inset
+
+, then 
+\begin_inset Formula $x$
+\end_inset
+
+ is an isolated point.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Boundary point)
+\series default
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\bbr^{n}$
+\end_inset
+
+ be neither an interior point nor an exterior point, then 
+\begin_inset Formula $x$
+\end_inset
+
+ is a boundary point.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Boundary of a set)
+\series default
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\partial M=\left\{ x\in M\mid x\text{ is a boundary point of }M\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Closed set)
+\series default
+: A set 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\partial M\subseteq M$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Closure of a set)
+\series default
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\overline{M}=\overset{\circ}{M}\cup\partial M$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+, then (
+\begin_inset Formula $x$
+\end_inset
+
+ is an exterior point of 
+\begin_inset Formula $M$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $x$
+\end_inset
+
+ is an interior point of 
+\begin_inset Formula $\bbr^{n}\backslash M$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+, then (
+\begin_inset Formula $M$
+\end_inset
+
+ is open)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $M^{\mathcal{C}}$
+\end_inset
+
+ is closed).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Bounded set)
+\series default
+: A set 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\exists r>0.M\subseteq B_{r}\left(0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Compact set)
+\series default
+: A closed and bounded set 
+\begin_inset Formula $K\subseteq\bbr^{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim (Heine-Borel theorem) [Heine 1872, Borel 1895]
+\series default
+: Let 
+\begin_inset Formula $K\subseteq\bbr^{n}$
+\end_inset
+
+, then (
+\begin_inset Formula $K$
+\end_inset
+
+ is compact)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all open sets 
+\begin_inset Formula $\left\{ I_{n}\right\} _{n\in\Lambda}$
+\end_inset
+
+ such that 
+\begin_inset Formula $A\subseteq\bigcup_{n\in\Lambda}I_{n}$
+\end_inset
+
+ we have
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\exists{\cal B}\in\P_{<\aleph_{0}}\left(\Lambda\right).A\subseteq\bigcup_{n\in{\cal B}}I_{n}$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Notation
+\series default
+: Let 
+\begin_inset Formula $a\in\left(\bbr^{n}\right)^{\bbn}$
+\end_inset
+
+, then 
+\begin_inset Formula $a^{\left(k\right)}=a\left(k\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Limit)
+\series default
+: Let 
+\begin_inset Formula $a\in\left(\bbr^{n}\right)^{\bbn}$
+\end_inset
+
+ and let 
+\begin_inset Formula $L\in\bbr^{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\lim_{k\to\infty}\norm{a^{\left(k\right)}-L}=0$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{k\to\infty}a^{\left(k\right)}=L$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Remark
+\series default
+: We use the same limit notations as for a single variable, that is 
+\begin_inset Formula $\lim_{x\to a}$
+\end_inset
+
+ and 
+\begin_inset Formula $\xrightarrow[x\to a]{}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $a\in\left(\bbr^{n}\right)^{\bbn}$
+\end_inset
+
+ and let 
+\begin_inset Formula $b\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall j\in\left[n\right].a_{j}^{\left(k\right)}\xrightarrow[k\to\infty]{}b_{j}\right)\iff\left(a^{\left(k\right)}\xrightarrow[k\to\infty]{}b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: All the limit manipulations of a sequence from Calculus 
+\begin_inset Formula $1$
+\end_inset
+
+ hold.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Cauchy criterion) [Cauchy 1821]
+\series default
+: Let 
+\begin_inset Formula $a\in\left(\bbr^{n}\right)^{\bbn}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall\e>0.\exists k\in\bbn.\forall m,p>k.\norm{a^{\left(m\right)}-a^{\left(p\right)}}<\e\right)\iff$
+\end_inset
+
+(
+\begin_inset Formula $a$
+\end_inset
+
+ converges).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $a\in\left(\bbr^{n}\right)^{\bbn}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall j\in\left[n\right].\forall\e>0.\exists k\in\bbn.\forall m,p>k.\norm{a_{j}^{\left(m\right)}-a_{j}^{\left(p\right)}}<\e\right)\iff$
+\end_inset
+
+(
+\begin_inset Formula $a$
+\end_inset
+
+ converges).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem [Bolzano 1817, Weierstrass 186?]
+\series default
+: Every bounded sequence has a convergent subsequence.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $K\subseteq\bbr^{n}$
+\end_inset
+
+, then (
+\begin_inset Formula $K$
+\end_inset
+
+ is compact)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $a\in K^{\bbn}$
+\end_inset
+
+ there exists a subsequence 
+\begin_inset Formula $a^{\left(k_{i}\right)}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\lim_{k\to\infty}a^{\left(k_{i}\right)}\in K$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Remark
+\series default
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:A\to\bbr^{m}$
+\end_inset
+
+, then we think of 
+\begin_inset Formula $f$
+\end_inset
+
+ as a vector of functions 
+\begin_inset Formula $f=\left<f_{1},\ldots,f_{m}\right>$
+\end_inset
+
+ where 
+\begin_inset Formula $f_{i}:A\to\bbr$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Limit)
+\series default
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $f:A\to\bbr^{m}$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $L\in\bbr^{m}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Heine: if 
+\begin_inset Formula $\forall x\in A^{\bbn}.\left(x^{\left(k\right)}\to a\right)\implies\left(f\left(x^{\left(k\right)}\right)\to L\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{x\to a}f\left(x\right)=L$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Cauchy: if 
+\begin_inset Formula $\forall\e>0.\exists\d>0.\forall x\in A\backslash\left\{ a\right\} .\norm{x-a}<\d\implies\norm{f\left(x\right)-L}<\e$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{x\to a}f\left(x\right)=L$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: All the limit manipulations of a function from Calculus 
+\begin_inset Formula $1$
+\end_inset
+
+ hold.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Continuity at a point)
+\series default
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:A\to\bbr^{m}$
+\end_inset
+
+, then 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(a\right)=\lim_{x\to a}f\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Notation
+\series default
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $f:A\to\bbr^{m}$
+\end_inset
+
+ and let 
+\begin_inset Formula $B\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f\in C\left(B\right)\right)\iff$
+\end_inset
+
+(
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous at every 
+\begin_inset Formula $b\in B$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $f:A\to\bbr^{m}$
+\end_inset
+
+ and let 
+\begin_inset Formula $B\subseteq A$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f_{1},\ldots,f_{m}\in C\left(B\right)\right)\iff\left(f\in C\left(B\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: All the continuity manipulations of a function from Calculus 
+\begin_inset Formula $1$
+\end_inset
+
+ hold.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Homeomorphism)
+\series default
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $B\subseteq\bbr^{m}$
+\end_inset
+
+, then an invertible 
+\begin_inset Formula $f:A\to B$
+\end_inset
+
+ such that 
+\begin_inset Formula $f,f^{-1}$
+\end_inset
+
+ are continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Parametric curve)
+\series default
+: Let 
+\begin_inset Formula $I\subseteq\bbr$
+\end_inset
+
+ be an interval, then 
+\begin_inset Formula $\gamma:I\to\bbr^{m}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Path)
+\series default
+: A continuous parametric curve.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Straight-line path)
+\series default
+: Let 
+\begin_inset Formula $a,b\in\bbr^{m}$
+\end_inset
+
+, define 
+\begin_inset Formula $\gamma:\left[0,1\right]\to\bbr^{m}$
+\end_inset
+
+ by 
+\begin_inset Formula $\gamma\left(t\right)=\left(1-t\right)a+tb$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $a,b\in\bbr^{m}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\gamma:\left[0,1\right]\to\bbr^{m}$
+\end_inset
+
+ be the straight-line path between 
+\begin_inset Formula $a$
+\end_inset
+
+ and 
+\begin_inset Formula $b$
+\end_inset
+
+, then 
+\begin_inset Formula $\gamma$
+\end_inset
+
+ is a path.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Notation
+\series default
+: Let 
+\begin_inset Formula $a,b\in\bbr^{m}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\gamma:\left[0,1\right]\to\bbr^{m}$
+\end_inset
+
+ be the straight-line path between 
+\begin_inset Formula $a$
+\end_inset
+
+ and 
+\begin_inset Formula $b$
+\end_inset
+
+, then 
+\begin_inset Formula $\left[a,b\right]=\im\left(\gamma\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Convex set)
+\series default
+: A set 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall a,b\in M.\left[a,b\right]\subseteq M$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $r\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $B_{r}\left(a\right),\overline{B}_{r}\left(a\right)$
+\end_inset
+
+ are convex sets.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Path-connected/connected set)
+\series default
+: An 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $x,y\in M$
+\end_inset
+
+ there exists a path 
+\begin_inset Formula $\gamma:\left[0,1\right]\to M$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\gamma\left(0\right)=x$
+\end_inset
+
+ and 
+\begin_inset Formula $\gamma\left(1\right)=y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Domain)
+\series default
+: An open and path-connected set.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+ be open, then there exists a set of disjoint domains 
+\begin_inset Formula $\mathcal{A}\subseteq{\cal P}_{\le\aleph_{0}}\left(\bbr^{n}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\biguplus\mathcal{A}=M$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Darboux property)
+\series default
+\color inherit
+: An 
+\begin_inset Formula $f:A\to\bbr$
+\end_inset
+
+ satisfying for all 
+\begin_inset Formula $a,b\in A$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(a\right)<f\left(b\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left[f\left(a\right),f\left(b\right)\right]\subseteq f\left(\left[a,b\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be connected and let 
+\begin_inset Formula $f\in C\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ satisfies the Darboux property.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Theorem (Extreme value theorem) [Weierstrass 186?]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula ${\cal K}\subseteq\bbr^{n}$
+\end_inset
+
+ be compact and let 
+\begin_inset Formula $f\in C\left({\cal K},\bbr\right)$
+\end_inset
+
+, then there exist 
+\begin_inset Formula $x,y\in{\cal K}$
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f\left({\cal K}\right)=\left[f\left(x\right),f\left(y\right)\right]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Uniformly continuous function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula ${\cal M}\subseteq\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $f:{\cal M}\to\bbr^{n}$
+\end_inset
+
+ satisfying
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\forall\e>0.\exists\d>0.\forall x,y\in\mathcal{M}.\norm{x-y}<\d\implies\norm{f\left(x\right)-f\left(y\right)}<\e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim (Heine-Cantor theorem) [Heine 1872, Cantor 187?]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula ${\cal K}\subseteq\bbr^{n}$
+\end_inset
+
+ be compact and let 
+\begin_inset Formula $f\in C\left({\cal K},\bbr^{m}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is uniformly continuous.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Norm)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $L$
+\end_inset
+
+ be a finitely generated vector space over 
+\begin_inset Formula $\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\upsilon:L\to\bbr$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $a\in L$
+\end_inset
+
+ and for all 
+\begin_inset Formula $\lambda\in\bbr$
+\end_inset
+
+ we have
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\upsilon\left(a\right)\ge0\right)\land\left(\left(\upsilon\left(a\right)=0\right)\iff\left(a=0\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Homogeneity: 
+\begin_inset Formula $\upsilon\left(\lambda a\right)=\left|\lambda\right|\cdot\upsilon\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Triangle inequality: 
+\begin_inset Formula $\upsilon\left(a+b\right)\le\upsilon\left(a\right)+\upsilon\left(b\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\upsilon:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm, then there exists 
+\begin_inset Formula $c>0$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall x\in\bbr^{n}.\upsilon\left(x\right)\le c\norm x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\upsilon:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm, then 
+\begin_inset Formula $\upsilon\in C\left(\bbr^{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\upsilon:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm, then there exists 
+\begin_inset Formula $c>0$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall x\in\bbr^{n}.c\norm x\le\upsilon\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Equivalent norms)
+\series default
+\color inherit
+: Norms 
+\begin_inset Formula $\upsilon,\eta:\bbr^{n}\to\bbr$
+\end_inset
+
+ such that there exist 
+\begin_inset Formula $a,b>0$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $a\cdot\eta\le\upsilon\le b\cdot\eta$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Norm equivalence is an equivalence relation.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary (Equivalence of norms)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\upsilon:\bbr^{n}\to\bbr$
+\end_inset
+
+ be a norm, then 
+\begin_inset Formula $\upsilon,\norm{\cdot}$
+\end_inset
+
+ are equivalent.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\upsilon,\rho:\bbr^{n}\to\bbr$
+\end_inset
+
+ be norms and let 
+\begin_inset Formula $x\in\left(\bbr^{n}\right)^{\bbn}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\upsilon\left(x^{\left(k\right)}\right)\to0\right)\iff\left(\rho\left(x^{\left(k\right)}\right)\to0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (
+\begin_inset Formula $\ell_{p}$
+\end_inset
+
+ norm)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $p\in\bbn_{+}$
+\end_inset
+
+, define a norm 
+\begin_inset Formula $\norm{\cdot}_{p}:\bbr^{n}\to\bbr$
+\end_inset
+
+ by 
+\begin_inset Formula $\norm v_{p}=\left(\sum_{i=1}^{n}\left|v_{i}\right|^{p}\right)^{\frac{1}{p}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (
+\begin_inset Formula $\ell_{\infty}$
+\end_inset
+
+ norm)
+\series default
+\color inherit
+: Define a norm 
+\begin_inset Formula $\norm{\cdot}_{\infty}:\bbr^{n}\to\bbr$
+\end_inset
+
+ by 
+\begin_inset Formula $\norm v_{\infty}=\max_{1\le i\le n}\left|v_{i}\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Derivative of a curve)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma:\left[0,1\right]\to\bbr^{m}$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\left(0,1\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\gamma^{\prime}\left(a\right)=\lim_{h\to0}\frac{\gamma\left(a+h\right)-\gamma\left(a\right)}{h}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\gamma:\left[0,1\right]\to\bbr^{m}$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\left(0,1\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\gamma^{\prime}\left(a\right)=\left(\begin{smallmatrix}\gamma_{1}^{\prime}\left(a\right)\\
+\vdots\\
+\gamma_{m}^{\prime}\left(a\right)
+\end{smallmatrix}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Differentiable function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $a\in{\cal U}$
+\end_inset
+
+, then 
+\begin_inset Formula $f:{\cal U\to\bbr}$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $L\in\Hom\left(\bbr^{n},\bbr\right)$
+\end_inset
+
+ satisfying
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f\left(x\right)=f\left(a\right)+L\left(x-a\right)+o\left(\norm{x-a}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ be differentiable at 
+\begin_inset Formula $a\in{\cal U}$
+\end_inset
+
+, then 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in{\cal U}$
+\end_inset
+
+, then 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)\implies f\in C\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Gradient)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in{\cal U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:{\cal U\to\bbr}$
+\end_inset
+
+ be differentiable, then 
+\begin_inset Formula $\grad f\left(a\right)=\left[L\right]_{\text{st}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in{\cal U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:{\cal U\to\bbr}$
+\end_inset
+
+ be differentiable, then 
+\begin_inset Formula $\nabla f\left(a\right)=\grad f\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Partial derivative)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\partial f}{\partial x_{i}}\left(a\right)=\lim_{h\to0}\frac{f\left(a+hx_{i}\right)-f\left(a\right)}{h}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $f_{x_{i}}^{\prime}=\frac{\partial f}{\partial x_{i}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\partial f}{\partial x_{i}}\left(a\right)=\left(\nabla f\left(a\right)\right)_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\nabla f\left(a\right)=\left(\frac{\partial f}{\partial x_{1}}\left(a\right),\ldots,\frac{\partial f}{\partial x_{n}}\left(a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, then (
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+)
+\begin_inset Formula $\not\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $\frac{\partial f}{\partial x_{i}}\left(a\right)$
+\end_inset
+
+ exists for all 
+\begin_inset Formula $i$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Differentiable function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $a\in{\cal U}$
+\end_inset
+
+, then 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $L\in\Hom\left(\bbr^{n},\bbr^{m}\right)$
+\end_inset
+
+ satisfying
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f\left(x\right)=f\left(a\right)+L\left(x-a\right)+o\left(\norm{x-a}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in{\cal U}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f\in\mathcal{D}\left(a\right)\right)\iff\left(\forall i\in\left\{ 1\ldots m\right\} .f_{i}\in\mathcal{D}\left(a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Differential/Jacobian)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{D}_{f}\left(a\right)=\left(\begin{smallmatrix}-\nabla f_{1}\left(a\right)-\\
+\vdots\\
+-\nabla f_{m}\left(a\right)-
+\end{smallmatrix}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\mathcal{D}_{f}\left(a\right)\right)_{i,j}=\frac{\partial f_{i}}{\partial x_{j}}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f,g:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $c\in\bbr^{m}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f\in C\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $f,g\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $cf,f+g\in\mathcal{D}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(\forall x\in\mathcal{U}.f\left(x\right)=c\right)\implies\left(\forall x\in\mathcal{U}.\mathcal{D}_{f}\left(x\right)=0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $A\in M_{m\times n}\left(\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall x\in\mathcal{U}.f\left(x\right)=Ax+c\right)\implies\left(\forall x\in\mathcal{U}.\mathcal{D}_{f}\left(x\right)=A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Continuously differentiable function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, then 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\in\mathcal{D}\left(\mathcal{U}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{D}_{f}\in C\left(\mathcal{U}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ be continuously differentiable, then 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\forall i\in\left[m\right].\forall j\in\left[n\right].\frac{\partial f_{i}}{\partial x_{j}}\in C\left(\mathcal{U}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall i\in\left[m\right].\forall j\in\left[n\right].\frac{\partial f_{i}}{\partial x_{j}}\in C\left(\mathcal{U}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f\in\mathcal{D}\left(\mathcal{U}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall i\in\left[m\right].\forall j\in\left[n\right].\frac{\partial f_{i}}{\partial x_{j}}\in C\left(\mathcal{U}\right)\right)\iff\left(f\in C^{1}\left(\mathcal{U},\bbr^{m}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Directional derivative)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $v\in\bbs^{n-1}$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\partial f}{\partial v}\left(a\right)=\lim_{h\to0}\frac{f\left(a+hv\right)-f\left(a\right)}{h}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, let 
+\begin_inset Formula $v\in\bbs^{n-1}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\partial f}{\partial v}\left(a\right)=\nabla f\left(a\right)\cdot v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, let 
+\begin_inset Formula $v\in\bbs^{n-1}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\partial f}{\partial v}\left(a\right)=\mathcal{D}_{f}\left(a\right)\cdot v$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, then (
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+ is path-connected)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\mathcal{U}$
+\end_inset
+
+ is polygonally connected).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ and let 
+\begin_inset Formula $c\in\bbr^{m}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall x\in\mathcal{U}.f\left(x\right)=c\right)\impliedby\left(\forall x\in\mathcal{U}.\mathcal{D}_{f}\left(x\right)=0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ and let 
+\begin_inset Formula $c\in\bbr^{m}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall x\in\mathcal{U}.f\left(x\right)=c\right)\iff\left(\forall x\in\mathcal{U}.\mathcal{D}_{f}\left(x\right)=0\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+, let 
+\begin_inset Formula $A\in M_{m\times n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $c\in\bbr^{m}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall x\in\mathcal{U}.f\left(x\right)=Ax+c\right)\implies\left(\forall x\in\mathcal{U}.\mathcal{D}_{f}\left(x\right)=A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+, let 
+\begin_inset Formula $A\in M_{m\times n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $c\in\bbr^{m}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\forall x\in\mathcal{U}.f\left(x\right)=Ax+c\right)\iff\left(\forall x\in\mathcal{U}.\mathcal{D}_{f}\left(x\right)=A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $i\in\left\{ 1\ldots n\right\} $
+\end_inset
+
+ where 
+\begin_inset Formula $\frac{\partial f}{\partial x_{i}}$
+\end_inset
+
+ is differentiable, then 
+\begin_inset Formula $\frac{\partial\left(\frac{\partial f}{\partial x_{i}}\right)}{\partial x_{i}}=\frac{\partial^{2}f}{\partial x_{i}^{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Mixed derivative)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $i,j\in\left\{ 1\ldots n\right\} $
+\end_inset
+
+ where 
+\begin_inset Formula $\frac{\partial f}{\partial x_{j}}$
+\end_inset
+
+ is differentiable, then 
+\begin_inset Formula $\frac{\partial\left(\frac{\partial f}{\partial x_{j}}\right)}{\partial x_{i}}=\frac{\partial^{2}f}{\partial x_{i}\partial x_{j}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Remark
+\series default
+\color inherit
+: The notation above generalizes to a derivative of order 
+\begin_inset Formula $k$
+\end_inset
+
+ in the form 
+\begin_inset Formula $\frac{\partial^{k}f}{\partial x_{i_{1}}\ldots\partial x_{i_{k}}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem [Clairaut 1740, Schwarz 1873]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $i,j\in\left\{ 1\ldots n\right\} $
+\end_inset
+
+ such that 
+\begin_inset Formula $\frac{\partial f}{\partial x_{i}},\frac{\partial f}{\partial x_{j}}\in C^{1}\left(\mathcal{U}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $\frac{\partial^{2}f}{\partial x_{i}\partial x_{j}}\left(a\right)=\frac{\partial^{2}f}{\partial x_{j}\partial x_{i}}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $K\in\bbn^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|K\right|=\sum_{i=1}^{n}K_{i}$
+\end_inset
+
+ and 
+\begin_inset Formula $\partial x^{K}=\partial x_{1}^{K_{1}}\ldots\partial x_{n}^{K_{n}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $K\in\bbn^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\mathcal{D}_{f}\in C^{\left|K\right|-1}\left(\mathcal{U}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, then every permutation of the partial derivatives is 
+\begin_inset Formula $\frac{\partial^{\left|K\right|}f}{\partial x^{K}}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim (Submultiplicativity of the Frobenius norm)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in M_{m\times n}\left(\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $v\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\norm{Av}_{\text{st}}\le\norm A_{\text{st}}\cdot\norm v_{\text{st}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem (Chain rule)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+, 
+\begin_inset Formula $\mathcal{V}\subseteq\bbr^{m}$
+\end_inset
+
+ be domains, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\mathcal{V}$
+\end_inset
+
+, 
+\begin_inset Formula $g:\mathcal{V}\to\bbr^{k}$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $g\in\mathcal{D}\left(f\left(a\right)\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $g\circ f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{D}_{g\circ f}\left(a\right)=\mathcal{D}_{g}\left(f\left(a\right)\right)\cdot\mathcal{D}_{f}\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Graph of a function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma_{f}=\left\{ \left(x,y\right)\in\bbr^{n}\times\bbr\mid\left(x\in\mathcal{U}\right)\land\left(f\left(x\right)=y\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Definition (Level curve/surface)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $c\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\Pi_{c}=\left\{ x\in\mathcal{U}\mid f\left(x\right)=c\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Equation of the tangent plane to the graph of a function at a point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $y-f\left(a\right)=\sum_{i=1}^{n}\frac{\partial f}{\partial x_{i}}\left(a\right)\left(x_{i}-a_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Normal vector to the graph at a point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $N_{a}=\left(-\nabla f\left(a\right),1\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\in\mathcal{D}\left(a\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\nabla f\left(a\right)\perp\Pi_{f\left(a\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Extremum point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Local minimum point: 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that there exists a neighborhood 
+\begin_inset Formula $\mathcal{O}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall x\in\mathcal{O}.f\left(x\right)\ge f\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Local maximum point: 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that there exists a neighborhood 
+\begin_inset Formula $\mathcal{O}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall x\in\mathcal{O}.f\left(x\right)\le f\left(a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Theorem [Fermat 1679]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be an extremum, then 
+\begin_inset Formula $\nabla f\left(a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Extremum point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Local minimum point: 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $i\in\left[m\right]$
+\end_inset
+
+ we have that 
+\begin_inset Formula $a$
+\end_inset
+
+ is a local minimum point of 
+\begin_inset Formula $f_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Local maximum point: 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $i\in\left[m\right]$
+\end_inset
+
+ we have that 
+\begin_inset Formula $a$
+\end_inset
+
+ is a local maximum point of 
+\begin_inset Formula $f_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be an extremum, then 
+\begin_inset Formula $\mathcal{D}_{f}\left(a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Critical/stationary point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+, then 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\mathcal{D}_{f}\left(a\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f\in C^{k}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+, define 
+\begin_inset Formula $\mathcal{D}_{\left(a,b\right)}^{k}f=\sum_{\substack{V\in\bbn^{n}\\
+\left|V\right|=k
+}
+}{k \choose V_{1},\ldots,V_{n}}\prod_{i=1}^{n}\left(a_{i}-b_{i}\right)^{V_{i}}\frac{\partial^{k}}{\partial x^{V}}f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f\in C^{k}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{D}_{\left(a,b\right)}^{k}f=\left(\sum_{i=1}^{n}\left(a_{i}-b_{i}\right)\frac{\partial f}{\partial x_{i}}\right)^{k}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem [Taylor 1715]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\in C^{k+1}\left(\mathcal{U}\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}$
+\end_inset
+
+ be a convex neighborhood of 
+\begin_inset Formula $a$
+\end_inset
+
+ and let 
+\begin_inset Formula $x\in\mathcal{O}$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $c\in\left[x,a\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(x\right)=\sum_{i=0}^{k}\frac{1}{i!}\mathcal{D}_{\left(x,a\right)}^{i}f\left(a\right)+\frac{1}{\left(k+1\right)!}\mathcal{D}_{\left(x,a\right)}^{k+1}f\left(c\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Hessian)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+ be twice differentiable, then 
+\begin_inset Formula $\left(H_{f}\right)_{i,j}=f_{x_{i},x_{j}}^{\prime\prime}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f\in C^{2}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be critical and let 
+\begin_inset Formula $x\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left[x,a\right]\subseteq\mathcal{U}$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $c\in\left[x,a\right]$
+\end_inset
+
+ such that
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f\left(x\right)=f\left(a\right)+\frac{1}{2}\left(x-a\right)^{t}H_{f}\left(c\right)\left(x-a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f\in C^{2}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be critical, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $a$
+\end_inset
+
+ is a minimum point)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $H_{f}\left(a\right)$
+\end_inset
+
+ is positive definite).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $a$
+\end_inset
+
+ is a maximum point)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $H_{f}\left(a\right)$
+\end_inset
+
+ is negative definite).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $a$
+\end_inset
+
+ is not an extremum point)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+((none of the above cases)
+\begin_inset Formula $\land\left(\det\left(H_{f}\left(a\right)\right)\ne0\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary (Second partial derivative test)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{2}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f\in C^{2}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be critical, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $a$
+\end_inset
+
+ is a minimum point)
+\begin_inset Formula $\impliedby\left(\left(\det\left(H_{f}\left(a\right)\right)>0\right)\land\left(f_{x,x}^{\prime\prime}\left(a\right)>0\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $a$
+\end_inset
+
+ is a maximum point)
+\begin_inset Formula $\impliedby\left(\left(\det\left(H_{f}\left(a\right)\right)>0\right)\land\left(f_{x,x}^{\prime\prime}\left(a\right)<0\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $a$
+\end_inset
+
+ is not an extremum point)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+((none of the above cases)
+\begin_inset Formula $\land\left(\det\left(H_{f}\left(a\right)\right)\ne0\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Non-degenerate critical point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f\in C^{2}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+, then a critical 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\det\left(H_{f}\left(a\right)\right)\ne0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem (Implicit function theorem) [Cauchy 1831, Dini 1878]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{2}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $F\in C^{1}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $F\left(a\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $F_{y}^{\prime}\left(a\right)\ne0$
+\end_inset
+
+, then there exist open 
+\begin_inset Formula $I_{x},I_{y}\subseteq\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $a_{1}\in I_{x}$
+\end_inset
+
+ and 
+\begin_inset Formula $a_{2}\in I_{y}$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $f\in C^{1}\left(I_{x},I_{y}\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\left(x,y\right)\in I_{x}\times I_{y}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(F\left(x,y\right)=0\right)\iff\left(y=f\left(x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{2}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $F\in C^{1}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $F\left(a\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $F_{y}^{\prime}\left(a\right)\ne0$
+\end_inset
+
+, let 
+\begin_inset Formula $I_{x},I_{y}\subseteq\bbr$
+\end_inset
+
+ be open such that 
+\begin_inset Formula $a_{1}\in I_{x}$
+\end_inset
+
+ and 
+\begin_inset Formula $a_{2}\in I_{y}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C^{1}\left(I_{x},I_{y}\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\left(x,y\right)\in I_{x}\times I_{y}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(F\left(x,y\right)=0\right)\iff\left(y=f\left(x\right)\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f^{\prime}\left(x\right)=-\frac{F_{x}^{\prime}\left(x,f\left(x\right)\right)}{F_{y}^{\prime}\left(x,f\left(x\right)\right)}$
+\end_inset
+
+ on 
+\begin_inset Formula $I_{x}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{2}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $F\in C^{k}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $F\left(a\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $F_{y}^{\prime}\left(a\right)\ne0$
+\end_inset
+
+, let 
+\begin_inset Formula $I_{x},I_{y}\subseteq\bbr$
+\end_inset
+
+ be open such that 
+\begin_inset Formula $a_{1}\in I_{x}$
+\end_inset
+
+ and 
+\begin_inset Formula $a_{2}\in I_{y}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C^{1}\left(I_{x},I_{y}\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\left(x,y\right)\in I_{x}\times I_{y}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(F\left(x,y\right)=0\right)\iff\left(y=f\left(x\right)\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f\left(x\right)\in C^{k}\left(I_{x},I_{y}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n+1}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $F\in C^{k}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $F\left(a\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $F_{x_{n+1}}^{\prime}\left(a\right)\ne0$
+\end_inset
+
+, then there exist open 
+\begin_inset Formula $I_{x_{1}},\ldots,I_{x_{n}},I_{y}\subseteq\bbr$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $a_{i}\in I_{x_{i}}$
+\end_inset
+
+ and 
+\begin_inset Formula $a_{n+1}\in I_{y}$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $f\in C^{k}\left(\prod_{i=1}^{n}I_{x_{i}},I_{y}\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\left(x,y\right)\in\left(\prod_{i=1}^{n}I_{x_{i}}\right)\times I_{y}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(F\left(x,y\right)=0\right)\iff\left(y=f\left(x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n+1}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $F\in C^{1}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $F\left(a\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $F_{x_{n+1}}^{\prime}\left(a\right)\ne0$
+\end_inset
+
+, let 
+\begin_inset Formula $I_{x_{1}},\ldots,I_{x_{n}},I_{y}\subseteq\bbr$
+\end_inset
+
+ be open such that for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $a_{i}\in I_{x_{i}}$
+\end_inset
+
+ and 
+\begin_inset Formula $a_{n+1}\in I_{y}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C^{1}\left(\prod_{i=1}^{n}I_{x_{i}},I_{y}\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\left(x,y\right)\in\left(\prod_{i=1}^{n}I_{x_{i}}\right)\times I_{y}$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(F\left(x,y\right)=0\right)\iff\left(y=f\left(x\right)\right)$
+\end_inset
+
+, then for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $\frac{\partial f}{\partial x_{i}}\left(x\right)=-\frac{F_{x_{i}}^{\prime}\left(x,f\left(x\right)\right)}{F_{y}^{\prime}\left(x,f\left(x\right)\right)}$
+\end_inset
+
+ on 
+\begin_inset Formula $\prod_{i=1}^{n}I_{x_{i}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n+m}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $F\in C^{1}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $\underset{{\scriptscriptstyle {\color{lightgray}m\times\left(n+m\right)}}}{\mathcal{D}_{F}\left(a\right)}=\left(\underset{{\scriptscriptstyle {\color{lightgray}m\times n}}}{F_{x}^{\prime}\left(a\right)},\underset{{\scriptscriptstyle {\color{lightgray}m\times m}}}{F_{y}^{\prime}\left(a\right)}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem (General implicit function theorem) [Cauchy 1831, Dini 1878]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n+m}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $F\in C^{k}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $F\left(a\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $F_{y}^{\prime}\left(a\right)$
+\end_inset
+
+ is invertible, then there exist open 
+\begin_inset Formula $I_{x_{1}},\ldots,I_{x_{n}},I_{y_{1}}\ldots I_{y_{m}}\subseteq\bbr$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $a_{i}\in I_{x_{i}}$
+\end_inset
+
+ and for all 
+\begin_inset Formula $j\in\left[m\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $a_{j+n}\in I_{y_{j}}$
+\end_inset
+
+ and there exists 
+\begin_inset Formula $f\in C^{k}\left(\prod_{i=1}^{n}I_{x_{i}},\prod_{j=1}^{m}I_{y_{j}}\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\left(x,y\right)\in\left(\prod_{i=1}^{n}I_{x_{i}}\right)\times\left(\prod_{j=1}^{m}I_{y_{j}}\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(F\left(x,y\right)=0\right)\iff\left(y=f\left(x\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n+m}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $F\in C^{k}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $F\left(a\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $F_{y}^{\prime}\left(a\right)$
+\end_inset
+
+ is invertible, let
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $I_{x_{1}},\ldots,I_{x_{n}},I_{y_{1}}\ldots I_{y_{m}}\subseteq\bbr$
+\end_inset
+
+ be open such that for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $a_{i}\in I_{x_{i}}$
+\end_inset
+
+ and for all 
+\begin_inset Formula $j\in\left[m\right]$
+\end_inset
+
+ we have 
+\begin_inset Formula $a_{j+n}\in I_{y_{j}}$
+\end_inset
+
+ and let
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $f\in C^{k}\left(\prod_{i=1}^{n}I_{x_{i}},\prod_{j=1}^{m}I_{y_{j}}\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\left(x,y\right)\in\left(\prod_{i=1}^{n}I_{x_{i}}\right)\times\left(\prod_{j=1}^{m}I_{y_{j}}\right)$
+\end_inset
+
+ we have 
+\begin_inset Formula $\left(F\left(x,y\right)=0\right)\iff\left(y=f\left(x\right)\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\mathcal{D}_{f}\left(x\right)=-F_{y}^{\prime}\left(x,f\left(x\right)\right)^{-1}\cdot F_{x}^{\prime}\left(x,f\left(x\right)\right)$
+\end_inset
+
+ on 
+\begin_inset Formula $\prod_{i=1}^{n}I_{x_{i}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $F\in C^{1}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ such that 
+\begin_inset Formula $F\left(a\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\nabla F\left(a\right)\ne0$
+\end_inset
+
+, then the equation of the tangent plane to the surface 
+\begin_inset Formula $\left\{ F=0\right\} $
+\end_inset
+
+ is 
+\begin_inset Formula $\sum_{i=1}^{n}F_{x_{i}}^{\prime}\left(a\right)\left(x_{i}-a_{i}\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Diffeomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U},\mathcal{V}\subseteq\bbr^{n}$
+\end_inset
+
+, then an invertible 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\mathcal{V}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $f^{-1}\in C^{1}\left(\mathcal{V},\mathcal{U}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (
+\begin_inset Formula $C^{k}$
+\end_inset
+
+ diffeomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U},\mathcal{V}\subseteq\bbr^{n}$
+\end_inset
+
+, then an invertible 
+\begin_inset Formula $f\in C^{k}\left(\mathcal{U},\mathcal{V}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $f^{-1}\in C^{k}\left(\mathcal{V},\mathcal{U}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem (Inverse function theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C^{k}\left(\mathcal{U},\bbr^{n}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\mathcal{D}_{f}\left(a\right)$
+\end_inset
+
+ is invertible, then there exists a neighborhood 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ such that 
+\begin_inset Formula $f$
+\end_inset
+
+ is a diffeomorphism on 
+\begin_inset Formula $\mathcal{O}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, let 
+\begin_inset Formula $f\in C^{k}\left(\mathcal{U},\bbr^{n}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\mathcal{D}_{f}\left(a\right)$
+\end_inset
+
+ is invertible and let 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}$
+\end_inset
+
+ be a neighborhood of 
+\begin_inset Formula $a$
+\end_inset
+
+ such that 
+\begin_inset Formula $f$
+\end_inset
+
+ is a diffeomorphism, then 
+\begin_inset Formula $\mathcal{D}_{f^{-1}}\left(f\left(x\right)\right)=\mathcal{D}_{f}\left(x\right)^{-1}$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{O}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U},\mathcal{V}\subseteq\bbr^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $A\subseteq\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\mathcal{U}\to\mathcal{V}$
+\end_inset
+
+ be a diffeomorphism, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $A$
+\end_inset
+
+ is open)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(A\right)$
+\end_inset
+
+ is open).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $A$
+\end_inset
+
+ is closed)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(A\right)$
+\end_inset
+
+ is closed).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $A$
+\end_inset
+
+ is compact)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\left(A\right)$
+\end_inset
+
+ is compact).
+\end_layout
+
+\begin_layout Itemize
+If 
+\begin_inset Formula $\partial A\subseteq\mathcal{U}$
+\end_inset
+
+, then 
+\begin_inset Formula $\partial\left(f\left(A\right)\right)=f\left(\partial A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Definition (Open function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, then 
+\begin_inset Formula $f:\mathcal{U}\to\bbr^{m}$
+\end_inset
+
+ satisfying for every open 
+\begin_inset Formula $\widetilde{\mathcal{U}}\subseteq\mathcal{U}$
+\end_inset
+
+ we have that 
+\begin_inset Formula $f\left(\widetilde{\mathcal{U}}\right)$
+\end_inset
+
+ is open.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem (Open mapping theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\rank\left(\mathcal{D}_{f}\left(a\right)\right)=m$
+\end_inset
+
+, then there exists a neighborhood 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ such that 
+\begin_inset Formula $f$
+\end_inset
+
+ is open on 
+\begin_inset Formula $\mathcal{O}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Constrained critical point)
+\series default
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in C^{1}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $g\left(a\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\nabla f\left(a\right)\in\sp\left\{ \nabla g_{i}\left(a\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Lagrange multipliers theorem) [Lagrange 1788]
+\series default
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $g\in C^{1}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $g\left(a\right)=0$
+\end_inset
+
+ and 
+\begin_inset Formula $\left\{ \nabla g_{i}\left(a\right)\right\} $
+\end_inset
+
+ is linearly independent and there exists a neighborhood 
+\begin_inset Formula $\O\subseteq\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ such that 
+\begin_inset Formula $a$
+\end_inset
+
+ is an extremum in the set 
+\begin_inset Formula $\sols\left(g\right)\cap\O$
+\end_inset
+
+, then 
+\begin_inset Formula $a$
+\end_inset
+
+ is a critical point of 
+\begin_inset Formula $f$
+\end_inset
+
+ under the constraint 
+\begin_inset Formula $g=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Lagrange function)
+\series default
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $g\in C^{1}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+, define 
+\begin_inset Formula $L\in C^{1}\left(\mathcal{U}\times\bbr^{m},\bbr\right)$
+\end_inset
+
+ by 
+\begin_inset Formula $L\left(x_{1}\ldots x_{n},\lambda_{1},\ldots\lambda_{m}\right)=f\left(x_{1}\ldots x_{n}\right)-\sum_{i=1}^{m}\lambda_{i}g_{i}\left(x_{1}\ldots x_{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $g\in C^{1}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+, then (
+\begin_inset Formula $a$
+\end_inset
+
+ is a critical point of 
+\begin_inset Formula $f$
+\end_inset
+
+ under the constraint 
+\begin_inset Formula $g=0$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(there exists 
+\begin_inset Formula $\lambda\in\bbr^{m}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left(a,\lambda\right)$
+\end_inset
+
+ is a critical point of 
+\begin_inset Formula $L$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Rank of a function)
+\series default
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\rank\left(f\left(a\right)\right)=\rank\left(\mathcal{D}_{f}\left(a\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Constant rank theorem)
+\series default
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C^{1}\left(\mathcal{U},\bbr^{m}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\forall x\in\mathcal{U}.\rank\left(f\left(x\right)\right)=k$
+\end_inset
+
+, then there exists a neighborhood 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+, there exists a neighborhood 
+\begin_inset Formula $\mathcal{V}\subseteq\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $f\left(a\right)$
+\end_inset
+
+, there exist diffeomorphisms 
+\begin_inset Formula $\varphi:\mathcal{O}\to\bbr^{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $\psi:\mathcal{V}\to\bbr^{m}$
+\end_inset
+
+ and there exists a neighborhood 
+\begin_inset Formula $\mathcal{W}\subseteq\varphi\left(\mathcal{O}\right)$
+\end_inset
+
+ of 
+\begin_inset Formula $\varphi\left(a\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left(\psi\circ f\circ\varphi^{-1}\right)\left(x\right)=\left(x_{1},\ldots,x_{k},0,\ldots,0\right)$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{W}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma [Hadamard 18??]
+\series default
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a convex neighborhood of 
+\begin_inset Formula $0$
+\end_inset
+
+, let 
+\begin_inset Formula $p\ge1$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in C^{p}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\left(0\right)=0$
+\end_inset
+
+, then there exists 
+\begin_inset Formula $g\in C^{p-1}\left(\mathcal{U},\bbr^{n}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $g\left(0\right)=\nabla f\left(0\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $f\left(x\right)=\sum_{i=1}^{n}x_{i}g\left(x\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Lemma [Morse 1925]
+\series default
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain, let 
+\begin_inset Formula $f\in C^{3}\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\mathcal{U}$
+\end_inset
+
+ be a non-degenerate critical point, then there exists a neighborhood 
+\begin_inset Formula $\mathcal{O}\subseteq\mathcal{U}$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ and a neighborhood 
+\begin_inset Formula $\mathcal{V}\subseteq\bbr^{n}$
+\end_inset
+
+ of 
+\begin_inset Formula $0$
+\end_inset
+
+ and a diffeomorphism 
+\begin_inset Formula $g:\mathcal{O}\to\bbr^{n}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left(f\circ g\right)\left(x\right)-f\left(a\right)=\sum_{i=1}^{k}x_{i}^{2}-\sum_{i=k+1}^{n}x_{i}^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Closed box)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $P_{a,b}=\left\{ x\in\bbr^{n}\mid\forall j\in\left[n\right].a_{j}\le x_{j}\le b_{j}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Degenerate box)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\exists i\in\left[n\right].a_{i}=b_{i}$
+\end_inset
+
+, then 
+\begin_inset Formula $P_{a,b}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Partition)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+ and for all 
+\begin_inset Formula $i\in\left[n\right]$
+\end_inset
+
+ let 
+\begin_inset Formula $\left\{ t_{i}^{0},\ldots,t_{i}^{\ell_{i}}\right\} $
+\end_inset
+
+ be a partition of 
+\begin_inset Formula $\left[a_{i},b_{i}\right]$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ \prod_{i=1}^{n}\left[t_{i}^{m_{i}},t_{i}^{m_{i}+1}\right]\mid\forall i\in\left[n\right].m_{i}\in\left\{ 0,\ldots,\ell_{i}-1\right\} \right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Measure/volume of a box)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $V\left(P_{a,b}\right)=\vol\left(P_{a,b}\right)=\prod_{i=1}^{n}\left(b_{i}-a_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\left\{ A_{1},\ldots,A_{k}\right\} $
+\end_inset
+
+ be a partition of 
+\begin_inset Formula $P$
+\end_inset
+
+, then 
+\begin_inset Formula $\vol\left(P\right)=\sum_{i=1}^{k}\vol\left(A_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $P_{a,b}$
+\end_inset
+
+ is a degenerate box, then 
+\begin_inset Formula $\vol\left(P_{a,b}\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Riemann sum)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $\Pi=\left\{ A_{1},\ldots,A_{k}\right\} $
+\end_inset
+
+ be a partition and let 
+\begin_inset Formula $x^{\left(j\right)}\in A_{j}$
+\end_inset
+
+, then 
+\begin_inset Formula $S\left(f,\Pi,\left\{ x^{\left(i\right)}\right\} \right)=\sum_{j=1}^{k}f\left(x^{\left(j\right)}\right)\vol\left(A_{j}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Diameter of a set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $d\left(M\right)=\sup_{x,y\in M}\norm{x-y}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Mesh)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\Pi=\left\{ A_{1},\ldots,A_{k}\right\} $
+\end_inset
+
+ be a partition, then 
+\begin_inset Formula $\lambda\left(\Pi\right)=\max_{1\le i\le k}d\left(A_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Riemann integrability)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box and let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{P}f\left(x\right)\text{d}x=\lim_{\lambda\left(\Pi\right)\to0}S\left(f,\Pi,x^{\left(j\right)}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box and let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be Riemann integrable, then 
+\begin_inset Formula $f\in R\left(P\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box and let 
+\begin_inset Formula $f\in R\left(P\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f$
+\end_inset
+
+ is bounded on 
+\begin_inset Formula $P$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Upper Darboux sum)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box, let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded and let 
+\begin_inset Formula $\Pi=\left\{ P_{1},\ldots,P_{k}\right\} $
+\end_inset
+
+ be a partition, then 
+\begin_inset Formula $\overline{S}\left(f,\Pi\right)=\sum_{j=1}^{k}\sup_{P_{j}}\left(f\right)\vol\left(P_{j}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Lower Darboux sum)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box, let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded and let 
+\begin_inset Formula $\Pi=\left\{ P_{1},\ldots,P_{k}\right\} $
+\end_inset
+
+ be a partition, then 
+\begin_inset Formula $\underline{S}\left(f,\Pi\right)=\sum_{j=1}^{k}\inf_{P_{j}}\left(f\right)\vol\left(P_{j}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box, let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded, let 
+\begin_inset Formula $\Pi$
+\end_inset
+
+ be a partition and let 
+\begin_inset Formula $x^{\left(j\right)}$
+\end_inset
+
+ be sample points, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\underline{S}\left(f,\Pi\right)\le S\left(f,\Pi,\left\{ x^{\left(i\right)}\right\} \right)\le\overline{S}\left(f,\Pi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box, let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded and let 
+\begin_inset Formula $\Pi_{1}\subseteq\Pi_{2}$
+\end_inset
+
+ be partitions, then 
+\begin_inset Formula $\underline{S}\left(f,\Pi_{1}\right)\le\underline{S}\left(f,\Pi_{2}\right)\le\overline{S}\left(f,\Pi_{2}\right)\le\overline{S}\left(f,\Pi_{1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box, let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded and let 
+\begin_inset Formula $\Pi_{1},\Pi_{2}$
+\end_inset
+
+ be partitions, then 
+\begin_inset Formula $\underline{S}\left(f,\Pi_{1}\right)\le\overline{S}\left(f,\Pi_{2}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Upper Darboux integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box and let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded, then 
+\begin_inset Formula $\overline{I}\left(f\right)=\inf_{\Pi\text{ a partition}}\overline{S}\left(f,\Pi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Lower Darboux integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box and let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded, then 
+\begin_inset Formula $\underline{I}\left(f\right)=\sup_{\Pi\text{ a partition}}\underline{S}\left(f,\Pi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box, let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded and let 
+\begin_inset Formula $\Pi$
+\end_inset
+
+ be a partition, then 
+\begin_inset Formula $\underline{S}\left(f,\Pi\right)\le\underline{I}\left(f\right)\le\overline{I}\left(f\right)\le\overline{S}\left(f,\Pi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim (Darboux's criterion) [Darboux 1875]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box and let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded, then 
+\begin_inset Formula $\left(\underline{I}\left(f\right)=\overline{I}\left(f\right)\right)\iff\left(f\in R\left(P\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box and let 
+\begin_inset Formula $f\in R\left(P\right)$
+\end_inset
+
+ be bounded, then 
+\begin_inset Formula $\int_{P}f=\underline{I}\left(f\right)=\overline{I}\left(f\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $a,b\in\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\lambda>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\vol\left(P_{\lambda a,\lambda b}\right)=\lambda^{n}\vol\left(P_{a,b}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P_{1}\ldots P_{n}$
+\end_inset
+
+ be boxes such that for all 
+\begin_inset Formula $i\ne j$
+\end_inset
+
+ we have 
+\begin_inset Formula $\text{int}\left(P_{i}\right)\cap\text{int}\left(P_{j}\right)=\emptyset$
+\end_inset
+
+ and 
+\begin_inset Formula $\bigcup_{i=1}^{n}P_{i}$
+\end_inset
+
+ is a box, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\vol\left(\bigcup_{i=1}^{n}P_{i}\right)=\sum_{i=1}^{n}\vol\left(P_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P_{1}\ldots P_{n}$
+\end_inset
+
+ be boxes and let 
+\begin_inset Formula $P\subseteq\bigcup_{i=1}^{n}P_{i}$
+\end_inset
+
+ be a box, then 
+\begin_inset Formula $\vol\left(P\right)\le\sum_{i=1}^{n}\vol\left(P_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P_{1},P_{2}$
+\end_inset
+
+ be boxes, then 
+\begin_inset Formula $P_{1}\cap P_{2}$
+\end_inset
+
+ is a box.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P$
+\end_inset
+
+ be a box, then 
+\begin_inset Formula $\vol\left(P\backslash\text{int}\left(P\right)\right)=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Definition (Null set)
+\series default
+\color inherit
+: An 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ there exist boxes 
+\begin_inset Formula $\left\{ P_{i}\right\} _{i=0}^{\infty}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $E\subseteq\bigcup_{i=0}^{\infty}P_{i}$
+\end_inset
+
+ and 
+\begin_inset Formula $\sum_{i=0}^{\infty}\vol\left(P_{i}\right)<\e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $\mathcal{N}\left(\bbr^{n}\right)=\left\{ E\subseteq\bbr^{n}\mid E\text{ is null}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\emptyset\in\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left\{ a\right\} \in\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left\{ E_{i}\right\} _{i=0}^{\infty}$
+\end_inset
+
+ be null, then 
+\begin_inset Formula $\bigcup_{i=0}^{\infty}E_{i}\in\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+, then (
+\begin_inset Formula $E$
+\end_inset
+
+ is null)
+\begin_inset Formula $\iff$
+\end_inset
+
+(for all 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ there exist boxes 
+\begin_inset Formula $\left\{ P_{i}\right\} _{i=0}^{\infty}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $E\subseteq\bigcup_{i=0}^{\infty}\text{int}\left(P_{i}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\sum_{i=0}^{\infty}\vol\left(P_{i}\right)<\e$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color blue
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\in\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+ be compact, then for all 
+\begin_inset Formula $\e>0$
+\end_inset
+
+ there exist boxes 
+\begin_inset Formula $\left\{ P_{i}\right\} _{i=0}^{n}$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $E\subseteq\bigcup_{i=0}^{n}\text{int}\left(P_{i}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\sum_{i=0}^{n}\vol\left(P_{i}\right)<\e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\in\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $A\subseteq E$
+\end_inset
+
+, then 
+\begin_inset Formula $A\in\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbq^{n}\in\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $P\subseteq\bbr^{n}$
+\end_inset
+
+ be a non-degenerate box, then 
+\begin_inset Formula $P\notin\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M\subseteq\bbr^{n}$
+\end_inset
+
+ such that there exists an interior point, then 
+\begin_inset Formula $M\notin\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $M\in\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{int}\left(M\right)=\emptyset$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{n}$
+\end_inset
+
+ be a box and let 
+\begin_inset Formula $f\in C\left(P,\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma_{f}\in\mathcal{N}\left(\bbr^{n+1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be open and let 
+\begin_inset Formula $f\in C\left(\mathcal{U},\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma_{f}\in\mathcal{N}\left(\bbr^{n+1}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be open, then there exist cubes 
+\begin_inset Formula $\left\{ C_{i}\right\} _{i=0}^{\infty}$
+\end_inset
+
+ with side length 
+\begin_inset Formula $2^{-e_{i}}$
+\end_inset
+
+ for 
+\begin_inset Formula $e_{i}\in\bbn$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $i\ne j$
+\end_inset
+
+ we have 
+\begin_inset Formula $\text{int}\left(C_{i}\right)\cap\text{int}\left(C_{j}\right)=\emptyset$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{U}=\bigcup_{i=0}^{\infty}C_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Corollary
+\series default
+\color inherit
+: 
+\begin_inset Formula $\bbs^{n-1}\in\mathcal{N}\left(\bbr^{n}\right)$
+\end_inset
+
+, the Cantor set is null.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Oscillation of a function at a point)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:A\to\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\omega\left(f,a\right)=\lim_{\d\to0^{+}}\omega\left(f,B_{\d}\left(a\right)\cap A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+, let 
+\begin_inset Formula $a\in A$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:A\to\bbr$
+\end_inset
+
+, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous at 
+\begin_inset Formula $a$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $\omega\left(f,a\right)=0$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Lemma [Cantor 18??]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $K\subseteq\bbr^{n}$
+\end_inset
+
+ be compact, let 
+\begin_inset Formula $M>0$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:K\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall k\in K.\omega\left(f,k\right)\le M$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\forall x\in K.\forall\e>0.\exists\d>0.\omega\left(f,B_{\d}\left(x\right)\cap K\right)<M+\e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color red
+Definition (Almost everywhere)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\psi$
+\end_inset
+
+ be a predicate, then we say that 
+\begin_inset Quotes eld
+\end_inset
+
+\begin_inset Formula $\psi$
+\end_inset
+
+ holds almost everywhere on 
+\begin_inset Formula $A$
+\end_inset
+
+\begin_inset Quotes erd
+\end_inset
+
+ if there exists a null 
+\begin_inset Formula $E\subseteq A$
+\end_inset
+
+ such that 
+\begin_inset Formula $\psi$
+\end_inset
+
+ holds for all 
+\begin_inset Formula $x\in A\backslash E$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{n}$
+\end_inset
+
+ be a closed box, let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded and let 
+\begin_inset Formula $\e>0$
+\end_inset
+
+, then 
+\begin_inset Formula $B_{f,\e}=\left\{ x\in P\mid\omega\left(f,x\right)\ge\e\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{n}$
+\end_inset
+
+ be a closed box, let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded and let 
+\begin_inset Formula $\e>0$
+\end_inset
+
+, then 
+\begin_inset Formula $B_{f,\e}$
+\end_inset
+
+ is compact.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Lemma
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{n}$
+\end_inset
+
+ be a closed box, let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded, let 
+\begin_inset Formula $\Pi$
+\end_inset
+
+ be a partition and let 
+\begin_inset Formula $k\in\bbn_{+}$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\left\{ A\in\Pi\mid\left(A\cap B_{f,\frac{1}{k}}\ne\emptyset\right)\land\left(\omega\left(f,A\right)\ge\frac{1}{2k}\right)\right\} $
+\end_inset
+
+ is a cover of 
+\begin_inset Formula $B_{f,\frac{1}{k}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim (Lebesgue's criterion for Riemann integrability on a box) [Lebesgue 1902]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{n}$
+\end_inset
+
+ be a closed box and let 
+\begin_inset Formula $f:P\to\bbr$
+\end_inset
+
+ be bounded, then (
+\begin_inset Formula $f$
+\end_inset
+
+ is continuous almost everywhere on 
+\begin_inset Formula $P$
+\end_inset
+
+)
+\begin_inset Formula $\iff$
+\end_inset
+
+(
+\begin_inset Formula $f\in R\left(P\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Jordan measurable set)
+\series default
+\color inherit
+: A bounded 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\partial E$
+\end_inset
+
+ is null.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E_{1},E_{2}\subseteq\bbr^{n}$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\partial E_{1}$
+\end_inset
+
+ is closed.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\partial\left(E_{1}\backslash E_{2}\right),\partial\left(E_{1}\cup E_{2}\right),\partial\left(E_{1}\cap E_{2}\right)\subseteq\partial E_{1}\cup\partial E_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Notation
+\series default
+\color inherit
+: 
+\begin_inset Formula $J\left(\bbr^{n}\right)=\left\{ E\subseteq\bbr^{n}\mid E\text{ is Jordan measurable}\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\in J$
+\end_inset
+
+, then 
+\begin_inset Formula $A\backslash B,A\cup B,A\cap B\in J$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Characteristic/indicator function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\chi_{A}:\bbr^{n}\to\left\{ 0,1\right\} $
+\end_inset
+
+ defined by 
+\begin_inset Formula $\chi_{A}\left(x\right)=\left\{ \begin{smallmatrix}1 &  & x\in A\\
+0 &  & x\notin A
+\end{smallmatrix}\right.$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\chi_{A}\in C\left(\text{int}\left(A\right)\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\chi_{A}\in C\left(\bbr^{n}\backslash A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Riemann integrability)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{n}$
+\end_inset
+
+ be a closed box, let 
+\begin_inset Formula $A\subseteq P$
+\end_inset
+
+ be bounded and let 
+\begin_inset Formula $f:\bbr^{n}\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $f\cdot\chi_{A}\in R\left(P\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{A}f=\int_{P}f\cdot\chi_{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+ be bounded, let 
+\begin_inset Formula $P_{1},P_{2}\subseteq\bbr^{n}$
+\end_inset
+
+ be closed boxes such that 
+\begin_inset Formula $A\subseteq P_{1},P_{2}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:\bbr^{n}\to\bbr$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\left(f\cdot\chi_{A}\in R\left(P_{1}\right)\right)\iff\left(f\cdot\chi_{A}\in R\left(P_{2}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\int_{P_{1}}f\cdot\chi_{A}=\int_{P_{2}}f\cdot\chi_{A}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Definition (Measure/volume of a Jordan measurable set)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in J\left(\bbr^{n}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $V\left(A\right)=\vol\left(A\right)=\int_{A}\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $f,g\in R\left(A\right)$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+Let 
+\begin_inset Formula $a,b\in\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $af+bg\in R\left(A\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\int_{A}\left(af+bg\right)=a\int_{A}f+b\int_{A}g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $f\ge0$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{A}f\ge0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $f\ge g$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{A}f\ge\int_{A}g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Assume that 
+\begin_inset Formula $m\le f\le M$
+\end_inset
+
+, then 
+\begin_inset Formula $m\vol\left(A\right)\le\int_{A}f\le M\vol\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in R\left(A\right)\cap R\left(B\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $f\in R\left(A\cap B\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $f\in R\left(A\cup B\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\vol\left(A\cap B\right)=0$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in R\left(A\cup B\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{A\cup B}f=\int_{A}f+\int_{B}f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem (Mean value theorem for integrals)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f\in C\left(A,\bbr\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\exists c\in A.\int_{A}f=f\left(c\right)\vol\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in R\left(A\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left|f\right|\in R\left(A\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\left|\int_{A}f\right|\le\int_{A}\left|f\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $f,g\in R\left(A\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $f=g$
+\end_inset
+
+ almost everywhere on 
+\begin_inset Formula $A$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{A}f=\int_{A}g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color green
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in R\left(\overline{A}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{\text{int}\left(A\right)}f=\int_{A}f=\int_{\overline{A}}f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{k}\in J\left(\bbr^{n}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\bigcup_{i=1}^{k}A_{i},\bigcap_{i=1}^{k}A_{i}\in J\left(\bbr^{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A_{1}\ldots A_{k}\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ such that for all 
+\begin_inset Formula $i\ne j$
+\end_inset
+
+ we have 
+\begin_inset Formula $\vol\left(A_{i}\cap A_{j}\right)=0$
+\end_inset
+
+, then 
+\begin_inset Formula $\vol\left(\bigcup_{i=1}^{k}A_{i}\right)=\sum_{i=1}^{k}\vol\left(A_{i}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(A\in J\left(\bbr^{n}\right)\right)\iff\left(A+a\in J\left(\bbr^{n}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $a\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\vol\left(A\right)=\vol\left(A+a\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem (Uniqueness of the volume function)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\nu:J\left(\bbr^{n}\right)\to\bbr_{\ge0}$
+\end_inset
+
+ be additive and translation-invariant such that 
+\begin_inset Formula $\nu\left(\left[0,1\right]^{n}\right)=1$
+\end_inset
+
+, then 
+\begin_inset Formula $\nu=\vol$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T\in\Hom\left(\bbr^{n}\right)$
+\end_inset
+
+ be orthogonal and let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+ be bounded, then 
+\begin_inset Formula $T\left(A\right)$
+\end_inset
+
+ is bounded.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T\in\Hom\left(\bbr^{n}\right)$
+\end_inset
+
+ be orthogonal and let 
+\begin_inset Formula $A\subseteq\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $T\left(\partial A\right)=\partial\left(T\left(A\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T\in\Hom\left(\bbr^{n}\right)$
+\end_inset
+
+ be orthogonal and let 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+ be null and bounded, then 
+\begin_inset Formula $T\left(E\right)$
+\end_inset
+
+ is null and bounded.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $T\in\Hom\left(\bbr^{n}\right)$
+\end_inset
+
+ be orthogonal and let 
+\begin_inset Formula $A\in J\left(\bbr^{n}\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $T\left(A\right)\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\vol\left(T\left(A\right)\right)=\vol\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color magenta
+Theorem [Fubini 1907]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{n}$
+\end_inset
+
+, 
+\begin_inset Formula $Q\subseteq\bbr^{m}$
+\end_inset
+
+ be boxes and let 
+\begin_inset Formula $f\in R\left(P\times Q\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\iintop_{P\times Q}f$
+\end_inset
+
+ exists, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\int_{P}\int_{Q}f\left(x,y\right)\text{d}y\text{d}x,\int_{Q}\int_{P}f\left(x,y\right)\text{d}x\text{d}y$
+\end_inset
+
+ exist and in particular 
+\begin_inset Formula $\iintop_{P\times Q}f=\int_{P}\int_{Q}f\left(x,y\right)\text{d}y\text{d}x=\int_{Q}\int_{P}f\left(x,y\right)\text{d}x\text{d}y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $P\subseteq\bbr^{n}$
+\end_inset
+
+, 
+\begin_inset Formula $Q\subseteq\bbr^{m}$
+\end_inset
+
+ be boxes and let 
+\begin_inset Formula $f\in R\left(P\times Q\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\intop_{Q}f\left(a,y\right)\text{d}y$
+\end_inset
+
+ exists for almost all 
+\begin_inset Formula $a\in P$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $B\subseteq\bbr^{n-1}$
+\end_inset
+
+ be bounded, let 
+\begin_inset Formula $\varphi_{1},\varphi_{2}:B\to\bbr$
+\end_inset
+
+, let 
+\begin_inset Formula $A=\left\{ \left(x,y\right)\in B\times\bbr\mid\varphi_{1}\left(x\right)\le y\le\varphi_{2}\left(x\right)\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in R\left(A\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\intop_{A}f=\intop_{B}\intop_{\varphi_{1}\left(x\right)}^{\varphi_{2}\left(x\right)}f\left(x,y\right)\text{d}y\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Corollary (Cavalieri's principle) [Cavalieri 1635]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\prod_{i=1}^{n}P_{i}$
+\end_inset
+
+ be a box such that 
+\begin_inset Formula $A\subseteq\prod_{i=1}^{n}P_{i}$
+\end_inset
+
+, then 
+\begin_inset Formula $A\cap\left(\bbr^{n-1}\times\left\{ y\right\} \right)\in J\left(\bbr^{n-1}\right)$
+\end_inset
+
+ for almost all 
+\begin_inset Formula $y\in P_{n}$
+\end_inset
+
+ and in particular 
+\begin_inset Formula $\vol\left(A\right)=\intop_{P_{n}}\vol\left(A\cap\left(\bbr^{n-1}\times\left\{ y\right\} \right)\right)\text{d}y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Area)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbr^{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $S\left(D\right)=\iint_{D}\text{d}x\text{d}y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Mass)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbr^{2}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\rho:\bbr^{2}\to\bbr_{\ge0}$
+\end_inset
+
+ be a density, then 
+\begin_inset Formula $m\left(D\right)=\iint_{D}\rho\left(x,y\right)\text{d}x\text{d}y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Moment of mass)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbr^{2}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\rho:\bbr^{2}\to\bbr_{\ge0}$
+\end_inset
+
+ be a density, then
+\end_layout
+
+\begin_layout Itemize
+Moment of mass about the 
+\begin_inset Formula $x$
+\end_inset
+
+ axis: 
+\begin_inset Formula $M_{x}\left(D\right)=\iint_{D}y\cdot\rho\left(x,y\right)\text{d}x\text{d}y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Moment of mass about the 
+\begin_inset Formula $y$
+\end_inset
+
+ axis: 
+\begin_inset Formula $M_{y}\left(D\right)=\iint_{D}x\cdot\rho\left(x,y\right)\text{d}x\text{d}y$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Center of mass)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $D\subseteq\bbr^{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\frac{M_{y}\left(D\right)}{m\left(D\right)},\frac{M_{x}\left(D\right)}{m\left(D\right)}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Volume)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{3}$
+\end_inset
+
+, then 
+\begin_inset Formula $V\left(E\right)=\iiint_{E}\text{d}x\text{d}y\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Mass)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{3}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\rho:\bbr^{3}\to\bbr_{\ge0}$
+\end_inset
+
+ be a density, then 
+\begin_inset Formula $m\left(E\right)=\iiint_{E}\rho\left(x,y,z\right)\text{d}x\text{d}y\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Moment of mass)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{3}$
+\end_inset
+
+ and let 
+\begin_inset Formula $\rho:\bbr^{3}\to\bbr_{\ge0}$
+\end_inset
+
+ be a density, then
+\end_layout
+
+\begin_layout Itemize
+Moment of mass about the plane 
+\begin_inset Formula $\left\{ z=0\right\} $
+\end_inset
+
+: 
+\begin_inset Formula $M_{xy}\left(E\right)=\iiint_{E}z\cdot\rho\left(x,y,z\right)\text{d}x\text{d}y\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Moment of mass about the plane 
+\begin_inset Formula $\left\{ y=0\right\} $
+\end_inset
+
+: 
+\begin_inset Formula $M_{xz}\left(E\right)=\iiint_{E}y\cdot\rho\left(x,y,z\right)\text{d}x\text{d}y\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Moment of mass about the plane 
+\begin_inset Formula $\left\{ x=0\right\} $
+\end_inset
+
+: 
+\begin_inset Formula $M_{yz}\left(E\right)=\iiint_{E}x\cdot\rho\left(x,y,z\right)\text{d}x\text{d}y\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Center of mass)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{3}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\frac{M_{yz}\left(E\right)}{m\left(E\right)},\frac{M_{xz}\left(E\right)}{m\left(E\right)},\frac{M_{xy}\left(E\right)}{m\left(E\right)}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Definition (Parallelepiped)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $v_{1}\ldots v_{n}\in\bbr^{n}$
+\end_inset
+
+, then 
+\begin_inset Formula $\text{Par}\left(v_{1}\ldots v_{n}\right)=\left\{ \sum_{i=1}^{n}\a_{i}v_{i}\mid\forall i\in\left[n\right].\a_{i}\in\left[0,1\right]\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color purple
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $v_{1}\ldots v_{n}\in\bbr^{n}$
+\end_inset
+
+, then we have 
+\begin_inset Formula $\vol\left(\text{Par}\left(v_{1}\ldots v_{n}\right)\right)=\left|\det\left(\begin{smallmatrix}- & v_{1} & -\\
+ & \vdots\\
+- & v_{n} & -
+\end{smallmatrix}\right)\right|$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Support)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\mathcal{U}\subseteq\bbr^{n}$
+\end_inset
+
+ be a domain and let 
+\begin_inset Formula $f:\mathcal{U}\to\bbr$
+\end_inset
+
+, then 
+\begin_inset Formula $\supp\left(f\right)=\overline{\left\{ x\in\mathcal{U}\mid f\left(x\right)\ne0\right\} }$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr^{n}$
+\end_inset
+
+ be open and bounded, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ be a diffeomorphism and let 
+\begin_inset Formula $E\subseteq A$
+\end_inset
+
+, then
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\varphi\left(E\right)$
+\end_inset
+
+ is null)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $E$
+\end_inset
+
+ is null).
+\end_layout
+
+\begin_layout Itemize
+(
+\begin_inset Formula $\left(\vol\left(E\right)=0\right)\land\left(\overline{E}\subseteq A\right)$
+\end_inset
+
+)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $\left(\vol\left(\varphi\left(E\right)\right)=0\right)\land\left(\overline{\varphi\left(E\right)}\subseteq B\right)$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+((
+\begin_inset Formula $\varphi\left(E\right)$
+\end_inset
+
+ is Jordan measurable)
+\begin_inset Formula $\land$
+\end_inset
+
+(
+\begin_inset Formula $\overline{\varphi\left(E\right)}\subseteq B$
+\end_inset
+
+))
+\begin_inset Formula $\impliedby$
+\end_inset
+
+((
+\begin_inset Formula $E$
+\end_inset
+
+ is Jordan measurable)
+\begin_inset Formula $\land$
+\end_inset
+
+(
+\begin_inset Formula $\overline{E}\subseteq A$
+\end_inset
+
+)).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr^{n}$
+\end_inset
+
+ be open and bounded, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ be a diffeomorphism and let 
+\begin_inset Formula $f\in R\left(B\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f\circ\varphi\right)\left|\det\mathcal{D}_{\varphi}\right|\in R\left(A\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr$
+\end_inset
+
+ be open and bounded, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ be a diffeomorphism and let 
+\begin_inset Formula $f\in R\left(B\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f\circ\varphi\right)\left|\varphi^{\prime}\right|\in R\left(A\right)$
+\end_inset
+
+ and in particular 
+\begin_inset Formula $\int_{B}f=\int_{A}f\left(\varphi\left(t\right)\right)\left|\varphi^{\prime}\right|\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Definition (Elementary diffeomorphism)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr^{n}$
+\end_inset
+
+ be open and bounded, then a diffeomorphism 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ such that there exists 
+\begin_inset Formula $\psi:\bbr\to\bbr$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\varphi\left(x\right)=\left(x_{1},\ldots,\psi\left(x_{i}\right),\ldots x_{n}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr^{n}$
+\end_inset
+
+ be open and bounded, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ be an elementary diffeomorphism and let 
+\begin_inset Formula $f\in R\left(B\right)$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\int_{B}f=\int_{A}f\left(\varphi\left(t\right)\right)\left|\det\mathcal{D}_{\varphi}\left(t\right)\right|\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B,C\subseteq\bbr^{n}$
+\end_inset
+
+ be open and bounded, let 
+\begin_inset Formula $\varphi:B\to C$
+\end_inset
+
+, 
+\begin_inset Formula $\psi:A\to B$
+\end_inset
+
+ be elementary diffeomorphisms and let 
+\begin_inset Formula $f\in R\left(C\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\int_{C}f=\int_{A}f\left(\left(\varphi\circ\psi\right)\left(t\right)\right)\left|\det\mathcal{D}_{\varphi\circ\psi}\left(t\right)\right|\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr^{n}$
+\end_inset
+
+ be open and bounded, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ be a diffeomorphism and let 
+\begin_inset Formula $a\in A$
+\end_inset
+
+, then there exist a neighborhood 
+\begin_inset Formula $\mathcal{O}\subseteq A$
+\end_inset
+
+ of 
+\begin_inset Formula $a$
+\end_inset
+
+ and elementary diffeomorphisms 
+\begin_inset Formula $\psi_{1}\ldots\psi_{m}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\varphi=\psi_{1}\circ\ldots\circ\psi_{m}$
+\end_inset
+
+ on 
+\begin_inset Formula $\mathcal{O}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem (Change of variables theorem)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr^{n}$
+\end_inset
+
+ be open and bounded, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ be a diffeomorphism and let 
+\begin_inset Formula $f\in R\left(B\right)$
+\end_inset
+
+, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\int_{B}f=\int_{A}f\left(\varphi\left(t\right)\right)\left|\det\mathcal{D}_{\varphi}\left(t\right)\right|\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr^{n}$
+\end_inset
+
+ be open and bounded, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ be a diffeomorphism, let 
+\begin_inset Formula $E\subseteq A$
+\end_inset
+
+ such that 
+\begin_inset Formula $\overline{E}\subseteq A$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in R\left(\varphi\left(E\right)\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f\circ\varphi\right)\left|\det\mathcal{D}_{\varphi}\right|\in R\left(E\right)$
+\end_inset
+
+ and in particular 
+\begin_inset Formula $\int_{\varphi\left(E\right)}f=\int_{E}f\left(\varphi\left(t\right)\right)\left|\det\mathcal{D}_{\varphi}\left(t\right)\right|\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr^{n}$
+\end_inset
+
+ be open and bounded, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+, let 
+\begin_inset Formula $E\subseteq A$
+\end_inset
+
+, 
+\begin_inset Formula $S\subseteq B$
+\end_inset
+
+ be null such that 
+\begin_inset Formula $A\backslash E,B\backslash S$
+\end_inset
+
+ are open and 
+\begin_inset Formula $\varphi\left(A\backslash E\right)=B\backslash S$
+\end_inset
+
+, moreover 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is a diffeomorphism with a bounded differential on 
+\begin_inset Formula $A\backslash E$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in R\left(B\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f\circ\varphi\right)\left|\det\mathcal{D}_{\varphi}\right|\in R\left(A\backslash E\right)$
+\end_inset
+
+ and in particular 
+\begin_inset Formula $\int_{B}f=\int_{A\backslash E}f\left(\varphi\left(t\right)\right)\left|\det\mathcal{D}_{\varphi}\left(t\right)\right|\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color brown
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr^{n}$
+\end_inset
+
+ be open and bounded, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ have a bounded differential, let 
+\begin_inset Formula $E\subseteq A$
+\end_inset
+
+, 
+\begin_inset Formula $S\subseteq B$
+\end_inset
+
+ be null such that 
+\begin_inset Formula $A\backslash E,B\backslash S$
+\end_inset
+
+ are open and 
+\begin_inset Formula $\varphi\left(A\backslash E\right)=B\backslash S$
+\end_inset
+
+, moreover 
+\begin_inset Formula $\varphi$
+\end_inset
+
+ is a diffeomorphism on 
+\begin_inset Formula $A\backslash E$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in R\left(B\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(f\circ\varphi\right)\left|\det\mathcal{D}_{\varphi}\right|\in R\left(A\right)$
+\end_inset
+
+ and in particular 
+\begin_inset Formula $\int_{B}f=\int_{A}f\left(\varphi\left(t\right)\right)\left|\det\mathcal{D}_{\varphi}\left(t\right)\right|\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Polar coordinates)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(x,y\right)\in\bbr^{2}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\rho,\phi\right)\in\left[0,\infty\right)\times\left[0,2\pi\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $x=\rho\cos\left(\phi\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $y=\rho\sin\left(\phi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi:\bbr^{2}\to\bbr^{2}$
+\end_inset
+
+ be the transition from polar coordinates to Cartesian coordinates, then 
+\begin_inset Formula $\left|\det\mathcal{D}_{\varphi}\left(t\right)\right|=\rho$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Cylindrical coordinates)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(x,y,z\right)\in\bbr^{3}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\rho,\phi,z\right)\in\left[0,\infty\right)\times\left[0,2\pi\right]\times\bbr $
+\end_inset
+
+ such that 
+\begin_inset Formula $x=\rho\cos\left(\phi\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $y=\rho\sin\left(\phi\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi:\bbr^{3}\to\bbr^{3}$
+\end_inset
+
+ be the transition from cylindrical coordinates to Cartesian coordinates, then 
+\begin_inset Formula $\left|\det\mathcal{D}_{\varphi}\left(t\right)\right|=\rho$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Spherical coordinates)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\left(x,y,z\right)\in\bbr^{3}$
+\end_inset
+
+, then 
+\begin_inset Formula $\left(\rho,\phi,\theta\right)\in\left[0,\infty\right)\times\left[0,2\pi\right]\times\left[0,\pi\right]$
+\end_inset
+
+ such that 
+\begin_inset Formula $x=\rho\sin\left(\theta\right)\cos\left(\phi\right)$
+\end_inset
+
+ and
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $y=\rho\sin\left(\theta\right)\sin\left(\phi\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $z=\rho\cos\left(\theta\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $\varphi:\bbr^{3}\to\bbr^{3}$
+\end_inset
+
+ be the transition from spherical coordinates to Cartesian coordinates, then 
+\begin_inset Formula $\left|\det\mathcal{D}_{\varphi}\left(t\right)\right|=\rho^{2}\sin\left(\theta\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S\subseteq\bbr^{2}$
+\end_inset
+
+ and let 
+\begin_inset Formula $E\subseteq\bbr^{3}$
+\end_inset
+
+ be the rotation of 
+\begin_inset Formula $S$
+\end_inset
+
+ around the 
+\begin_inset Formula $z$
+\end_inset
+
+ axis in cylindrical coordinates, then 
+\begin_inset Formula $\vol\left(E\right)=2\pi\iint_{S}\rho\text{d}\rho\text{d}z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary (Volume of a solid of revolution)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $f,g:\left[a,b\right]\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $0\le f\le g$
+\end_inset
+
+, define 
+\begin_inset Formula $S=\left\{ \left(x,y\right)\mid\left(x\in\left[a,b\right]\right)\land\left(f\left(x\right)\le y\le g\left(x\right)\right)\right\} $
+\end_inset
+
+ and let 
+\begin_inset Formula $E\subseteq\bbr^{3}$
+\end_inset
+
+ be the rotation of 
+\begin_inset Formula $S$
+\end_inset
+
+ around the 
+\begin_inset Formula $x$
+\end_inset
+
+ axis, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\vol\left(E\right)=\pi\intop_{a}^{b}\left(g^{2}\left(x\right)-f^{2}\left(x\right)\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Theorem (Pappus's centroid theorem) [Pappus 3??]
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $S\subseteq\bbr^{2}$
+\end_inset
+
+, let 
+\begin_inset Formula $c\in\bbr^{2}$
+\end_inset
+
+ be the center of mass of 
+\begin_inset Formula $S$
+\end_inset
+
+ and let 
+\begin_inset Formula $E\subseteq\bbr^{3}$
+\end_inset
+
+ be the rotation of 
+\begin_inset Formula $S$
+\end_inset
+
+ around the 
+\begin_inset Formula $x$
+\end_inset
+
+ axis, then 
+\begin_inset Formula $\vol\left(E\right)=2\pi R_{c}\cdot\vol\left(S\right)$
+\end_inset
+
+ where 
+\begin_inset Formula $R_{c}$
+\end_inset
+
+ is the radius of rotation of 
+\begin_inset Formula $c$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Jordan exhaustion)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+, then an increasing sequence of Jordan measurable sets 
+\begin_inset Formula $\left(E_{k}\right)_{k=1}^{\infty}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\bigcup_{k=1}^{\infty}E_{k}=E$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\left(E_{k}\right)_{k=1}^{\infty}$
+\end_inset
+
+ be a Jordan exhaustion of 
+\begin_inset Formula $E$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{k\to\infty}\vol\left(E_{k}\right)=\vol\left(E\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\in J\left(\bbr^{n}\right)$
+\end_inset
+
+, let 
+\begin_inset Formula $\left(E_{k}\right)_{k=1}^{\infty}$
+\end_inset
+
+ be a Jordan exhaustion of 
+\begin_inset Formula $E$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in R\left(E\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\lim_{k\to\infty}\intop_{E_{k}}f=\intop_{E}f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Definition (Improper integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:E\to\bbr$
+\end_inset
+
+ such that for every Jordan exhaustion 
+\begin_inset Formula $\left(E_{k}\right)_{k=1}^{\infty}$
+\end_inset
+
+ of 
+\begin_inset Formula $E$
+\end_inset
+
+ we have 
+\begin_inset Formula $\forall k\in\bbn.f\in R\left(E_{k}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\lim_{k\to\infty}\intop_{E_{k}}f$
+\end_inset
+
+ exists and is equal, then 
+\begin_inset Formula $\intop_{E}f=\lim_{k\to\infty}\intop_{E_{k}}f$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color orange
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:E\to\bbr$
+\end_inset
+
+ be non-negative such that there exists a Jordan exhaustion 
+\begin_inset Formula $\left(E_{k}\right)_{k=1}^{\infty}$
+\end_inset
+
+ of 
+\begin_inset Formula $E$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\forall k\in\bbn.f\in R\left(E_{k}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\lim_{k\to\infty}\intop_{E_{k}}f$
+\end_inset
+
+ exists, then 
+\begin_inset Formula $\intop_{E}f$
+\end_inset
+
+ converges.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary (Gaussian integral)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\intop_{\bbr^{n}}e^{-\norm x^{2}}\text{d}x=\left(\intop_{-\infty}^{\infty}e^{-t^{2}}\text{d}t\right)^{n}=\pi^{\frac{n}{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem (Comparison test for improper integrals)
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f,g:E\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\left|f\right|\le g$
+\end_inset
+
+ and
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\forall A\in\P\left(E\right)\cap J\left(\bbr^{n}\right).\left(f\in R\left(A\right)\right)\iff\left(g\in R\left(A\right)\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\intop_{E}g$
+\end_inset
+
+ converges, then 
+\begin_inset Formula $\int_{E}f,\int_{E}\left|f\right|$
+\end_inset
+
+ converge.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Corollary
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f:E\to\bbr$
+\end_inset
+
+, then (
+\begin_inset Formula $\int_{E}f$
+\end_inset
+
+ converges)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $\int_{E}\left|f\right|$
+\end_inset
+
+ converges).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\in J\left(\bbr^{n}\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $f\in R\left(E\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\forall\e>0.\exists A\subseteq E.\left|\intop_{A}f\right|>\frac{1}{2}\intop_{E}\left|f\right|-\e$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+ with a Jordan exhaustion and let 
+\begin_inset Formula $f:E\to\bbr$
+\end_inset
+
+ with a null set of discontinuity points, then (
+\begin_inset Formula $\int_{E}\left|f\right|$
+\end_inset
+
+ converges)
+\begin_inset Formula $\impliedby$
+\end_inset
+
+(
+\begin_inset Formula $\int_{E}f$
+\end_inset
+
+ converges).
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Claim
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+ and let 
+\begin_inset Formula $f,g:E\to\bbr$
+\end_inset
+
+ such that 
+\begin_inset Formula $\intop_{E}f,\intop_{E}g$
+\end_inset
+
+ converge, then 
+\begin_inset Formula $\intop_{E}\left(f+g\right)=\intop_{E}f+\intop_{E}g$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Remark
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $E\subseteq\bbr^{n}$
+\end_inset
+
+ be open, then 
+\begin_inset Formula $E$
+\end_inset
+
+ has a Jordan exhaustion.
+\end_layout
+
+\begin_layout Standard
+\series bold
+\color teal
+Theorem
+\series default
+\color inherit
+: Let 
+\begin_inset Formula $A,B\subseteq\bbr^{n}$
+\end_inset
+
+ be open, let 
+\begin_inset Formula $\varphi:A\to B$
+\end_inset
+
+ be a diffeomorphism and let 
+\begin_inset Formula $f:B\to\bbr$
+\end_inset
+
+ such that for every Jordan measurable and compact 
+\begin_inset Formula $E\subseteq B$
+\end_inset
+
+ we have 
+\begin_inset Formula $f\in R\left(E\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\int_{B}f$
+\end_inset
+
+ converges, then 
+\begin_inset Formula $\int_{B}f=\int_{A}f\left(\varphi\left(t\right)\right)\left|\det\mathcal{D}_{\varphi}\left(t\right)\right|\text{d}t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Separator plain
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Gamma function)
+\series default
+: Let 
+\begin_inset Formula $t>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\left(t\right)=\intop_{0}^{\infty}x^{t-1}e^{-x}\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\left(n\right)=\left(n-1\right)!$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $t>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\Gamma\left(t\right)$
+\end_inset
+
+ converges.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Beta function)
+\series default
+: Let 
+\begin_inset Formula $t,s>0$
+\end_inset
+
+, then 
+\begin_inset Formula $B\left(t,s\right)=\intop_{0}^{1}x^{t-1}\left(1-x\right)^{s-1}\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $t,s>0$
+\end_inset
+
+, then 
+\begin_inset Formula $B\left(t,s\right)$
+\end_inset
+
+ converges.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\times\left[c,d\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $t_{n}\in\left[c,d\right]^{\bbn}$
+\end_inset
+
+ such that 
+\begin_inset Formula $t_{n}\to\ell$
+\end_inset
+
+, then 
+\begin_inset Formula $\forall x\in\left[a,b\right].f\left(x,t_{n}\right)\limu f\left(x,\ell\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\times\left[c,d\right]\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\intop_{a}^{b}f\left(x,t\right)\text{d}x\in C\left(\left[c,d\right]\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim (Leibniz integral rule) [Leibniz 16??]
+\series default
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\times\left[c,d\right]\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\frac{\partial f}{\partial t}\in C\left(\left[a,b\right]\times\left[c,d\right]\right)$
+\end_inset
+
+, then 
+\begin_inset Formula $\intop_{a}^{b}f\left(x,t\right)\text{d}x\in C^{1}\left(\left[c,d\right]\right)$
+\end_inset
+
+ and
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\frac{d}{dt}\left(\intop_{a}^{b}f\left(x,t\right)\text{d}x\right)=\intop_{a}^{b}\frac{\partial f}{\partial t}\left(x,t\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem (Generalization of the Leibniz integral rule) [Leibniz 16??]
+\series default
+: Let 
+\begin_inset Formula $f\in C\left(\left[a,b\right]\times\left[c,d\right]\right)$
+\end_inset
+
+ such that 
+\begin_inset Formula $\frac{\partial f}{\partial t}\in C\left(\left[a,b\right]\times\left[c,d\right]\right)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\a,\b\in C^{1}\left(\left[c,d\right],\left[a,b\right]\right)$
+\end_inset
+
+, then we have
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\frac{d}{dt}\left(\intop_{\a\left(t\right)}^{\b\left(t\right)}f\left(x,t\right)\text{d}x\right)=f\left(\b\left(t\right),t\right)\b^{\prime}\left(t\right)-f\left(\a\left(t\right),t\right)\a^{\prime}\left(t\right)+\intop_{\a\left(t\right)}^{\b\left(t\right)}\frac{\partial f}{\partial t}\left(x,t\right)\text{d}x$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $t,s>0$
+\end_inset
+
+, then 
+\begin_inset Formula $B\left(t,s\right)=\frac{\Gamma\left(t\right)\Gamma\left(s\right)}{\Gamma\left(t+s\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Theorem
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn_{+}$
+\end_inset
+
+, then 
+\begin_inset Formula $\vol\left(B_{1}^{n}\left(0\right)\right)=\frac{\pi^{\frac{n}{2}}}{\frac{n}{2}\cdot\Gamma\left(\frac{n}{2}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Definition (Simplex)
+\series default
+: Let 
+\begin_inset Formula $n\in\bbn$
+\end_inset
+
+, then 
+\begin_inset Formula $\Delta_{n}=\left\{ x\in\bbr^{n}\mid\left(\forall i\in\left[n\right].x_{i}\ge0\right)\land\left(\sum_{i=1}^{n}x_{i}\le1\right)\right\} $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim (Dirichlet's formula) [Dirichlet 1839]
+\series default
+: Let 
+\begin_inset Formula $p_{1}\ldots p_{n}>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\idotsint_{\Delta_{n}}\left(\prod_{i=1}^{n}x_{i}^{p_{i}-1}\right)\text{d}x_{1}\ldots\text{d}x_{n}=\frac{\prod_{i=1}^{n}\Gamma\left(p_{i}\right)}{\Gamma\left(1+\sum_{i=1}^{n}p_{i}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Corollary
+\series default
+: Let 
+\begin_inset Formula $p_{1}\ldots p_{n}>0$
+\end_inset
+
+ and let 
+\begin_inset Formula $\g_{1}\ldots\g_{n}>0$
+\end_inset
+
+, then 
+\begin_inset Formula $\idotsint_{\substack{x_{1},\ldots x_{n}\ge0\\
+\sum x_{i}^{\g_{i}}\le1
+}
+}\left(\prod_{i=1}^{n}x_{i}^{p_{i}-1}\right)\text{d}x_{1}\ldots\text{d}x_{n}=\frac{1}{\prod_{i=1}^{n}\g_{i}}\cdot\frac{\prod_{i=1}^{n}\Gamma\left(\frac{p_{i}}{\g_{i}}\right)}{\Gamma\left(1+\sum_{i=1}^{n}\frac{p_{i}}{\g_{i}}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\series bold
+Claim
+\series default
+: Let 
+\begin_inset Formula $p_{1}\ldots p_{n}>0$
+\end_inset
+
+ and let 
+\begin_inset Formula $\psi:\left[0,1\right]\to\bbr$
+\end_inset
+
+ be continuous almost everywhere, then
+\begin_inset Newline newline
+\end_inset
+
+\begin_inset Formula $\idotsint_{\Delta_{n}}\psi\left(\sum_{i=1}^{n}x_{i}\right)\left(\prod_{i=1}^{n}x_{i}^{p_{i}-1}\right)\text{d}x_{1}\ldots\text{d}x_{n}=\frac{\prod_{i=1}^{n}\Gamma\left(p_{i}\right)}{\Gamma\left(\sum_{i=1}^{n}p_{i}\right)}\intop_{0}^{1}\psi\left(u\right)u^{\left(\sum p_{i}\right)-1}\text{d}u$
+\end_inset
+
+.
+\end_layout
+
+\end_body
+\end_document
